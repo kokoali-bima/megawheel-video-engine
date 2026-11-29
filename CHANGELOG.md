@@ -3,11 +3,22 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-11-29
+**📤 Upload / antrean / Drive**
+- `dcfd06d` publish: daily run 2026-11-29 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `4919c6e` auto: records left uncommitted before daily run
+
 ## 2026-11-28
 **📤 Upload / antrean / Drive**
 - `783f790` publish: daily run 2026-11-28 [cron daily_publish.sh]
 **🔧 Lain-lain**
 - `8362bba` auto: records left uncommitted before daily run
+<details><summary>otomatis VM (1)</summary>
+
+- `f382ac2` analytics: daily report 2026-11-28
+
+</details>
 
 ## 2026-11-27
 **📤 Upload / antrean / Drive**
