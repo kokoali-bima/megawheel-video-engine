@@ -1392,7 +1392,7 @@ def draw_cta(ctx, age):
     ctx.save()
     ctx.translate(540, 1030 + (1 - min(1.0, age / 0.45)) * 200)
     ctx.scale(s, s)
-    se.rrect(ctx, -460, -300, 920, 600, 48)
+    se.rrect(ctx, -460, -300, 920, 640, 48)                      # taller: hand never covers the text, C-087
     ctx.set_source_rgb(1, 1, 1)
     ctx.fill()
     ctx.arc(-330, -160, 72, 0, 2 * math.pi)                      # channel avatar
@@ -1445,10 +1445,10 @@ def draw_cta(ctx, age):
             se.star(ctx, bx_sub + math.cos(ang) * (150 + 140 * f), by + math.sin(ang) * (70 + 90 * f), 16, ang)
             ctx.set_source_rgba(1, 0.86, 0.12, 1 - f)
             ctx.fill()
-    se.draw_text(ctx, "for more crazy races!", 0, 240, 46, fill=(0.95, 0.35, 0.1), stroke=(1, 1, 1), sw=3)
+    se.draw_text(ctx, "for more crazy races!", 0, 285, 46, fill=(0.95, 0.35, 0.1), stroke=(1, 1, 1), sw=3)
     if age > 0.5:                                                # the hand: to LIKE, tap, to SUBSCRIBE, tap
-        path = [(0.5, (380, 420)), (CTA_LIKE_T - 0.05, (bx_like + 30, by + 40)), (CTA_LIKE_T + 0.35, (bx_like + 30, by + 40)),
-                (CTA_SUB_T - 0.05, (bx_sub + 60, by + 40)), (99.0, (bx_sub + 60, by + 40))]
+        tl, ts = (bx_like + 140, by + 30), (bx_sub + 212, by + 30)   # tap the button ends, clear of the labels
+        path = [(0.5, (-560, by + 30)), (CTA_LIKE_T - 0.05, tl), (CTA_LIKE_T + 0.35, tl), (CTA_SUB_T - 0.05, ts), (99.0, ts)]
         for (t0, p0), (t1, p1) in zip(path, path[1:]):
             if t0 <= age < t1:
                 f = se.ease_out_back(min(1.0, (age - t0) / max(0.01, min(0.6, t1 - t0)))) if t1 < 99 else 1.0
