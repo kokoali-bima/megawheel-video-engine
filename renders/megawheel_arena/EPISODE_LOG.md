@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 05:41). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -199,27 +199,7 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| MW_RACE_3D_S1178 | race25d | Sprinkles, Rocky, Zippy, Tilly | 2026-11-26 | 33.6 s | `renders/megawheel_arena/pending/2026-11-26_race3d_s1178` |
-| MW_RACE_3D_S1172 | race25d | Hydro, Grizzly, Siren, Nitro | 2026-11-26 | 32.13 s | `renders/megawheel_arena/pending/2026-11-26_race3d_s1172` |
-| MW_RACE_3D_S1157 | race25d | Titan, Grizzly, Nitro, Siren | 2026-11-26 | 31.43 s | `renders/megawheel_arena/pending/2026-11-26_race3d_s1157` |
-| MW_RACE_3D_S1451 | race25d | Buster, Grizzly, Tilly, Siren | 2026-11-26 | 37.81 s | `renders/megawheel_arena/pending/2026-11-26_race3d_s1451` |
-| MW_RACE_3D_S1301 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-26 | 34.77 s | `renders/megawheel_arena/pending/2026-11-26_race3d_s1301` |
-| MW_SMASH_3D_S715_R4 | smash25d | Buster, Zippy, Tilly, Grizzly | 2026-11-29 | 35.97 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s715_R4` |
-| MW_SMASH_3D_S955_R4 | smash25d | Buster, Grizzly, Nitro, Tilly | 2026-11-29 | 35.53 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s955_R4` |
-| MW_SMASH_3D_S947_R4 | smash25d | Sprinkles, Rocky, Zippy, Nitro | 2026-11-29 | 34.97 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s947_R4` |
-| MW_SMASH_3D_S1129_R4 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-11-29 | 34.97 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s1129_R4` |
-| MW_SMASH_3D_S654_R4 | smash25d | Buster, Grizzly, Nitro, Zippy | 2026-11-29 | 32.13 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s654_R4` |
-| MW_SMASH_3D_S662_R4 | smash25d | Rocky, Tilly, Zippy, Buster | 2026-11-29 | 35.37 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s662_R4` |
-| MW_SMASH_3D_S5019_R5 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-11-29 | 34.9 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s5019_R5` |
-| MW_SMASH_3D_S5041_R3 | smash25d | Rocky, Zippy, Siren, dozer | 2026-11-29 | 35.0 s | `renders/megawheel_arena/pending/2026-11-29_smash3d_s5041_R3` |
-| MW_RACE_3D_S1414_R2 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-11-29 | 33.51 s | `renders/megawheel_arena/pending/2026-11-29_race3d_s1414_R2` |
-| MW_RACE_3D_S1323_R2 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-29 | 34.97 s | `renders/megawheel_arena/pending/2026-11-29_race3d_s1323_R2` |
-| MW_BUMPS_3D_S2219_R2 | bumps | Nitro, Hydro, Grizzly | 2026-11-29 | 47.53 s | `renders/megawheel_arena/pending/2026-11-29_bumps3d_s2219_R2` |
-| MW_SPLASH_3D_S2202_R2 | splash | Nitro, Buster, Rocky | 2026-11-29 | 58.33 s | `renders/megawheel_arena/pending/2026-11-29_splash3d_s2202_R2` |
-| MW_SPLASH_3D_S2203_R2 | splash | Zippy, Buster, Hydro | 2026-11-29 | 47.0 s | `renders/megawheel_arena/pending/2026-11-29_splash3d_s2203_R2` |
-| MW_SPLASH_3D_S2206_R2 | splash | Nitro, Sprinkles, Titan | 2026-11-29 | 53.57 s | `renders/megawheel_arena/pending/2026-11-29_splash3d_s2206_R2` |
-| MW_BUMPS_3D_S2216_R2 | bumps | Zippy, Hydro, Grizzly | 2026-11-29 | 48.27 s | `renders/megawheel_arena/pending/2026-11-29_bumps3d_s2216_R2` |
-| MW_SPLASH_3D_S2205_R2 | splash | Tilly, Buster, Rocky | 2026-11-29 | 55.5 s | `renders/megawheel_arena/pending/2026-11-29_splash3d_s2205_R2` |
+| – | | | | | tidak ada |
 
 ## Ditolak
 
@@ -287,7 +267,12 @@
 | MW_RACE_3D_S593 | owner 2026-11-09: Race must also show a car dodging; slot re-picked (C-065) | 2026-11-09 |
 | MW_RACE_3D_S611 | owner 2026-11-09: Race must also show a car dodging; slot re-picked (C-065) | 2026-11-09 |
 | MW_RACE_3D_S1414 | superseded: C-086 cold open (question placement / no line cut) | 2026-11-29 |
+| MW_RACE_3D_S1178 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_RACE_3D_S1172 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
 | MW_RACE_3D_S1323 | superseded: C-086 cold open (question placement / no line cut) | 2026-11-29 |
+| MW_RACE_3D_S1157 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_RACE_3D_S1451 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_RACE_3D_S1301 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
 | MW_SMASH_3D_S715 | superseded: another fighter visible under the guest '?' (C-078 re-render) | 2026-11-26 |
 | MW_SMASH_3D_S955 | superseded: another fighter visible under the guest '?' (C-078 re-render) | 2026-11-26 |
 | MW_SMASH_3D_S947 | superseded: another fighter visible under the guest '?' (C-078 re-render) | 2026-11-26 |
@@ -317,3 +302,19 @@
 | MW_SMASH_3D_S662_R3 | superseded: C-085 move name inside the safe area | 2026-11-29 |
 | MW_SMASH_3D_S5019_R4 | superseded: C-085 move name inside the safe area | 2026-11-29 |
 | MW_SMASH_3D_S5041_R2 | superseded: C-085 move name inside the safe area | 2026-11-29 |
+| MW_SMASH_3D_S715_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S955_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S947_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S1129_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S654_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S662_R4 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S5019_R5 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S5041_R3 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_RACE_3D_S1414_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_RACE_3D_S1323_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_BUMPS_3D_S2219_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SPLASH_3D_S2202_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SPLASH_3D_S2203_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SPLASH_3D_S2206_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_BUMPS_3D_S2216_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SPLASH_3D_S2205_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
