@@ -102,6 +102,8 @@ def speak(items: list, ref: bytes = b"", refs: dict = None) -> dict:
                 fh.write(data)
             heard = " ".join(sg.text for sg in asr.transcribe("/tmp/take.wav", language="en", beam_size=3)[0])
             sc = _score(it["text"], heard)
+            if len(_words(heard)) > len(_words(it["text"])) + 1:   # C-088: tail loop ("who will win? who will win?") = re-take
+                sc = min(sc, 0.84)
             if best is None or sc > best[0]:
                 best = (sc, data, heard, attempt)
             if sc >= 0.85:
