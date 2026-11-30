@@ -5646,6 +5646,56 @@
    "gpu_seconds": 761.1,
    "wall_seconds": 318.1,
    "cost_usd": 0.5982
+  },
+  {
+   "date": "2026-11-29",
+   "note": "narrator LAB_R3D_S1414 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 45.4,
+   "wall_seconds": 123.9,
+   "cost_usd": 0.0116
+  },
+  {
+   "date": "2026-11-29",
+   "note": "narrator LAB_R3D_S1323 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 63.6,
+   "wall_seconds": 100.0,
+   "cost_usd": 0.0162
+  },
+  {
+   "date": "2026-11-29",
+   "note": "narrator LAB_R3D_S1157 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 57.2,
+   "wall_seconds": 92.4,
+   "cost_usd": 0.0146
+  },
+  {
+   "date": "2026-11-29",
+   "note": "narrator LAB_R3D_S1451 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 87.2,
+   "wall_seconds": 497.6,
+   "cost_usd": 0.0222
+  },
+  {
+   "date": "2026-11-29",
+   "note": "narrator LAB_R3D_S1301 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 51.2,
+   "wall_seconds": 317.6,
+   "cost_usd": 0.0131
   }
  ]
 }
