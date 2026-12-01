@@ -3,13 +3,21 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-01
+**📤 Upload / antrean / Drive**
+- `de4df3a` publish: daily run 2026-12-01 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `71a5cd5` auto: records left uncommitted before daily run
+
 ## 2026-11-30
+**🔧 Lain-lain**
+- `cbeae01` C-088: 48 kHz stereo compose output, TTS QA re-takes tail loops
+- `4f118b1` auto: records left uncommitted before daily run
 **📤 Upload / antrean / Drive**
 - `092bfc6` publish: daily run 2026-11-30 [cron daily_publish.sh]
-**🔧 Lain-lain**
-- `4f118b1` auto: records left uncommitted before daily run
-<details><summary>otomatis VM (1)</summary>
+<details><summary>otomatis VM (2)</summary>
 
+- `2b19412` analytics: daily report 2026-11-30
 - `9a73a9b` records before analytics
 
 </details>
