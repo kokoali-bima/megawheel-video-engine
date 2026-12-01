@@ -1,6 +1,6 @@
 {
   "video_id": "MW_BUMPS_3D_S2219_R4",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-01T16:00:00Z",
   "series": "bumps",
   "seed": 2219,
   "render3d": true,
@@ -35,5 +35,7 @@
   "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
   "episode": 183,
   "season": 7,
-  "approved_date": "2026-11-30"
+  "approved_date": "2026-11-30",
+  "youtube_url": "https://www.youtube.com/shorts/l_HIJFBogkg",
+  "upload_date": "2026-12-01"
 }

@@ -1846,37 +1846,52 @@
   {
    "episode": 183,
    "video_id": "MW_BUMPS_3D_S2219_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-01T16:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Nitro the Race Car Survive Giant Speed Bumps? \ud83d\ude97\ud83d\udca5 NEW 3D Graphics | Ep. 183 #Shorts",
+   "upload_started": "2026-12-01T05:00:09.209454+00:00",
+   "url": "https://www.youtube.com/shorts/l_HIJFBogkg"
   },
   {
    "episode": 184,
    "video_id": "MW_RACE_3D_S1414_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-01T20:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Can Siren Survive the Fire Dragon? \ud83c\udfc1 NEW 3D Graphics | Ep. 184 #Shorts",
+   "upload_started": "2026-12-01T05:00:24.405722+00:00",
+   "url": "https://www.youtube.com/shorts/RY6EndVfIFY"
   },
   {
    "episode": 182,
    "video_id": "MW_SMASH_3D_S5019_R7",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-02T00:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Guest Star Siren Joins the Smash Arena! Who Survives? \ud83d\udca5 NEW 3D Graphics | Ep. 182 #Shorts",
+   "upload_started": "2026-12-01T05:00:36.747462+00:00",
+   "url": "https://www.youtube.com/shorts/B3PvTz1H3Jc"
   },
   {
    "episode": 185,
    "video_id": "MW_SPLASH_3D_S2202_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-02T16:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can Nitro Survive the Splash Zone? \ud83d\ude97\ud83d\udca5 NEW 3D Graphics | Ep. 185 #Shorts",
+   "upload_started": "2026-12-01T05:00:50.457891+00:00",
+   "url": "https://www.youtube.com/shorts/uUcN0Dic-IQ"
   },
   {
    "episode": 186,
    "video_id": "MW_RACE_3D_S1178_R3",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-02T20:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Rocky vs Falling Containers! Who Wins the Race? \ud83c\udfc1 NEW 3D Graphics | Ep. 186 #Shorts",
+   "upload_started": "2026-12-01T05:01:05.105746+00:00",
+   "url": "https://www.youtube.com/shorts/5NSGHZq_v9k"
   },
   {
    "episode": 187,

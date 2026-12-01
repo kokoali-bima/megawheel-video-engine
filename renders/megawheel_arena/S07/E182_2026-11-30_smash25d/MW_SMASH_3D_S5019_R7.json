@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S5019_R7",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-02T00:00:00Z",
   "series": "smash25d",
   "seed": 5019,
   "render3d": true,
@@ -38,5 +38,7 @@
   "episode": 182,
   "season": 7,
   "approved_date": "2026-11-30",
-  "replaces": "MW_SMASH_3D_S5019"
+  "replaces": "MW_SMASH_3D_S5019",
+  "youtube_url": "https://www.youtube.com/shorts/B3PvTz1H3Jc",
+  "upload_date": "2026-12-01"
 }
