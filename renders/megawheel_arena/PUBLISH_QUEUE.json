@@ -1844,14 +1844,130 @@
    "url": "https://www.youtube.com/shorts/ZKE023C4M4U"
   },
   {
+   "episode": 183,
+   "video_id": "MW_BUMPS_3D_S2219_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-01T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 184,
+   "video_id": "MW_RACE_3D_S1414_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-01T20:00:00Z",
+   "role": "race"
+  },
+  {
    "episode": 182,
-   "video_id": "MW_SMASH_3D_S5019",
-   "status": "SCHEDULED",
+   "video_id": "MW_SMASH_3D_S5019_R7",
+   "status": "QUEUED",
    "publish_at_utc": "2026-12-02T00:00:00Z",
-   "role": "smash",
-   "title": "Race Champion Siren Crashes the Smash Arena! \ud83d\udca5 NEW 3D Graphics | Ep. 182 #Shorts",
-   "upload_started": "2026-11-26T05:00:08.647909+00:00",
-   "url": "https://www.youtube.com/shorts/o_uIAsU-Nv8"
+   "role": "smash"
+  },
+  {
+   "episode": 185,
+   "video_id": "MW_SPLASH_3D_S2202_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-02T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 186,
+   "video_id": "MW_RACE_3D_S1178_R3",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-02T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 187,
+   "video_id": "MW_SMASH_3D_S715_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-03T00:00:00Z",
+   "role": "smash"
+  },
+  {
+   "episode": 188,
+   "video_id": "MW_SPLASH_3D_S2203_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-03T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 189,
+   "video_id": "MW_RACE_3D_S1172_R3",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-03T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 190,
+   "video_id": "MW_SMASH_3D_S955_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-04T00:00:00Z",
+   "role": "smash"
+  },
+  {
+   "episode": 191,
+   "video_id": "MW_SPLASH_3D_S2206_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-04T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 192,
+   "video_id": "MW_RACE_3D_S1323_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-04T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 193,
+   "video_id": "MW_SMASH_3D_S947_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-05T00:00:00Z",
+   "role": "smash"
+  },
+  {
+   "episode": 194,
+   "video_id": "MW_BUMPS_3D_S2216_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-05T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 195,
+   "video_id": "MW_RACE_3D_S1157_R3",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-05T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 196,
+   "video_id": "MW_SMASH_3D_S1129_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-06T00:00:00Z",
+   "role": "smash"
+  },
+  {
+   "episode": 197,
+   "video_id": "MW_SPLASH_3D_S2205_R4",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-06T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 198,
+   "video_id": "MW_RACE_3D_S1451_R3",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-06T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 199,
+   "video_id": "MW_SMASH_3D_S654_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-07T00:00:00Z",
+   "role": "smash"
   },
   {
    "episode": 181,
@@ -1862,6 +1978,27 @@
    "title": "Can Zippy the Sports Car Survive Deadly Dungeon Traps? \ud83e\ude93\ud83c\udf0b NEW 3D Graphics | Ep. 181 #Shorts",
    "upload_started": "2026-11-26T05:00:22.529562+00:00",
    "url": "https://www.youtube.com/shorts/zgUurddCSrw"
+  },
+  {
+   "episode": 200,
+   "video_id": "MW_RACE_3D_S1301_R3",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-07T20:00:00Z",
+   "role": "race"
+  },
+  {
+   "episode": 201,
+   "video_id": "MW_SMASH_3D_S662_R6",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-08T00:00:00Z",
+   "role": "smash"
+  },
+  {
+   "episode": 202,
+   "video_id": "MW_SMASH_3D_S5041_R5",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-09T00:00:00Z",
+   "role": "smash"
   }
  ]
 }

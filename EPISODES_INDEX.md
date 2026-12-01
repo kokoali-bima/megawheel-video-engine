@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 05:41) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 08:40) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -195,7 +195,27 @@
 | 179 | `MW_RACE_3D_S1009` | race25d | UPLOADED_SCHEDULED 2026-11-30T20:00:00Z | Mon 2026-11-30 15:00 | https://www.youtube.com/shorts/P-Nphfrm9ug |
 | 180 | `MW_SMASH_3D_S436` | smash25d | UPLOADED_SCHEDULED 2026-12-01T00:00:00Z | Mon 2026-11-30 19:00 | https://www.youtube.com/shorts/ZKE023C4M4U |
 | 181 | `SIM_DUNGEON_V2_S039` | dungeon | UPLOADED_SCHEDULED 2026-12-07T16:00:00Z | Mon 2026-12-07 11:00 | https://www.youtube.com/shorts/zgUurddCSrw |
-| 182 | `MW_SMASH_3D_S5019` | smash25d | UPLOADED_SCHEDULED 2026-12-02T00:00:00Z | Tue 2026-12-01 19:00 | https://www.youtube.com/shorts/o_uIAsU-Nv8 |
+| 182 | `MW_SMASH_3D_S5019_R7` | smash25d | APPROVED | Tue 2026-12-01 19:00 |  |
+| 183 | `MW_BUMPS_3D_S2219_R4` | bumps | APPROVED | Tue 2026-12-01 11:00 |  |
+| 184 | `MW_RACE_3D_S1414_R4` | race25d | APPROVED | Tue 2026-12-01 15:00 |  |
+| 185 | `MW_SPLASH_3D_S2202_R4` | splash | APPROVED | Wed 2026-12-02 11:00 |  |
+| 186 | `MW_RACE_3D_S1178_R3` | race25d | APPROVED | Wed 2026-12-02 15:00 |  |
+| 187 | `MW_SMASH_3D_S715_R6` | smash25d | APPROVED | Wed 2026-12-02 19:00 |  |
+| 188 | `MW_SPLASH_3D_S2203_R4` | splash | APPROVED | Thu 2026-12-03 11:00 |  |
+| 189 | `MW_RACE_3D_S1172_R3` | race25d | APPROVED | Thu 2026-12-03 15:00 |  |
+| 190 | `MW_SMASH_3D_S955_R6` | smash25d | APPROVED | Thu 2026-12-03 19:00 |  |
+| 191 | `MW_SPLASH_3D_S2206_R4` | splash | APPROVED | Fri 2026-12-04 11:00 |  |
+| 192 | `MW_RACE_3D_S1323_R4` | race25d | APPROVED | Fri 2026-12-04 15:00 |  |
+| 193 | `MW_SMASH_3D_S947_R6` | smash25d | APPROVED | Fri 2026-12-04 19:00 |  |
+| 194 | `MW_BUMPS_3D_S2216_R4` | bumps | APPROVED | Sat 2026-12-05 11:00 |  |
+| 195 | `MW_RACE_3D_S1157_R3` | race25d | APPROVED | Sat 2026-12-05 15:00 |  |
+| 196 | `MW_SMASH_3D_S1129_R6` | smash25d | APPROVED | Sat 2026-12-05 19:00 |  |
+| 197 | `MW_SPLASH_3D_S2205_R4` | splash | APPROVED | Sun 2026-12-06 11:00 |  |
+| 198 | `MW_RACE_3D_S1451_R3` | race25d | APPROVED | Sun 2026-12-06 15:00 |  |
+| 199 | `MW_SMASH_3D_S654_R6` | smash25d | APPROVED | Sun 2026-12-06 19:00 |  |
+| 200 | `MW_RACE_3D_S1301_R3` | race25d | APPROVED | Mon 2026-12-07 15:00 |  |
+| 201 | `MW_SMASH_3D_S662_R6` | smash25d | APPROVED | Mon 2026-12-07 19:00 |  |
+| 202 | `MW_SMASH_3D_S5041_R5` | smash25d | APPROVED | Tue 2026-12-08 19:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -2555,18 +2575,278 @@
 - **Antrian:** SCHEDULED 2026-12-07T16:00:00Z
 - **YouTube:** https://www.youtube.com/shorts/zgUurddCSrw
 
-## Ep. 182 — `MW_SMASH_3D_S5019`
+## Ep. 182 — `MW_SMASH_3D_S5019_R7`
 
-- **Judul YouTube:** Race Champion Siren Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 182 #Shorts
-- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E182_2026-11-25_smash25d/MW_SMASH_3D_S5019.mp4`
-- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E182_2026-11-25_smash25d/MW_SMASH_3D_S5019.json` · audit: `renders/megawheel_arena/S07/E182_2026-11-25_smash25d/MW_SMASH_3D_S5019_audit.md`
+- **Judul YouTube:** Guest Star Siren Joins the Smash Arena! Who Survives? 💥 NEW 3D Graphics | Ep. 182 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E182_2026-11-30_smash25d/MW_SMASH_3D_S5019_R7.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E182_2026-11-30_smash25d/MW_SMASH_3D_S5019_R7.json` · audit: `renders/megawheel_arena/S07/E182_2026-11-30_smash25d/MW_SMASH_3D_S5019_R7_audit.md`
 - **Season / seri / seed:** S07 / smash25d / 5019
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 34.9 s
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → win; Level 2: Grizzly (monster2) → p3+wreck; Level 3 (juara): Nitro (f1) → p4+wreck; Level 4: Siren (police) → p2+wreck
-- **Status:** UPLOADED_SCHEDULED 2026-12-02T00:00:00Z (approve 2026-11-25)
-- **Antrian:** SCHEDULED 2026-12-02T00:00:00Z
-- **YouTube:** https://www.youtube.com/shorts/o_uIAsU-Nv8
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-02T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 183 — `MW_BUMPS_3D_S2219_R4`
+
+- **Judul YouTube:** Will Nitro the Race Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 183 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E183_2026-11-30_bumps/MW_BUMPS_3D_S2219_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E183_2026-11-30_bumps/MW_BUMPS_3D_S2219_R4.json` · audit: `renders/megawheel_arena/S07/E183_2026-11-30_bumps/MW_BUMPS_3D_S2219_R4_audit.md`
+- **Season / seri / seed:** S07 / bumps / 2219
+- **Tema / narator:** night-clear-mountains / 
+- **Durasi:** 47.53 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-01T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 184 — `MW_RACE_3D_S1414_R4`
+
+- **Judul YouTube:** Can Siren Survive the Fire Dragon? 🏁 NEW 3D Graphics | Ep. 184 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E184_2026-11-30_race25d/MW_RACE_3D_S1414_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E184_2026-11-30_race25d/MW_RACE_3D_S1414_R4.json` · audit: `renders/megawheel_arena/S07/E184_2026-11-30_race25d/MW_RACE_3D_S1414_R4_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1414
+- **Tema / narator:** noon-rain-beach / 
+- **Durasi:** 33.73 s
+- **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → p2+dodge; Level 2: Rocky (monster) → win; Level 3 (juara): Tilly (taxi) → p3+laser; Level 4: Siren (police) → p4+dragon_fire
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-01T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 185 — `MW_SPLASH_3D_S2202_R4`
+
+- **Judul YouTube:** Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 185 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E185_2026-11-30_splash/MW_SPLASH_3D_S2202_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E185_2026-11-30_splash/MW_SPLASH_3D_S2202_R4.json` · audit: `renders/megawheel_arena/S07/E185_2026-11-30_splash/MW_SPLASH_3D_S2202_R4_audit.md`
+- **Season / seri / seed:** S07 / splash / 2202
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 58.33 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → flip@obs0; Level 2: Buster (bus) → crash@obs1; Level 3 (juara): Rocky (monster) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-02T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 186 — `MW_RACE_3D_S1178_R3`
+
+- **Judul YouTube:** Rocky vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 186 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E186_2026-11-30_race25d/MW_RACE_3D_S1178_R3.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E186_2026-11-30_race25d/MW_RACE_3D_S1178_R3.json` · audit: `renders/megawheel_arena/S07/E186_2026-11-30_race25d/MW_RACE_3D_S1178_R3_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1178
+- **Tema / narator:** morning-clear-countryside / 
+- **Durasi:** 33.6 s
+- **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → p3; Level 2: Rocky (monster) → p4+container; Level 3 (juara): Zippy (sports) → p2+meteor+dodge; Level 4: Tilly (taxi) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-02T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 187 — `MW_SMASH_3D_S715_R6`
+
+- **Judul YouTube:** Race Champion Grizzly Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 187 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E187_2026-11-30_smash25d/MW_SMASH_3D_S715_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E187_2026-11-30_smash25d/MW_SMASH_3D_S715_R6.json` · audit: `renders/megawheel_arena/S07/E187_2026-11-30_smash25d/MW_SMASH_3D_S715_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 715
+- **Tema / narator:** sunset-snow-mountains / 
+- **Durasi:** 35.97 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → win; Level 2: Zippy (sports) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Grizzly (monster2) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-03T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 188 — `MW_SPLASH_3D_S2203_R4`
+
+- **Judul YouTube:** Sports Car vs Slippery Splash Zone! Can Zippy Make It? 💦🚗 NEW 3D Graphics | Ep. 188 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E188_2026-11-30_splash/MW_SPLASH_3D_S2203_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E188_2026-11-30_splash/MW_SPLASH_3D_S2203_R4.json` · audit: `renders/megawheel_arena/S07/E188_2026-11-30_splash/MW_SPLASH_3D_S2203_R4_audit.md`
+- **Season / seri / seed:** S07 / splash / 2203
+- **Tema / narator:** sunset-clear-desert / 
+- **Durasi:** 47.0 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → crash@obs0; Level 2: Buster (bus) → stuck@obs1; Level 3 (juara): Hydro (firetruck) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-03T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 189 — `MW_RACE_3D_S1172_R3`
+
+- **Judul YouTube:** Nitro vs the UFO! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 189 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E189_2026-11-30_race25d/MW_RACE_3D_S1172_R3.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E189_2026-11-30_race25d/MW_RACE_3D_S1172_R3.json` · audit: `renders/megawheel_arena/S07/E189_2026-11-30_race25d/MW_RACE_3D_S1172_R3_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1172
+- **Tema / narator:** noon-clear-desert / 
+- **Durasi:** 32.13 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2+dodge; Level 2: Grizzly (monster2) → p3+puddle; Level 3 (juara): Siren (police) → win; Level 4: Nitro (f1) → p4+ufo
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-03T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 190 — `MW_SMASH_3D_S955_R6`
+
+- **Judul YouTube:** Race Champion Tilly Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 190 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E190_2026-11-30_smash25d/MW_SMASH_3D_S955_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E190_2026-11-30_smash25d/MW_SMASH_3D_S955_R6.json` · audit: `renders/megawheel_arena/S07/E190_2026-11-30_smash25d/MW_SMASH_3D_S955_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 955
+- **Tema / narator:** sunset-clear-desert / 
+- **Durasi:** 35.53 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+wreck; Level 2: Grizzly (monster2) → win; Level 3 (juara): Nitro (f1) → p3+wreck; Level 4: Tilly (taxi) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-04T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 191 — `MW_SPLASH_3D_S2206_R4`
+
+- **Judul YouTube:** Nitro vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 191 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E191_2026-11-30_splash/MW_SPLASH_3D_S2206_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E191_2026-11-30_splash/MW_SPLASH_3D_S2206_R4.json` · audit: `renders/megawheel_arena/S07/E191_2026-11-30_splash/MW_SPLASH_3D_S2206_R4_audit.md`
+- **Season / seri / seed:** S07 / splash / 2206
+- **Tema / narator:** night-clear-mountains / 
+- **Durasi:** 53.57 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → rollback@obs0; Level 2: Sprinkles (icecream) → rollback@obs1; Level 3 (juara): Titan (bigrig) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-04T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 192 — `MW_RACE_3D_S1323_R4`
+
+- **Judul YouTube:** Can Sprinkles Survive the Fire Dragon? 🏁 NEW 3D Graphics | Ep. 192 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E192_2026-11-30_race25d/MW_RACE_3D_S1323_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E192_2026-11-30_race25d/MW_RACE_3D_S1323_R4.json` · audit: `renders/megawheel_arena/S07/E192_2026-11-30_race25d/MW_RACE_3D_S1323_R4_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1323
+- **Tema / narator:** morning-clear-mountains / 
+- **Durasi:** 35.2 s
+- **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → p4+dragon_fire; Level 2: Rocky (monster) → p3+puddle; Level 3 (juara): Tilly (taxi) → p2+dodge; Level 4: Zippy (sports) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-04T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 193 — `MW_SMASH_3D_S947_R6`
+
+- **Judul YouTube:** Race Champion Nitro Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 193 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E193_2026-11-30_smash25d/MW_SMASH_3D_S947_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E193_2026-11-30_smash25d/MW_SMASH_3D_S947_R6.json` · audit: `renders/megawheel_arena/S07/E193_2026-11-30_smash25d/MW_SMASH_3D_S947_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 947
+- **Tema / narator:** night-clear-mountains / 
+- **Durasi:** 34.97 s
+- **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Zippy (sports) → p3+wreck; Level 4: Nitro (f1) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-05T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 194 — `MW_BUMPS_3D_S2216_R4`
+
+- **Judul YouTube:** Will Zippy the Sports Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 194 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E194_2026-11-30_bumps/MW_BUMPS_3D_S2216_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E194_2026-11-30_bumps/MW_BUMPS_3D_S2216_R4.json` · audit: `renders/megawheel_arena/S07/E194_2026-11-30_bumps/MW_BUMPS_3D_S2216_R4_audit.md`
+- **Season / seri / seed:** S07 / bumps / 2216
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 48.27 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-05T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 195 — `MW_RACE_3D_S1157_R3`
+
+- **Judul YouTube:** Titan vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 195 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E195_2026-11-30_race25d/MW_RACE_3D_S1157_R3.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E195_2026-11-30_race25d/MW_RACE_3D_S1157_R3.json` · audit: `renders/megawheel_arena/S07/E195_2026-11-30_race25d/MW_RACE_3D_S1157_R3_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1157
+- **Tema / narator:** noon-clear-countryside / 
+- **Durasi:** 31.23 s
+- **Tokoh dan hasil:** Level 1: Titan (bigrig) → p4+container; Level 2: Grizzly (monster2) → p2+dodge; Level 3 (juara): Nitro (f1) → win; Level 4: Siren (police) → p3+dragon_ice
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-05T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 196 — `MW_SMASH_3D_S1129_R6`
+
+- **Judul YouTube:** Race Champion Hydro Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 196 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E196_2026-11-30_smash25d/MW_SMASH_3D_S1129_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E196_2026-11-30_smash25d/MW_SMASH_3D_S1129_R6.json` · audit: `renders/megawheel_arena/S07/E196_2026-11-30_smash25d/MW_SMASH_3D_S1129_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 1129
+- **Tema / narator:** sunset-clear-beach / 
+- **Durasi:** 34.97 s
+- **Tokoh dan hasil:** Level 1: Grizzly (monster2) → p4+wreck; Level 2: Zippy (sports) → win; Level 3 (juara): Nitro (f1) → p3+wreck; Level 4: Hydro (firetruck) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-06T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 197 — `MW_SPLASH_3D_S2205_R4`
+
+- **Judul YouTube:** Tilly vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 197 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E197_2026-11-30_splash/MW_SPLASH_3D_S2205_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E197_2026-11-30_splash/MW_SPLASH_3D_S2205_R4.json` · audit: `renders/megawheel_arena/S07/E197_2026-11-30_splash/MW_SPLASH_3D_S2205_R4_audit.md`
+- **Season / seri / seed:** S07 / splash / 2205
+- **Tema / narator:** night-clear-desert / 
+- **Durasi:** 55.5 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → crash@obs0; Level 2: Buster (bus) → crash@obs1; Level 3 (juara): Rocky (monster) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-06T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 198 — `MW_RACE_3D_S1451_R3`
+
+- **Judul YouTube:** Tilly vs the Meteors! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 198 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E198_2026-11-30_race25d/MW_RACE_3D_S1451_R3.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E198_2026-11-30_race25d/MW_RACE_3D_S1451_R3.json` · audit: `renders/megawheel_arena/S07/E198_2026-11-30_race25d/MW_RACE_3D_S1451_R3_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1451
+- **Tema / narator:** sunset-clear-beach / 
+- **Durasi:** 38.03 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+dodge; Level 2: Grizzly (monster2) → win; Level 3 (juara): Tilly (taxi) → p2+meteor; Level 4: Siren (police) → p3+pothole
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-06T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 199 — `MW_SMASH_3D_S654_R6`
+
+- **Judul YouTube:** Race Champion Zippy Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 199 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E199_2026-11-30_smash25d/MW_SMASH_3D_S654_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E199_2026-11-30_smash25d/MW_SMASH_3D_S654_R6.json` · audit: `renders/megawheel_arena/S07/E199_2026-11-30_smash25d/MW_SMASH_3D_S654_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 654
+- **Tema / narator:** sunset-rain-city / 
+- **Durasi:** 32.13 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+wreck; Level 2: Grizzly (monster2) → p3+wreck; Level 3 (juara): Nitro (f1) → win; Level 4: Zippy (sports) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-07T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 200 — `MW_RACE_3D_S1301_R3`
+
+- **Judul YouTube:** Rocky vs the UFO! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 200 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E200_2026-11-30_race25d/MW_RACE_3D_S1301_R3.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E200_2026-11-30_race25d/MW_RACE_3D_S1301_R3.json` · audit: `renders/megawheel_arena/S07/E200_2026-11-30_race25d/MW_RACE_3D_S1301_R3_audit.md`
+- **Season / seri / seed:** S07 / race25d / 1301
+- **Tema / narator:** night-snow-city / 
+- **Durasi:** 34.57 s
+- **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → p3+dodge; Level 2: Rocky (monster) → p4+ufo; Level 3 (juara): Tilly (taxi) → win; Level 4: Zippy (sports) → p2+pothole
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-07T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 201 — `MW_SMASH_3D_S662_R6`
+
+- **Judul YouTube:** Race Champion Buster Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 201 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E201_2026-11-30_smash25d/MW_SMASH_3D_S662_R6.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E201_2026-11-30_smash25d/MW_SMASH_3D_S662_R6.json` · audit: `renders/megawheel_arena/S07/E201_2026-11-30_smash25d/MW_SMASH_3D_S662_R6_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 662
+- **Tema / narator:** night-clear-desert / 
+- **Durasi:** 35.37 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → win; Level 2: Tilly (taxi) → p4+wreck; Level 3 (juara): Zippy (sports) → p3+wreck; Level 4: Buster (bus) → p2+wreck
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-08T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 202 — `MW_SMASH_3D_S5041_R5`
+
+- **Judul YouTube:** Mystery Guest Dozer Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 202 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E202_2026-11-30_smash25d/MW_SMASH_3D_S5041_R5.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E202_2026-11-30_smash25d/MW_SMASH_3D_S5041_R5.json` · audit: `renders/megawheel_arena/S07/E202_2026-11-30_smash25d/MW_SMASH_3D_S5041_R5_audit.md`
+- **Season / seri / seed:** S07 / smash25d / 5041
+- **Tema / narator:** noon-rain-beach / 
+- **Durasi:** 35.0 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → p4+wreck; Level 2: Zippy (sports) → p3+wreck; Level 3 (juara): Siren (police) → p2+wreck; Level 4: dozer (dozer) → win
+- **Status:** APPROVED (approve 2026-11-30)
+- **Antrian:** QUEUED 2026-12-09T00:00:00Z
+- **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`
 

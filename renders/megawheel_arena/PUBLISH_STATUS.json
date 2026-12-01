@@ -4,57 +4,36 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-11-30T05:01:48Z",
+ "updated_utc": "2026-11-30T08:40:13Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
-  "all_ok": false,
+  "all_ok": true,
   "roles": {
    "short": {
     "name": "CHALLENGE (11:00 ET)",
-    "ok": false,
-    "covered_days": 1,
-    "missing_days": [
-     "2026-12-01",
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
-     "2026-12-06"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "race": {
     "name": "RACE race25d (15:00 ET)",
-    "ok": false,
-    "covered_days": 0,
-    "missing_days": [
-     "2026-12-01",
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
-     "2026-12-06",
-     "2026-12-07"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "smash": {
     "name": "SMASH smash25d (19:00 ET)",
-    "ok": false,
-    "covered_days": 1,
-    "missing_days": [
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-05",
-     "2026-12-06",
-     "2026-12-07"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    }
   }
  },
  "queue": {
-  "SCHEDULED": 186,
-  "DELETED": 1
+  "SCHEDULED": 185,
+  "DELETED": 1,
+  "QUEUED": 21
  },
  "next_uploads": [
   {
@@ -76,16 +55,34 @@
    "status": "SCHEDULED"
   },
   {
+   "episode": 183,
+   "role": "short",
+   "publish_at_utc": "2026-12-01T16:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 184,
+   "role": "race",
+   "publish_at_utc": "2026-12-01T20:00:00Z",
+   "status": "QUEUED"
+  },
+  {
    "episode": 182,
    "role": "smash",
    "publish_at_utc": "2026-12-02T00:00:00Z",
-   "status": "SCHEDULED"
+   "status": "QUEUED"
   },
   {
-   "episode": 181,
+   "episode": 185,
    "role": "short",
-   "publish_at_utc": "2026-12-07T16:00:00Z",
-   "status": "SCHEDULED"
+   "publish_at_utc": "2026-12-02T16:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 186,
+   "role": "race",
+   "publish_at_utc": "2026-12-02T20:00:00Z",
+   "status": "QUEUED"
   }
  ]
 }

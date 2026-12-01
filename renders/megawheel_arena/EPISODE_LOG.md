@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 05:41). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-11-30 08:39). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -188,7 +188,27 @@
 | 179 | S06 | race25d | Titan, Grizzly, Tilly, Zippy | 2026-11-12 | 2026-11-13 | 2026-11-20 | UPLOADED_SCHEDULED 2026-11-30T20:00:00Z | https://www.youtube.com/shorts/P-Nphfrm9ug |  |  |  |  |
 | 180 | S06 | smash25d | Hydro, Rocky, Tilly, Siren | 2026-11-12 | 2026-11-13 | 2026-11-20 | UPLOADED_SCHEDULED 2026-12-01T00:00:00Z | https://www.youtube.com/shorts/ZKE023C4M4U |  |  |  |  |
 | 181 | S07 | dungeon | Zippy, Hydro, Rocky | 2026-11-16 | 2026-11-25 | 2026-11-26 | UPLOADED_SCHEDULED 2026-12-07T16:00:00Z | https://www.youtube.com/shorts/zgUurddCSrw |  |  |  |  |
-| 182 | S07 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-11-25 | 2026-11-25 | 2026-11-26 | UPLOADED_SCHEDULED 2026-12-02T00:00:00Z | https://www.youtube.com/shorts/o_uIAsU-Nv8 |  |  |  |  |
+| 182 | S07 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 183 | S07 | bumps | Nitro, Hydro, Grizzly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 184 | S07 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 185 | S07 | splash | Nitro, Buster, Rocky | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 186 | S07 | race25d | Sprinkles, Rocky, Zippy, Tilly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 187 | S07 | smash25d | Buster, Zippy, Tilly, Grizzly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 188 | S07 | splash | Zippy, Buster, Hydro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 189 | S07 | race25d | Hydro, Grizzly, Siren, Nitro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 190 | S07 | smash25d | Buster, Grizzly, Nitro, Tilly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 191 | S07 | splash | Nitro, Sprinkles, Titan | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 192 | S07 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 193 | S07 | smash25d | Sprinkles, Rocky, Zippy, Nitro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 194 | S07 | bumps | Zippy, Hydro, Grizzly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 195 | S07 | race25d | Titan, Grizzly, Nitro, Siren | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 196 | S07 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 197 | S07 | splash | Tilly, Buster, Rocky | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 198 | S07 | race25d | Buster, Grizzly, Tilly, Siren | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 199 | S07 | smash25d | Buster, Grizzly, Nitro, Zippy | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 200 | S07 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 201 | S07 | smash25d | Rocky, Tilly, Zippy, Buster | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 202 | S07 | smash25d | Rocky, Zippy, Siren, dozer | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
 | 1001 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-02 | 2026-10-02 | 2026-10-03 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | https://www.youtube.com/shorts/gAVCxOicZyM |  |  |  |  |
 | 1002 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-07 | 2026-10-07 | 2026-10-08 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | https://www.youtube.com/shorts/SdByNtxACP4 |  |  |  |  |
 | 1003 | S01 | story15 | Sprinkles, Zippy, Rocky, Buster, Siren, Nitro, Hydro | 2026-10-23 | 2026-10-23 | 2026-10-24 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | https://www.youtube.com/shorts/3wtRIEEN4WY |  |  |  |  |
@@ -318,3 +338,24 @@
 | MW_SPLASH_3D_S2206_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
 | MW_BUMPS_3D_S2216_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
 | MW_SPLASH_3D_S2205_R2 | superseded: C-087 no text overlap (layout, pows, CTA hand) | 2026-11-30 |
+| MW_SMASH_3D_S715_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S955_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S947_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S1129_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S654_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S662_R5 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S5019_R6 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SMASH_3D_S5041_R4 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1414_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1323_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1178_R2 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1172_R2 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1157_R2 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1451_R2 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S1301_R2 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_BUMPS_3D_S2219_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SPLASH_3D_S2202_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SPLASH_3D_S2203_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SPLASH_3D_S2206_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_BUMPS_3D_S2216_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_SPLASH_3D_S2205_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
