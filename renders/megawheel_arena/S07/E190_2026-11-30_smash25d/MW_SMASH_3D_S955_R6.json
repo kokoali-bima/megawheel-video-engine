@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S955_R6",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-04T00:00:00Z",
   "series": "smash25d",
   "seed": 955,
   "render3d": true,
@@ -37,5 +37,7 @@
   "format": "guest35",
   "episode": 190,
   "season": 7,
-  "approved_date": "2026-11-30"
+  "approved_date": "2026-11-30",
+  "youtube_url": "https://www.youtube.com/shorts/9_PLzqxD2TU",
+  "upload_date": "2026-12-02"
 }

@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-01 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-02 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -193,11 +193,11 @@
 | 184 | S07 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-11-30 | 2026-11-30 | 2026-12-01 | UPLOADED_SCHEDULED 2026-12-01T20:00:00Z | https://www.youtube.com/shorts/RY6EndVfIFY |  |  |  |  |
 | 185 | S07 | splash | Nitro, Buster, Rocky | 2026-11-30 | 2026-11-30 | 2026-12-01 | UPLOADED_SCHEDULED 2026-12-02T16:00:00Z | https://www.youtube.com/shorts/uUcN0Dic-IQ |  |  |  |  |
 | 186 | S07 | race25d | Sprinkles, Rocky, Zippy, Tilly | 2026-11-30 | 2026-11-30 | 2026-12-01 | UPLOADED_SCHEDULED 2026-12-02T20:00:00Z | https://www.youtube.com/shorts/5NSGHZq_v9k |  |  |  |  |
-| 187 | S07 | smash25d | Buster, Zippy, Tilly, Grizzly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
-| 188 | S07 | splash | Zippy, Buster, Hydro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
-| 189 | S07 | race25d | Hydro, Grizzly, Siren, Nitro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
-| 190 | S07 | smash25d | Buster, Grizzly, Nitro, Tilly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
-| 191 | S07 | splash | Nitro, Sprinkles, Titan | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
+| 187 | S07 | smash25d | Buster, Zippy, Tilly, Grizzly | 2026-11-30 | 2026-11-30 | 2026-12-02 | UPLOADED_SCHEDULED 2026-12-03T00:00:00Z | https://www.youtube.com/shorts/NuxmaKrgJGs |  |  |  |  |
+| 188 | S07 | splash | Zippy, Buster, Hydro | 2026-11-30 | 2026-11-30 | 2026-12-02 | UPLOADED_SCHEDULED 2026-12-03T16:00:00Z | https://www.youtube.com/shorts/o-S44w0Psh4 |  |  |  |  |
+| 189 | S07 | race25d | Hydro, Grizzly, Siren, Nitro | 2026-11-30 | 2026-11-30 | 2026-12-02 | UPLOADED_SCHEDULED 2026-12-03T20:00:00Z | https://www.youtube.com/shorts/gsXmrJZItng |  |  |  |  |
+| 190 | S07 | smash25d | Buster, Grizzly, Nitro, Tilly | 2026-11-30 | 2026-11-30 | 2026-12-02 | UPLOADED_SCHEDULED 2026-12-04T00:00:00Z | https://www.youtube.com/shorts/9_PLzqxD2TU |  |  |  |  |
+| 191 | S07 | splash | Nitro, Sprinkles, Titan | 2026-11-30 | 2026-11-30 | 2026-12-02 | UPLOADED_SCHEDULED 2026-12-04T16:00:00Z | https://www.youtube.com/shorts/AV5OTCzkyPY |  |  |  |  |
 | 192 | S07 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
 | 193 | S07 | smash25d | Sprinkles, Rocky, Zippy, Nitro | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
 | 194 | S07 | bumps | Zippy, Hydro, Grizzly | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |

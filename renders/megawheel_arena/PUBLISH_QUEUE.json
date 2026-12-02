@@ -1896,37 +1896,52 @@
   {
    "episode": 187,
    "video_id": "MW_SMASH_3D_S715_R6",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-03T00:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Race Champion Grizzly Crashes the Smash Arena! \ud83d\udca5 NEW 3D Graphics | Ep. 187 #Shorts",
+   "upload_started": "2026-12-02T05:00:06.851918+00:00",
+   "url": "https://www.youtube.com/shorts/NuxmaKrgJGs"
   },
   {
    "episode": 188,
    "video_id": "MW_SPLASH_3D_S2203_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-03T16:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Sports Car vs Slippery Splash Zone! Can Zippy Make It? \ud83d\udca6\ud83d\ude97 NEW 3D Graphics | Ep. 188 #Shorts",
+   "upload_started": "2026-12-02T05:00:29.373488+00:00",
+   "url": "https://www.youtube.com/shorts/o-S44w0Psh4"
   },
   {
    "episode": 189,
    "video_id": "MW_RACE_3D_S1172_R3",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-03T20:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Nitro vs the UFO! Who Wins the Race? \ud83c\udfc1 NEW 3D Graphics | Ep. 189 #Shorts",
+   "upload_started": "2026-12-02T05:00:48.164767+00:00",
+   "url": "https://www.youtube.com/shorts/gsXmrJZItng"
   },
   {
    "episode": 190,
    "video_id": "MW_SMASH_3D_S955_R6",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-04T00:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Race Champion Tilly Crashes the Smash Arena! \ud83d\udca5 NEW 3D Graphics | Ep. 190 #Shorts",
+   "upload_started": "2026-12-02T05:01:00.399019+00:00",
+   "url": "https://www.youtube.com/shorts/9_PLzqxD2TU"
   },
   {
    "episode": 191,
    "video_id": "MW_SPLASH_3D_S2206_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-04T16:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Nitro vs the Splash Zone! Who Makes It? \ud83d\ude97\ud83d\udca5 NEW 3D Graphics | Ep. 191 #Shorts",
+   "upload_started": "2026-12-02T05:01:18.796674+00:00",
+   "url": "https://www.youtube.com/shorts/AV5OTCzkyPY"
   },
   {
    "episode": 192,
