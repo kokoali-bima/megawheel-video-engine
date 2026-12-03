@@ -5696,6 +5696,16 @@
    "gpu_seconds": 51.2,
    "wall_seconds": 317.6,
    "cost_usd": 0.0131
+  },
+  {
+   "date": "2026-12-03",
+   "note": "narrator LAB_CH3D_PENDULUM_S022 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 34.0,
+   "wall_seconds": 54.4,
+   "cost_usd": 0.0087
   }
  ]
 }

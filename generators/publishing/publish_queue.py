@@ -40,10 +40,15 @@ PROMO_SERIES = {"story15_trailer"}        # trailer Short of a long episode: OWN
                                           # registry entry), extra to the 3 daily slots (user 2026-10-02: Sat 17:00 ET)
 WEEKLY_LONG_SLOT = (6, 13)                # Sunday (weekday 6), 13:00 ET = Monday 00:00 WIB: long-form only
 LONG_HM = (13, 0)
+# Owner 2026-12-04: one-off slot roles, {"2026-12-08 11": "race"} = New York date + hour -> short | race | smash
+SLOT_OVERRIDES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "SLOT_OVERRIDES.json")
+SLOT_OVERRIDES = json.load(open(SLOT_OVERRIDES_FILE)) if os.path.exists(SLOT_OVERRIDES_FILE) else {}
 
 
 def slot_role(t_utc):
     et = t_utc.astimezone(NY)
+    if f"{et:%Y-%m-%d %H}" in SLOT_OVERRIDES:
+        return SLOT_OVERRIDES[f"{et:%Y-%m-%d %H}"]
     if (et.weekday(), et.hour) == WEEKLY_LONG_SLOT:
         return "long"
     if (et.hour, et.minute) == LONG_HM:                          # 13:00 on other days: no slot
@@ -153,7 +158,8 @@ def plan(start):
             t = dt.datetime.fromisoformat(it["publish_at_utc"].replace("Z", "+00:00"))
             if role_of_item(it) == role:
                 have.add(t.astimezone(NY).date())
-        missing = [str(d_) for d_ in days if d_ not in have]
+        missing = [str(d_) for d_ in days if d_ not in have and any(
+            slot_role(dt.datetime(d_.year, d_.month, d_.day, h, m, tzinfo=NY)) == role for h, m in SLOTS)]
         stock[role] = dict(name=ROLE_NAME[role], ok=not missing, covered_days=STOCK_DAYS - len(missing), missing_days=missing)
         if missing:
             print(f"[queue] PERINGATAN STOK: belum ada {ROLE_NAME[role]} untuk {', '.join(missing)} "
