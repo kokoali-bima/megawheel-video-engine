@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S1129_R6",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-06T00:00:00Z",
   "series": "smash25d",
   "seed": 1129,
   "render3d": true,
@@ -37,5 +37,7 @@
   "format": "guest35",
   "episode": 196,
   "season": 7,
-  "approved_date": "2026-11-30"
+  "approved_date": "2026-11-30",
+  "youtube_url": "https://www.youtube.com/shorts/Ia6rDYpLepE",
+  "upload_date": "2026-12-03"
 }
