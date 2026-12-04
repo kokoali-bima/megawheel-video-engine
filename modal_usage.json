@@ -5706,6 +5706,116 @@
    "gpu_seconds": 34.0,
    "wall_seconds": 54.4,
    "cost_usd": 0.0087
+  },
+  {
+   "date": "2026-12-03",
+   "note": "narrator LAB_R3D_S1745 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 61.8,
+   "wall_seconds": 88.1,
+   "cost_usd": 0.0158
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_R3D_S1752 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 51.1,
+   "wall_seconds": 79.3,
+   "cost_usd": 0.013
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_R3D_S1454 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 46.1,
+   "wall_seconds": 72.1,
+   "cost_usd": 0.0118
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_SPLASH_S2225 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 51.7,
+   "wall_seconds": 79.6,
+   "cost_usd": 0.0132
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_SPLASH_S2225 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 47.7,
+   "wall_seconds": 73.3,
+   "cost_usd": 0.0122
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_DOMINO_S146 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 4,
+   "gpu_seconds": 56.1,
+   "wall_seconds": 81.7,
+   "cost_usd": 0.0143
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_DOMINO_S013 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 37.0,
+   "wall_seconds": 64.9,
+   "cost_usd": 0.0094
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_DUNGEON_S2305 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 47.1,
+   "wall_seconds": 78.2,
+   "cost_usd": 0.012
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_PENDULUM_S127 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 45.1,
+   "wall_seconds": 83.8,
+   "cost_usd": 0.0115
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_PENDULUM_S215 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 41.7,
+   "wall_seconds": 70.1,
+   "cost_usd": 0.0107
+  },
+  {
+   "date": "2026-12-04",
+   "note": "narrator LAB_CH3D_SPLASH_S2344 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 48.1,
+   "wall_seconds": 75.4,
+   "cost_usd": 0.0123
   }
  ]
 }
