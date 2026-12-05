@@ -1,0 +1,40 @@
+{
+  "video_id": "MW_DUNGEON_3D_S2392",
+  "status": "APPROVED",
+  "series": "dungeon",
+  "seed": 2392,
+  "render3d": true,
+  "engine": "dungeon + godot3d challenge (agy_car3d_beamng slate)",
+  "duration": 51.57,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "volcano"
+  },
+  "theme_id": "morning-clear-volcano",
+  "title_base": "Can Nitro Survive Deadly Dungeon Traps? 🚗💥 NEW 3D Graphics",
+  "title": "Can Nitro Survive Deadly Dungeon Traps? 🚗💥 NEW 3D Graphics | Ep. 210 #Shorts",
+  "description": "Can Nitro, Hydro and Buster survive the challenge in NEW 3D graphics? 🚗💥\n\n💬 Comment A if you love the NEW 3D graphics, or B if you prefer the classic look!\n\nWatch till the end for the slow-motion replay! 🎬\n\n🏆 Comment who you think makes it!\n🔔 Subscribe to MegaWheel Arena for new car challenges every week.\n\n#Shorts #3DCars #CarChallenge #CartoonCars #3DAnimation #MonsterTruck #MegaWheelArena",
+  "tags": [
+    "3D cars",
+    "car challenge",
+    "cartoon cars",
+    "animated cars",
+    "monster truck",
+    "crash test",
+    "physics simulation",
+    "car crash",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts",
+    "dungeon"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S07/E210_2026-12-05_dungeon/MW_DUNGEON_3D_S2392.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S07/E210_2026-12-05_dungeon/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
+  "episode": 210,
+  "season": 7,
+  "approved_date": "2026-12-05",
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E210_2026-12-05_dungeon/thumb.jpg"
+}

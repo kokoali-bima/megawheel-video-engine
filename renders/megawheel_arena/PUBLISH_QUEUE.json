@@ -2054,11 +2054,116 @@
    "url": "https://www.youtube.com/shorts/UZg1D3A_YF4"
   },
   {
+   "episode": 203,
+   "video_id": "MW_PENDULUM_3D_S022",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-08T20:00:00Z",
+   "role": "short"
+  },
+  {
    "episode": 202,
    "video_id": "MW_SMASH_3D_S5041_R5",
    "status": "QUEUED",
    "publish_at_utc": "2026-12-09T00:00:00Z",
    "role": "smash"
+  },
+  {
+   "episode": 204,
+   "video_id": "MW_DOMINO_3D_S010",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-09T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 205,
+   "video_id": "MW_SPLASH_3D_S2450",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-10T00:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 206,
+   "video_id": "MW_DUNGEON_3D_S2305",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-10T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 207,
+   "video_id": "MW_PENDULUM_3D_S284",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-11T00:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 208,
+   "video_id": "MW_BUMPS_3D_S2224",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-11T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 209,
+   "video_id": "MW_DOMINO_3D_S062",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-11T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 210,
+   "video_id": "MW_DUNGEON_3D_S2392",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-12T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 211,
+   "video_id": "MW_SPLASH_3D_S2225",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-12T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 212,
+   "video_id": "MW_PENDULUM_3D_S289",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-13T00:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 213,
+   "video_id": "MW_BUMPS_3D_S2307",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-13T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 214,
+   "video_id": "MW_DOMINO_3D_S207",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-13T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 215,
+   "video_id": "MW_DUNGEON_3D_S2440",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-14T16:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 216,
+   "video_id": "MW_PENDULUM_3D_S244",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-14T20:00:00Z",
+   "role": "short"
+  },
+  {
+   "episode": 217,
+   "video_id": "MW_SPLASH_3D_S2344",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-15T00:00:00Z",
+   "role": "short"
   }
  ]
 }

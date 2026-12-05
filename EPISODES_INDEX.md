@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-04 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-05 04:16) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -216,6 +216,21 @@
 | 200 | `MW_RACE_3D_S1301_R3` | race25d | UPLOADED_SCHEDULED 2026-12-07T20:00:00Z | Mon 2026-12-07 15:00 | https://www.youtube.com/shorts/oxhIwhV0rGY |
 | 201 | `MW_SMASH_3D_S662_R6` | smash25d | UPLOADED_SCHEDULED 2026-12-08T00:00:00Z | Mon 2026-12-07 19:00 | https://www.youtube.com/shorts/UZg1D3A_YF4 |
 | 202 | `MW_SMASH_3D_S5041_R5` | smash25d | APPROVED | Tue 2026-12-08 19:00 |  |
+| 203 | `MW_PENDULUM_3D_S022` | pendulum | APPROVED | Tue 2026-12-08 15:00 |  |
+| 204 | `MW_DOMINO_3D_S010` | domino | APPROVED | Wed 2026-12-09 15:00 |  |
+| 205 | `MW_SPLASH_3D_S2450` | splash | APPROVED | Wed 2026-12-09 19:00 |  |
+| 206 | `MW_DUNGEON_3D_S2305` | dungeon | APPROVED | Thu 2026-12-10 15:00 |  |
+| 207 | `MW_PENDULUM_3D_S284` | pendulum | APPROVED | Thu 2026-12-10 19:00 |  |
+| 208 | `MW_BUMPS_3D_S2224` | bumps | APPROVED | Fri 2026-12-11 11:00 |  |
+| 209 | `MW_DOMINO_3D_S062` | domino | APPROVED | Fri 2026-12-11 15:00 |  |
+| 210 | `MW_DUNGEON_3D_S2392` | dungeon | APPROVED | Sat 2026-12-12 11:00 |  |
+| 211 | `MW_SPLASH_3D_S2225` | splash | APPROVED | Sat 2026-12-12 15:00 |  |
+| 212 | `MW_PENDULUM_3D_S289` | pendulum | APPROVED | Sat 2026-12-12 19:00 |  |
+| 213 | `MW_BUMPS_3D_S2307` | bumps | APPROVED | Sun 2026-12-13 11:00 |  |
+| 214 | `MW_DOMINO_3D_S207` | domino | APPROVED | Sun 2026-12-13 15:00 |  |
+| 215 | `MW_DUNGEON_3D_S2440` | dungeon | APPROVED | Mon 2026-12-14 11:00 |  |
+| 216 | `MW_PENDULUM_3D_S244` | pendulum | APPROVED | Mon 2026-12-14 15:00 |  |
+| 217 | `MW_SPLASH_3D_S2344` | splash | APPROVED | Mon 2026-12-14 19:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -2846,6 +2861,201 @@
 - **Tokoh dan hasil:** Level 1: Rocky (monster) → p4+wreck; Level 2: Zippy (sports) → p3+wreck; Level 3 (juara): Siren (police) → p2+wreck; Level 4: dozer (dozer) → win
 - **Status:** APPROVED (approve 2026-11-30)
 - **Antrian:** QUEUED 2026-12-09T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 203 — `MW_PENDULUM_3D_S022`
+
+- **Judul YouTube:** Taxi vs A Giant Swinging Wrecking Ball! Can Tilly Make It? 💥 NEW 3D Graphics | Ep. 203 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E203_2026-12-05_pendulum/MW_PENDULUM_3D_S022.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E203_2026-12-05_pendulum/MW_PENDULUM_3D_S022.json` · audit: `renders/megawheel_arena/S07/E203_2026-12-05_pendulum/MW_PENDULUM_3D_S022_audit.md`
+- **Season / seri / seed:** S07 / pendulum / 22
+- **Tema / narator:** morning-clear-city / 
+- **Durasi:** 53.1 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → smash@obs0; Level 2: Hydro (firetruck) → smash@obs1; Level 3 (juara): Sprinkles (icecream) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-08T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 204 — `MW_DOMINO_3D_S010`
+
+- **Judul YouTube:** Police Car vs A Wave Of Giant Falling Dominoes! Can Siren Make It? 🁢 | Ep. 204 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E204_2026-12-05_domino/MW_DOMINO_3D_S010.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E204_2026-12-05_domino/MW_DOMINO_3D_S010.json` · audit: `renders/megawheel_arena/S07/E204_2026-12-05_domino/MW_DOMINO_3D_S010_audit.md`
+- **Season / seri / seed:** S07 / domino / 10
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 47.6 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Nitro (f1) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-09T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 205 — `MW_SPLASH_3D_S2450`
+
+- **Judul YouTube:** Will Siren Make It Past the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 205 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E205_2026-12-05_splash/MW_SPLASH_3D_S2450.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E205_2026-12-05_splash/MW_SPLASH_3D_S2450.json` · audit: `renders/megawheel_arena/S07/E205_2026-12-05_splash/MW_SPLASH_3D_S2450_audit.md`
+- **Season / seri / seed:** S07 / splash / 2450
+- **Tema / narator:** noon-rain-mountains / 
+- **Durasi:** 50.73 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → pit@obs0; Level 2: Titan (bigrig) → stuck@obs1; Level 3 (juara): Buster (bus) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-10T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 206 — `MW_DUNGEON_3D_S2305`
+
+- **Judul YouTube:** Race Car vs Deadly Dungeon Traps! Can Nitro Make It? 🪓🌋 NEW 3D Graphics | Ep. 206 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E206_2026-12-05_dungeon/MW_DUNGEON_3D_S2305.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E206_2026-12-05_dungeon/MW_DUNGEON_3D_S2305.json` · audit: `renders/megawheel_arena/S07/E206_2026-12-05_dungeon/MW_DUNGEON_3D_S2305_audit.md`
+- **Season / seri / seed:** S07 / dungeon / 2305
+- **Tema / narator:** noon-clear-volcano / 
+- **Durasi:** 47.43 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Hydro (firetruck) → chop@obs1; Level 3 (juara): Titan (bigrig) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-10T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 207 — `MW_PENDULUM_3D_S284`
+
+- **Judul YouTube:** Will Siren the Police Car Survive A Giant Swinging Wrecking Ball? 💥 | Ep. 207 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E207_2026-12-05_pendulum/MW_PENDULUM_3D_S284.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E207_2026-12-05_pendulum/MW_PENDULUM_3D_S284.json` · audit: `renders/megawheel_arena/S07/E207_2026-12-05_pendulum/MW_PENDULUM_3D_S284_audit.md`
+- **Season / seri / seed:** S07 / pendulum / 284
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 52.13 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → smash@obs0; Level 2: Titan (bigrig) → smash@obs1; Level 3 (juara): Tilly (taxi) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-11T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 208 — `MW_BUMPS_3D_S2224`
+
+- **Judul YouTube:** Can Nitro Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 208 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E208_2026-12-05_bumps/MW_BUMPS_3D_S2224.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E208_2026-12-05_bumps/MW_BUMPS_3D_S2224.json` · audit: `renders/megawheel_arena/S07/E208_2026-12-05_bumps/MW_BUMPS_3D_S2224_audit.md`
+- **Season / seri / seed:** S07 / bumps / 2224
+- **Tema / narator:** morning-clear-countryside / 
+- **Durasi:** 50.6 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-11T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 209 — `MW_DOMINO_3D_S062`
+
+- **Judul YouTube:** Will Tilly the Taxi Survive A Wave Of Giant Falling Dominoes? 🁢 | Ep. 209 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E209_2026-12-05_domino/MW_DOMINO_3D_S062.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E209_2026-12-05_domino/MW_DOMINO_3D_S062.json` · audit: `renders/megawheel_arena/S07/E209_2026-12-05_domino/MW_DOMINO_3D_S062_audit.md`
+- **Season / seri / seed:** S07 / domino / 62
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 47.17 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Siren (police) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-11T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 210 — `MW_DUNGEON_3D_S2392`
+
+- **Judul YouTube:** Can Nitro Survive Deadly Dungeon Traps? 🚗💥 NEW 3D Graphics | Ep. 210 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S07/E210_2026-12-05_dungeon/MW_DUNGEON_3D_S2392.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S07/E210_2026-12-05_dungeon/MW_DUNGEON_3D_S2392.json` · audit: `renders/megawheel_arena/S07/E210_2026-12-05_dungeon/MW_DUNGEON_3D_S2392_audit.md`
+- **Season / seri / seed:** S07 / dungeon / 2392
+- **Tema / narator:** morning-clear-volcano / 
+- **Durasi:** 51.57 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Hydro (firetruck) → chop@obs1; Level 3 (juara): Buster (bus) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-12T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 211 — `MW_SPLASH_3D_S2225`
+
+- **Judul YouTube:** The Splash Zone: Can Siren Make It? 🚗💥 NEW 3D Graphics | Ep. 211 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E211_2026-12-05_splash/MW_SPLASH_3D_S2225.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E211_2026-12-05_splash/MW_SPLASH_3D_S2225.json` · audit: `renders/megawheel_arena/S08/E211_2026-12-05_splash/MW_SPLASH_3D_S2225_audit.md`
+- **Season / seri / seed:** S08 / splash / 2225
+- **Tema / narator:** sunset-snow-countryside / 
+- **Durasi:** 56.03 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Sprinkles (icecream) → pit@obs1; Level 3 (juara): Hydro (firetruck) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-12T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 212 — `MW_PENDULUM_3D_S289`
+
+- **Judul YouTube:** Can Nitro Survive a Giant Wrecking Ball? 🚗💥 NEW 3D Graphics | Ep. 212 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E212_2026-12-05_pendulum/MW_PENDULUM_3D_S289.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E212_2026-12-05_pendulum/MW_PENDULUM_3D_S289.json` · audit: `renders/megawheel_arena/S08/E212_2026-12-05_pendulum/MW_PENDULUM_3D_S289_audit.md`
+- **Season / seri / seed:** S08 / pendulum / 289
+- **Tema / narator:** morning-clear-city / 
+- **Durasi:** 53.03 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Siren (police) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-13T00:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 213 — `MW_BUMPS_3D_S2307`
+
+- **Judul YouTube:** Can Siren the Police Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 213 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E213_2026-12-05_bumps/MW_BUMPS_3D_S2307.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E213_2026-12-05_bumps/MW_BUMPS_3D_S2307.json` · audit: `renders/megawheel_arena/S08/E213_2026-12-05_bumps/MW_BUMPS_3D_S2307_audit.md`
+- **Season / seri / seed:** S08 / bumps / 2307
+- **Tema / narator:** morning-clear-mountains / 
+- **Durasi:** 49.03 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-13T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 214 — `MW_DOMINO_3D_S207`
+
+- **Judul YouTube:** Can Tilly the Taxi Survive A Wave Of Giant Falling Dominoes? 🁢 NEW 3D Graphics | Ep. 214 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E214_2026-12-05_domino/MW_DOMINO_3D_S207.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E214_2026-12-05_domino/MW_DOMINO_3D_S207.json` · audit: `renders/megawheel_arena/S08/E214_2026-12-05_domino/MW_DOMINO_3D_S207_audit.md`
+- **Season / seri / seed:** S08 / domino / 207
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 47.2 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Sprinkles (icecream) → chop@obs1; Level 3 (juara): Zippy (sports) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-13T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 215 — `MW_DUNGEON_3D_S2440`
+
+- **Judul YouTube:** Can Zippy Survive Deadly Dungeon Traps? 🚗💥 NEW 3D Graphics | Ep. 215 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E215_2026-12-05_dungeon/MW_DUNGEON_3D_S2440.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E215_2026-12-05_dungeon/MW_DUNGEON_3D_S2440.json` · audit: `renders/megawheel_arena/S08/E215_2026-12-05_dungeon/MW_DUNGEON_3D_S2440_audit.md`
+- **Season / seri / seed:** S08 / dungeon / 2440
+- **Tema / narator:** sunset-clear-volcano / 
+- **Durasi:** 50.32 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → smash@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Hydro (firetruck) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-14T16:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 216 — `MW_PENDULUM_3D_S244`
+
+- **Judul YouTube:** Nitro vs a Giant Wrecking Ball! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 216 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E216_2026-12-05_pendulum/MW_PENDULUM_3D_S244.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E216_2026-12-05_pendulum/MW_PENDULUM_3D_S244.json` · audit: `renders/megawheel_arena/S08/E216_2026-12-05_pendulum/MW_PENDULUM_3D_S244_audit.md`
+- **Season / seri / seed:** S08 / pendulum / 244
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 52.63 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Titan (bigrig) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-14T20:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 217 — `MW_SPLASH_3D_S2344`
+
+- **Judul YouTube:** Can Zippy Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 217 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E217_2026-12-05_splash/MW_SPLASH_3D_S2344.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E217_2026-12-05_splash/MW_SPLASH_3D_S2344.json` · audit: `renders/megawheel_arena/S08/E217_2026-12-05_splash/MW_SPLASH_3D_S2344_audit.md`
+- **Season / seri / seed:** S08 / splash / 2344
+- **Tema / narator:** morning-rain-mountains / 
+- **Durasi:** 55.4 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → crash@obs0; Level 2: Hydro (firetruck) → pit@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-12-05)
+- **Antrian:** QUEUED 2026-12-15T00:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`
