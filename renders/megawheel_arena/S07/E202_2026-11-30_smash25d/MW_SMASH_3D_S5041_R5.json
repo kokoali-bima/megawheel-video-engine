@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S5041_R5",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-09T00:00:00Z",
   "series": "smash25d",
   "seed": 5041,
   "render3d": true,
@@ -37,5 +37,7 @@
   "format": "guest35",
   "episode": 202,
   "season": 7,
-  "approved_date": "2026-11-30"
+  "approved_date": "2026-11-30",
+  "youtube_url": "https://www.youtube.com/shorts/mTzpxogFRmo",
+  "upload_date": "2026-12-05"
 }

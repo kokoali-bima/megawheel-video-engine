@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SPLASH_3D_S2450",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-10T00:00:00Z",
   "series": "splash",
   "seed": 2450,
   "render3d": true,
@@ -36,5 +36,7 @@
   "episode": 205,
   "season": 7,
   "approved_date": "2026-12-05",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E205_2026-12-05_splash/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E205_2026-12-05_splash/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/t_s1_Qj7QtM",
+  "upload_date": "2026-12-05"
 }

@@ -1,6 +1,6 @@
 {
   "video_id": "MW_DUNGEON_3D_S2305",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-10T20:00:00Z",
   "series": "dungeon",
   "seed": 2305,
   "render3d": true,
@@ -36,5 +36,7 @@
   "episode": 206,
   "season": 7,
   "approved_date": "2026-12-05",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E206_2026-12-05_dungeon/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E206_2026-12-05_dungeon/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/zNs8OccJSRM",
+  "upload_date": "2026-12-05"
 }

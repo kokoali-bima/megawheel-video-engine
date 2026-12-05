@@ -2056,37 +2056,52 @@
   {
    "episode": 203,
    "video_id": "MW_PENDULUM_3D_S022",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-08T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Taxi vs A Giant Swinging Wrecking Ball! Can Tilly Make It? \ud83d\udca5 NEW 3D Graphics | Ep. 203 #Shorts",
+   "upload_started": "2026-12-05T05:00:08.707271+00:00",
+   "url": "https://www.youtube.com/shorts/bEaQc0JDkmY"
   },
   {
    "episode": 202,
    "video_id": "MW_SMASH_3D_S5041_R5",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-09T00:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Mystery Guest Dozer Crashes the Smash Arena! \ud83d\udca5 NEW 3D Graphics | Ep. 202 #Shorts",
+   "upload_started": "2026-12-05T05:00:33.728179+00:00",
+   "url": "https://www.youtube.com/shorts/mTzpxogFRmo"
   },
   {
    "episode": 204,
    "video_id": "MW_DOMINO_3D_S010",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-09T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Police Car vs A Wave Of Giant Falling Dominoes! Can Siren Make It? \ud83c\udc62 | Ep. 204 #Shorts",
+   "upload_started": "2026-12-05T05:00:50.409499+00:00",
+   "url": "https://www.youtube.com/shorts/aETNyM0cjkE"
   },
   {
    "episode": 205,
    "video_id": "MW_SPLASH_3D_S2450",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-10T00:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Siren Make It Past the Splash Zone? \ud83d\ude97\ud83d\udca5 NEW 3D Graphics | Ep. 205 #Shorts",
+   "upload_started": "2026-12-05T05:01:12.426139+00:00",
+   "url": "https://www.youtube.com/shorts/t_s1_Qj7QtM"
   },
   {
    "episode": 206,
    "video_id": "MW_DUNGEON_3D_S2305",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-10T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Race Car vs Deadly Dungeon Traps! Can Nitro Make It? \ud83e\ude93\ud83c\udf0b NEW 3D Graphics | Ep. 206 #Shorts",
+   "upload_started": "2026-12-05T05:01:33.345683+00:00",
+   "url": "https://www.youtube.com/shorts/zNs8OccJSRM"
   },
   {
    "episode": 207,

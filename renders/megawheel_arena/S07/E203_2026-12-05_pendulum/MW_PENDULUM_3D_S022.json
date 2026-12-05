@@ -1,6 +1,6 @@
 {
   "video_id": "MW_PENDULUM_3D_S022",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-08T20:00:00Z",
   "series": "pendulum",
   "seed": 22,
   "render3d": true,
@@ -36,5 +36,7 @@
   "episode": 203,
   "season": 7,
   "approved_date": "2026-12-05",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E203_2026-12-05_pendulum/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E203_2026-12-05_pendulum/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/bEaQc0JDkmY",
+  "upload_date": "2026-12-05"
 }

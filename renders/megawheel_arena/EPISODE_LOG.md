@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-05 04:15). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-05 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -208,11 +208,11 @@
 | 199 | S07 | smash25d | Buster, Grizzly, Nitro, Zippy | 2026-11-30 | 2026-11-30 | 2026-12-04 | UPLOADED_SCHEDULED 2026-12-07T00:00:00Z | https://www.youtube.com/shorts/dqCkAt67xA0 |  |  |  |  |
 | 200 | S07 | race25d | Sprinkles, Rocky, Tilly, Zippy | 2026-11-30 | 2026-11-30 | 2026-12-04 | UPLOADED_SCHEDULED 2026-12-07T20:00:00Z | https://www.youtube.com/shorts/oxhIwhV0rGY |  |  |  |  |
 | 201 | S07 | smash25d | Rocky, Tilly, Zippy, Buster | 2026-11-30 | 2026-11-30 | 2026-12-04 | UPLOADED_SCHEDULED 2026-12-08T00:00:00Z | https://www.youtube.com/shorts/UZg1D3A_YF4 |  |  |  |  |
-| 202 | S07 | smash25d | Rocky, Zippy, Siren, dozer | 2026-11-30 | 2026-11-30 |  | APPROVED |  |  |  |  |  |
-| 203 | S07 | pendulum | Tilly, Hydro, Sprinkles | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 204 | S07 | domino | Siren, Titan, Nitro | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 205 | S07 | splash | Siren, Titan, Buster | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 206 | S07 | dungeon | Nitro, Hydro, Titan | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
+| 202 | S07 | smash25d | Rocky, Zippy, Siren, dozer | 2026-11-30 | 2026-11-30 | 2026-12-05 | UPLOADED_SCHEDULED 2026-12-09T00:00:00Z | https://www.youtube.com/shorts/mTzpxogFRmo |  |  |  |  |
+| 203 | S07 | pendulum | Tilly, Hydro, Sprinkles | 2026-12-05 | 2026-12-05 | 2026-12-05 | UPLOADED_SCHEDULED 2026-12-08T20:00:00Z | https://www.youtube.com/shorts/bEaQc0JDkmY |  |  |  |  |
+| 204 | S07 | domino | Siren, Titan, Nitro | 2026-12-05 | 2026-12-05 | 2026-12-05 | UPLOADED_SCHEDULED 2026-12-09T20:00:00Z | https://www.youtube.com/shorts/aETNyM0cjkE |  |  |  |  |
+| 205 | S07 | splash | Siren, Titan, Buster | 2026-12-05 | 2026-12-05 | 2026-12-05 | UPLOADED_SCHEDULED 2026-12-10T00:00:00Z | https://www.youtube.com/shorts/t_s1_Qj7QtM |  |  |  |  |
+| 206 | S07 | dungeon | Nitro, Hydro, Titan | 2026-12-05 | 2026-12-05 | 2026-12-05 | UPLOADED_SCHEDULED 2026-12-10T20:00:00Z | https://www.youtube.com/shorts/zNs8OccJSRM |  |  |  |  |
 | 207 | S07 | pendulum | Siren, Titan, Tilly | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
 | 208 | S07 | bumps | Nitro, Hydro, Grizzly | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
 | 209 | S07 | domino | Tilly, Titan, Siren | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |

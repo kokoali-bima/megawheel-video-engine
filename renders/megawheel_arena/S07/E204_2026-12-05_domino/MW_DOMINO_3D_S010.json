@@ -1,6 +1,6 @@
 {
   "video_id": "MW_DOMINO_3D_S010",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-09T20:00:00Z",
   "series": "domino",
   "seed": 10,
   "render3d": true,
@@ -36,5 +36,7 @@
   "episode": 204,
   "season": 7,
   "approved_date": "2026-12-05",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E204_2026-12-05_domino/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E204_2026-12-05_domino/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/aETNyM0cjkE",
+  "upload_date": "2026-12-05"
 }

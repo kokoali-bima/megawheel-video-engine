@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-04T05:03:36Z",
+  "finished_utc": "2026-12-05T05:03:53Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-05T04:16:39Z",
+ "updated_utc": "2026-12-05T05:03:53Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -37,9 +37,9 @@
   }
  },
  "queue": {
-  "SCHEDULED": 205,
+  "SCHEDULED": 210,
   "DELETED": 1,
-  "QUEUED": 16
+  "QUEUED": 11
  },
  "next_uploads": [
   {
