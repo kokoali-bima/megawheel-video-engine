@@ -4588,11 +4588,11 @@ def draw_hud(ctx, L, li, st, tl, gt, mode, car_x):
     outro_t = L.get("outro_t")
     if ev["type"] == "win" and st >= ev["t"]:
         draw_confetti(ctx, st - ev["t"])
-    if st >= badge_t and (outro_t is None or st < outro_t + 0.3):
+    if st >= badge_t and (outro_t is None or st < outro_t):  # owner 2026-12-05: WINNER! is gone before the end card
         ctx.push_group()
         draw_badge(ctx, "win" if ev["type"] == "win" else "fail", st - badge_t)
         ctx.pop_group_to_source()
-        ctx.paint_with_alpha(1.0 if outro_t is None else max(0.0, min(1.0, (outro_t + 0.3 - st) / 0.3)))
+        ctx.paint_with_alpha(1.0 if outro_t is None else max(0.0, min(1.0, (outro_t - st) / 0.3)))
     if outro_t is not None and st >= outro_t:
         a = st - outro_t
         s = ease_out_back(a / 0.4)

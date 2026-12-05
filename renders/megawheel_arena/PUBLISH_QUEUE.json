@@ -2106,9 +2106,10 @@
   {
    "episode": 207,
    "video_id": "MW_PENDULUM_3D_S284",
-   "status": "QUEUED",
+   "status": "HOLD",
    "publish_at_utc": "2026-12-11T00:00:00Z",
-   "role": "short"
+   "role": "short",
+   "note": "reviewer FAIL 2026-12-05: fix + re-review before upload"
   },
   {
    "episode": 208,
@@ -2120,9 +2121,10 @@
   {
    "episode": 209,
    "video_id": "MW_DOMINO_3D_S062",
-   "status": "QUEUED",
+   "status": "HOLD",
    "publish_at_utc": "2026-12-11T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "note": "reviewer FAIL 2026-12-05: fix + re-review before upload"
   },
   {
    "episode": 210,

@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-05 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-05 10:22) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -2925,7 +2925,7 @@
 - **Durasi:** 52.13 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → smash@obs0; Level 2: Titan (bigrig) → smash@obs1; Level 3 (juara): Tilly (taxi) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-11T00:00:00Z
+- **Antrian:** HOLD 2026-12-11T00:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 208 — `MW_BUMPS_3D_S2224`
@@ -2951,7 +2951,7 @@
 - **Durasi:** 47.17 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Siren (police) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-11T20:00:00Z
+- **Antrian:** HOLD 2026-12-11T20:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 210 — `MW_DUNGEON_3D_S2392`
