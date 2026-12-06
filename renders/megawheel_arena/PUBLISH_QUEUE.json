@@ -2056,9 +2056,12 @@
   {
    "episode": 218,
    "video_id": "MW_RACE_3D_S1454",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-08T16:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Can Grizzly Survive the Meteors? \ud83c\udfc1 NEW 3D Graphics | Ep. 218 #Shorts",
+   "upload_started": "2026-12-06T05:00:08.895006+00:00",
+   "url": "https://www.youtube.com/shorts/PO_XBH_BqDc"
   },
   {
    "episode": 203,
@@ -2083,9 +2086,12 @@
   {
    "episode": 204,
    "video_id": "MW_DOMINO_3D_S010_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-09T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Police Car vs A Wave Of Giant Falling Dominoes! Can Siren Make It? \ud83c\udc62 | Ep. 204 #Shorts",
+   "upload_started": "2026-12-06T05:00:23.760536+00:00",
+   "url": "https://www.youtube.com/shorts/PCel9KVdJwI"
   },
   {
    "episode": 205,
@@ -2110,23 +2116,32 @@
   {
    "episode": 207,
    "video_id": "MW_PENDULUM_3D_S284_R3",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-11T00:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Siren the Police Car Survive A Giant Swinging Wrecking Ball? \ud83d\udca5 | Ep. 207 #Shorts",
+   "upload_started": "2026-12-06T05:00:40.315503+00:00",
+   "url": "https://www.youtube.com/shorts/8Ha1vyFc5sw"
   },
   {
    "episode": 208,
    "video_id": "MW_BUMPS_3D_S2224_R3",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-11T16:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can Nitro Survive Giant Speed Bumps? \ud83d\ude97\ud83d\udca5 NEW 3D Graphics | Ep. 208 #Shorts",
+   "upload_started": "2026-12-06T05:00:57.363750+00:00",
+   "url": "https://www.youtube.com/shorts/rpphgxIS0fk"
   },
   {
    "episode": 209,
    "video_id": "MW_DOMINO_3D_S062_R3",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-11T20:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Tilly the Taxi Survive A Wave Of Giant Falling Dominoes? \ud83c\udc62 | Ep. 209 #Shorts",
+   "upload_started": "2026-12-06T05:01:15.829739+00:00",
+   "url": "https://www.youtube.com/shorts/CIjYStqmb_I"
   },
   {
    "episode": 219,

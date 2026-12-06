@@ -1,6 +1,6 @@
 {
   "video_id": "MW_BUMPS_3D_S2224_R3",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-11T16:00:00Z",
   "series": "bumps",
   "seed": 2224,
   "render3d": true,
@@ -37,5 +37,7 @@
   "season": 7,
   "approved_date": "2026-12-06",
   "replaces": "MW_BUMPS_3D_S2224_R2",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E208_2026-12-06_bumps/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S07/E208_2026-12-06_bumps/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/rpphgxIS0fk",
+  "upload_date": "2026-12-06"
 }

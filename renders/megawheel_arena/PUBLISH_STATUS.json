@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-05T05:03:53Z",
+  "finished_utc": "2026-12-06T05:03:28Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-06T00:52:44Z",
+ "updated_utc": "2026-12-06T05:03:28Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -27,16 +27,18 @@
    },
    "smash": {
     "name": "SMASH smash25d (19:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2026-12-13"
+    ]
    }
   }
  },
  "queue": {
-  "SCHEDULED": 209,
+  "SCHEDULED": 214,
   "DELETED": 1,
-  "QUEUED": 14
+  "QUEUED": 9
  },
  "next_uploads": [
   {
@@ -79,7 +81,7 @@
    "episode": 218,
    "role": "race",
    "publish_at_utc": "2026-12-08T16:00:00Z",
-   "status": "QUEUED"
+   "status": "SCHEDULED"
   },
   {
    "episode": 203,

@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-06 00:52) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-06 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -217,12 +217,12 @@
 | 201 | `MW_SMASH_3D_S662_R6` | smash25d | UPLOADED_SCHEDULED 2026-12-08T00:00:00Z | Mon 2026-12-07 19:00 | https://www.youtube.com/shorts/UZg1D3A_YF4 |
 | 202 | `MW_SMASH_3D_S5041_R5` | smash25d | UPLOADED_SCHEDULED 2026-12-09T00:00:00Z | Tue 2026-12-08 19:00 | https://www.youtube.com/shorts/mTzpxogFRmo |
 | 203 | `MW_PENDULUM_3D_S022` | pendulum | UPLOADED_SCHEDULED 2026-12-08T20:00:00Z | Tue 2026-12-08 15:00 | https://www.youtube.com/shorts/bEaQc0JDkmY |
-| 204 | `MW_DOMINO_3D_S010_R2` | domino | APPROVED | Wed 2026-12-09 15:00 |  |
+| 204 | `MW_DOMINO_3D_S010_R2` | domino | UPLOADED_SCHEDULED 2026-12-09T20:00:00Z | Wed 2026-12-09 15:00 | https://www.youtube.com/shorts/PCel9KVdJwI |
 | 205 | `MW_SPLASH_3D_S2450` | splash | UPLOADED_SCHEDULED 2026-12-10T00:00:00Z | Wed 2026-12-09 19:00 | https://www.youtube.com/shorts/t_s1_Qj7QtM |
 | 206 | `MW_DUNGEON_3D_S2305` | dungeon | UPLOADED_SCHEDULED 2026-12-10T20:00:00Z | Thu 2026-12-10 15:00 | https://www.youtube.com/shorts/zNs8OccJSRM |
-| 207 | `MW_PENDULUM_3D_S284_R3` | pendulum | APPROVED | Thu 2026-12-10 19:00 |  |
-| 208 | `MW_BUMPS_3D_S2224_R3` | bumps | APPROVED | Fri 2026-12-11 11:00 |  |
-| 209 | `MW_DOMINO_3D_S062_R3` | domino | APPROVED | Fri 2026-12-11 15:00 |  |
+| 207 | `MW_PENDULUM_3D_S284_R3` | pendulum | UPLOADED_SCHEDULED 2026-12-11T00:00:00Z | Thu 2026-12-10 19:00 | https://www.youtube.com/shorts/8Ha1vyFc5sw |
+| 208 | `MW_BUMPS_3D_S2224_R3` | bumps | UPLOADED_SCHEDULED 2026-12-11T16:00:00Z | Fri 2026-12-11 11:00 | https://www.youtube.com/shorts/rpphgxIS0fk |
+| 209 | `MW_DOMINO_3D_S062_R3` | domino | UPLOADED_SCHEDULED 2026-12-11T20:00:00Z | Fri 2026-12-11 15:00 | https://www.youtube.com/shorts/CIjYStqmb_I |
 | 210 | `MW_DUNGEON_3D_S2392_R2` | dungeon | APPROVED | Sat 2026-12-12 11:00 |  |
 | 211 | `MW_SPLASH_3D_S2225_R2` | splash | APPROVED | Sat 2026-12-12 15:00 |  |
 | 212 | `MW_PENDULUM_3D_S289_R2` | pendulum | APPROVED | Sat 2026-12-12 19:00 |  |
@@ -231,7 +231,7 @@
 | 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | APPROVED | Mon 2026-12-14 11:00 |  |
 | 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | APPROVED | Mon 2026-12-14 15:00 |  |
 | 217 | `MW_SPLASH_3D_S2344_R2` | splash | APPROVED | Mon 2026-12-14 19:00 |  |
-| 218 | `MW_RACE_3D_S1454` | race25d | APPROVED | Tue 2026-12-08 11:00 |  |
+| 218 | `MW_RACE_3D_S1454` | race25d | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | Tue 2026-12-08 11:00 | https://www.youtube.com/shorts/PO_XBH_BqDc |
 | 219 | `MW_SMASH_3D_S5757` | smash25d | APPROVED | Fri 2026-12-11 19:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
@@ -2887,9 +2887,9 @@
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 47.6 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Nitro (f1) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-09T20:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-09T20:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-09T20:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/PCel9KVdJwI
 
 ## Ep. 205 — `MW_SPLASH_3D_S2450`
 
@@ -2926,9 +2926,9 @@
 - **Tema / narator:** noon-clear-city / 
 - **Durasi:** 52.13 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → smash@obs0; Level 2: Titan (bigrig) → smash@obs1; Level 3 (juara): Tilly (taxi) → win
-- **Status:** APPROVED (approve 2026-12-06)
-- **Antrian:** QUEUED 2026-12-11T00:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-11T00:00:00Z (approve 2026-12-06)
+- **Antrian:** SCHEDULED 2026-12-11T00:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/8Ha1vyFc5sw
 
 ## Ep. 208 — `MW_BUMPS_3D_S2224_R3`
 
@@ -2939,9 +2939,9 @@
 - **Tema / narator:** morning-clear-countryside / 
 - **Durasi:** 50.6 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
-- **Status:** APPROVED (approve 2026-12-06)
-- **Antrian:** QUEUED 2026-12-11T16:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-11T16:00:00Z (approve 2026-12-06)
+- **Antrian:** SCHEDULED 2026-12-11T16:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/rpphgxIS0fk
 
 ## Ep. 209 — `MW_DOMINO_3D_S062_R3`
 
@@ -2952,9 +2952,9 @@
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 47.17 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Siren (police) → win
-- **Status:** APPROVED (approve 2026-12-06)
-- **Antrian:** QUEUED 2026-12-11T20:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-11T20:00:00Z (approve 2026-12-06)
+- **Antrian:** SCHEDULED 2026-12-11T20:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/CIjYStqmb_I
 
 ## Ep. 210 — `MW_DUNGEON_3D_S2392_R2`
 
@@ -3069,9 +3069,9 @@
 - **Tema / narator:** night-clear-beach / 
 - **Durasi:** 34.77 s
 - **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → p4+laser; Level 2: Grizzly (monster2) → p3+meteor; Level 3 (juara): Tilly (taxi) → p2+dodge; Level 4: Siren (police) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-08T16:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-08T16:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-08T16:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/PO_XBH_BqDc
 
 ## Ep. 219 — `MW_SMASH_3D_S5757`
 
