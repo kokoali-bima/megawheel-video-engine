@@ -1,0 +1,41 @@
+{
+  "video_id": "MW_DOMINO_3D_S207",
+  "status": "REPLACED",
+  "series": "domino",
+  "seed": 207,
+  "render3d": true,
+  "engine": "domino + godot3d challenge (agy_car3d_beamng slate)",
+  "duration": 47.2,
+  "theme": {
+    "time": "night",
+    "weather": "clear",
+    "location": "city"
+  },
+  "theme_id": "night-clear-city",
+  "title_base": "Can Tilly the Taxi Survive A Wave Of Giant Falling Dominoes? 🁢 NEW 3D Graphics",
+  "title": "Can Tilly the Taxi Survive A Wave Of Giant Falling Dominoes? 🁢 NEW 3D Graphics | Ep. 214 #Shorts",
+  "description": "Can Tilly, Sprinkles and Zippy survive the challenge in NEW 3D graphics? 🚗💥\n\n💬 Comment A if you love the NEW 3D graphics, or B if you prefer the classic look!\n\nWatch till the end for the slow-motion replay! 🎬\n\n🏆 Comment who you think makes it!\n🔔 Subscribe to MegaWheel Arena for new car challenges every week.\n\n#Shorts #3DCars #CarChallenge #CartoonCars #3DAnimation #MonsterTruck #MegaWheelArena",
+  "tags": [
+    "3D cars",
+    "car challenge",
+    "cartoon cars",
+    "animated cars",
+    "monster truck",
+    "crash test",
+    "physics simulation",
+    "car crash",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts",
+    "domino"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
+  "video_path": "/root/video-engine/renders/megawheel_arena/rejected/E214_2026-12-05_domino_replaced/MW_DOMINO_3D_S207.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/rejected/E214_2026-12-05_domino_replaced/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
+  "episode": 214,
+  "season": 8,
+  "approved_date": "2026-12-05",
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/rejected/E214_2026-12-05_domino_replaced/thumb.jpg",
+  "replaced_by": "MW_DOMINO_3D_S207_R2"
+}
