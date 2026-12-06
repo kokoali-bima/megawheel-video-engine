@@ -1293,6 +1293,16 @@ def question_for(cars):
 
 
 def draw_hud(ctx, cars, t):
+    if os.environ.get("MW_HUD_V2") == "1":                     # standard M2-M5: question, PICK YOUR CAR!, marks, WINNER box
+        import hud_v2, hud_v2_draw
+        fin = [c for c in cars if c["finish"] is not None]
+        win = min(fin, key=lambda c: c["finish"]) if fin else None
+        order = sorted(cars, key=lambda c: (c["finish"] if c["finish"] is not None and c["finish"] <= t else 1e9, -state(c, t)[0]))
+        rows = [dict(nick=nick(c["key"]), color=se.VEHICLES[c["key"]]["color"], trig=c["trig"], dodge_t=c.get("dodge_t")) for c in order]
+        if t >= hud_v2.OPEN_S:
+            se.draw_text(ctx, "MEGAWHEEL RACE!", W / 2, 150, 92, fill=(1, 0.86, 0.12))
+        hud_v2_draw.draw(ctx, hud_v2.hud_items("race", rows, t, nick(win["key"]) if win else "?", win["finish"] if win else None), se)
+        return
     if t < 3.4 and QUESTION_TEXT[0]:                             # first seconds: the question (same as the title)
         a = min(1.0, t / 0.25, (3.4 - t) / 0.4)
         words = QUESTION_TEXT[0].upper().split()
