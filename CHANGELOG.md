@@ -3,11 +3,24 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-06
+**📤 Upload / antrean / Drive**
+- `67f6cba` publish: daily run 2026-12-06 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `6cd7778` auto: records left uncommitted before daily run
+
 ## 2026-12-05
+**🕳️ CHALLENGE (sim_engine)**
+- `03eca51` sim_engine: WINNER!/FAIL! badge fades out before the end card pops up (reviewer P03, owner 2026-12-05)
 **📤 Upload / antrean / Drive**
 - `69493f2` publish: daily run 2026-12-05 [cron daily_publish.sh]
 **🔧 Lain-lain**
 - `a3155a7` auto: records left uncommitted before daily run
+<details><summary>otomatis VM (1)</summary>
+
+- `761f401` analytics: daily report 2026-12-05
+
+</details>
 
 ## 2026-12-04
 **📤 Upload / antrean / Drive**
