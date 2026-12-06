@@ -131,7 +131,7 @@ def approve(video_id):
     new_rel = f"renders/megawheel_arena/S{season:02d}/E{ep:03d}_{e.get('render_date', _today())}_{e['series']}"
     new_abs = _move(e, new_rel)
     m = _update_manifest(new_abs, video_id, episode=ep, season=season, status="APPROVED", approved_date=_today())
-    title = f"{m.get('title_base', m['title'].replace(' #Shorts', ''))} | Ep. {ep} #Shorts"
+    title = f"{m.get('title_base', m['title'].replace(' #Shorts', ''))} #Shorts"   # owner 2026-12-06: no Ep. NN in titles
     _update_manifest(new_abs, video_id, title=title)
     registry.update(video_id, status="APPROVED", episode=ep, season=season, folder=new_rel,
                     audit=f"{new_rel}/{video_id}_audit.md", approved_date=_today(), title=title)
@@ -211,7 +211,7 @@ def swap(ep, video_id):
     new_abs = _move(new, new_rel)
     m = _update_manifest(new_abs, video_id, episode=int(ep), season=season, status="APPROVED", approved_date=_today(),
                          replaces=old["video_id"])
-    title = f"{m.get('title_base', m['title'].replace(' #Shorts', ''))} | Ep. {ep} #Shorts"
+    title = f"{m.get('title_base', m['title'].replace(' #Shorts', ''))} #Shorts"   # owner 2026-12-06: no Ep. NN in titles
     _update_manifest(new_abs, video_id, title=title)
     registry.update(video_id, status="APPROVED", episode=int(ep), season=season, folder=new_rel,
                     audit=f"{new_rel}/{video_id}_audit.md", approved_date=_today(), title=title,
