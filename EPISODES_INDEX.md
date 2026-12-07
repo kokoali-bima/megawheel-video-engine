@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-06 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-07 02:29) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -223,16 +223,18 @@
 | 207 | `MW_PENDULUM_3D_S284_R3` | pendulum | UPLOADED_SCHEDULED 2026-12-11T00:00:00Z | Thu 2026-12-10 19:00 | https://www.youtube.com/shorts/8Ha1vyFc5sw |
 | 208 | `MW_BUMPS_3D_S2224_R3` | bumps | UPLOADED_SCHEDULED 2026-12-11T16:00:00Z | Fri 2026-12-11 11:00 | https://www.youtube.com/shorts/rpphgxIS0fk |
 | 209 | `MW_DOMINO_3D_S062_R3` | domino | UPLOADED_SCHEDULED 2026-12-11T20:00:00Z | Fri 2026-12-11 15:00 | https://www.youtube.com/shorts/CIjYStqmb_I |
-| 210 | `MW_DUNGEON_3D_S2392_R2` | dungeon | APPROVED | Sat 2026-12-12 11:00 |  |
-| 211 | `MW_SPLASH_3D_S2225_R2` | splash | APPROVED | Sat 2026-12-12 15:00 |  |
-| 212 | `MW_PENDULUM_3D_S289_R2` | pendulum | APPROVED | Sat 2026-12-12 19:00 |  |
-| 213 | `MW_BUMPS_3D_S2307_R2` | bumps | APPROVED | Sun 2026-12-13 11:00 |  |
-| 214 | `MW_DOMINO_3D_S207_R2` | domino | APPROVED | Sun 2026-12-13 15:00 |  |
-| 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | APPROVED | Mon 2026-12-14 11:00 |  |
-| 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | APPROVED | Mon 2026-12-14 15:00 |  |
-| 217 | `MW_SPLASH_3D_S2344_R2` | splash | APPROVED | Mon 2026-12-14 19:00 |  |
+| 210 | `MW_DUNGEON_3D_S2392_R2` | dungeon | APPROVED | Sat 2026-12-12 12:00 |  |
+| 211 | `MW_SPLASH_3D_S2225_R2` | splash | APPROVED | Sat 2026-12-12 16:00 |  |
+| 212 | `MW_PENDULUM_3D_S289_R2` | pendulum | APPROVED | Sat 2026-12-12 20:00 |  |
+| 213 | `MW_BUMPS_3D_S2307_R2` | bumps | APPROVED | Sun 2026-12-13 12:00 |  |
+| 214 | `MW_DOMINO_3D_S207_R2` | domino | APPROVED | Sun 2026-12-13 16:00 |  |
+| 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | APPROVED | Mon 2026-12-14 12:00 |  |
+| 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | APPROVED | Mon 2026-12-14 16:00 |  |
+| 217 | `MW_SPLASH_3D_S2344_R2` | splash | APPROVED | Mon 2026-12-14 20:00 |  |
 | 218 | `MW_RACE_3D_S1454` | race25d | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | Tue 2026-12-08 11:00 | https://www.youtube.com/shorts/PO_XBH_BqDc |
-| 219 | `MW_SMASH_3D_S5757` | smash25d | APPROVED | Fri 2026-12-11 19:00 |  |
+| 219 | `MW_SMASH_3D_S5757` | smash25d | APPROVED | Fri 2026-12-11 20:00 |  |
+| 220 | `MW_RACE_3D_S2460_R2` | race25d | APPROVED | Wed 2026-12-09 12:00 |  |
+| 221 | `MW_RACE_3D_S2485` | race25d | APPROVED | Thu 2026-12-10 12:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -2966,7 +2968,7 @@
 - **Durasi:** 51.57 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Hydro (firetruck) → chop@obs1; Level 3 (juara): Buster (bus) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-12T16:00:00Z
+- **Antrian:** QUEUED 2026-12-12T17:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 211 — `MW_SPLASH_3D_S2225_R2`
@@ -2979,7 +2981,7 @@
 - **Durasi:** 56.03 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Sprinkles (icecream) → pit@obs1; Level 3 (juara): Hydro (firetruck) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-12T20:00:00Z
+- **Antrian:** QUEUED 2026-12-12T21:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 212 — `MW_PENDULUM_3D_S289_R2`
@@ -2992,7 +2994,7 @@
 - **Durasi:** 53.03 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Siren (police) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T00:00:00Z
+- **Antrian:** QUEUED 2026-12-13T01:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 213 — `MW_BUMPS_3D_S2307_R2`
@@ -3005,7 +3007,7 @@
 - **Durasi:** 49.03 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T16:00:00Z
+- **Antrian:** QUEUED 2026-12-13T17:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 214 — `MW_DOMINO_3D_S207_R2`
@@ -3018,7 +3020,7 @@
 - **Durasi:** 47.2 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Sprinkles (icecream) → chop@obs1; Level 3 (juara): Zippy (sports) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T20:00:00Z
+- **Antrian:** QUEUED 2026-12-13T21:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 215 — `MW_DUNGEON_3D_S2440_R2`
@@ -3031,7 +3033,7 @@
 - **Durasi:** 50.32 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → smash@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Hydro (firetruck) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-14T16:00:00Z
+- **Antrian:** QUEUED 2026-12-14T17:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 216 — `MW_PENDULUM_3D_S244_R2`
@@ -3044,7 +3046,7 @@
 - **Durasi:** 52.63 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Titan (bigrig) → win
 - **Status:** APPROVED (approve 2026-12-06)
-- **Antrian:** QUEUED 2026-12-14T20:00:00Z
+- **Antrian:** QUEUED 2026-12-14T21:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 217 — `MW_SPLASH_3D_S2344_R2`
@@ -3057,7 +3059,7 @@
 - **Durasi:** 55.4 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → crash@obs0; Level 2: Hydro (firetruck) → pit@obs1; Level 3 (juara): Grizzly (monster2) → win
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-15T00:00:00Z
+- **Antrian:** QUEUED 2026-12-15T01:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 218 — `MW_RACE_3D_S1454`
@@ -3083,7 +3085,33 @@
 - **Durasi:** 35.63 s
 - **Tokoh dan hasil:** Level 1: Titan (bigrig) → p4+wreck; Level 2: Grizzly (monster2) → win; Level 3 (juara): Nitro (f1) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
 - **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-12T00:00:00Z
+- **Antrian:** QUEUED 2026-12-12T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 220 — `MW_RACE_3D_S2460_R2`
+
+- **Judul YouTube:** Can Tilly Survive the Ice Dragon? 🏁 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E220_2026-12-06_race25d/MW_RACE_3D_S2460_R2.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E220_2026-12-06_race25d/MW_RACE_3D_S2460_R2.json` · audit: `renders/megawheel_arena/S08/E220_2026-12-06_race25d/MW_RACE_3D_S2460_R2_audit.md`
+- **Season / seri / seed:** S08 / race25d / 2460
+- **Tema / narator:** sunset-clear-desert / 
+- **Durasi:** 36.53 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p2; Level 2: Rocky (monster) → p3+puddle+dodge; Level 3 (juara): Zippy (sports) → win; Level 4: Tilly (taxi) → p4+dragon_ice
+- **Status:** APPROVED (approve 2026-12-07)
+- **Antrian:** QUEUED 2026-12-09T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 221 — `MW_RACE_3D_S2485`
+
+- **Judul YouTube:** Zippy Meets the Oil Slick! Who Wins the Race? 🏁 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E221_2026-12-06_race25d/MW_RACE_3D_S2485.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E221_2026-12-06_race25d/MW_RACE_3D_S2485.json` · audit: `renders/megawheel_arena/S08/E221_2026-12-06_race25d/MW_RACE_3D_S2485_audit.md`
+- **Season / seri / seed:** S08 / race25d / 2485
+- **Tema / narator:** night-rain-countryside / 
+- **Durasi:** 33.27 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+pothole; Level 2: Rocky (monster) → p2+dodge; Level 3 (juara): Nitro (f1) → win; Level 4: Zippy (sports) → p3+oil
+- **Status:** APPROVED (approve 2026-12-07)
+- **Antrian:** QUEUED 2026-12-10T17:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`

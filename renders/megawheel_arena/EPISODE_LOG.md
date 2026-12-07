@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-06 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-07 01:22). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -226,6 +226,8 @@
 | 217 | S08 | splash | Zippy, Hydro, Grizzly | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
 | 218 | S08 | race25d | Sprinkles, Grizzly, Tilly, Siren | 2026-12-05 | 2026-12-05 | 2026-12-06 | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | https://www.youtube.com/shorts/PO_XBH_BqDc |  |  |  |  |
 | 219 | S08 | smash25d | Titan, Grizzly, Nitro, Zippy | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
+| 220 | S08 | race25d | Buster, Rocky, Zippy, Tilly | 2026-12-06 | 2026-12-07 |  | APPROVED |  |  |  |  |  |
+| 221 | S08 | race25d | Buster, Rocky, Nitro, Zippy | 2026-12-06 | 2026-12-07 |  | APPROVED |  |  |  |  |  |
 | 1001 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-02 | 2026-10-02 | 2026-10-03 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | https://www.youtube.com/shorts/gAVCxOicZyM |  |  |  |  |
 | 1002 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-07 | 2026-10-07 | 2026-10-08 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | https://www.youtube.com/shorts/SdByNtxACP4 |  |  |  |  |
 | 1003 | S01 | story15 | Sprinkles, Zippy, Rocky, Buster, Siren, Nitro, Hydro | 2026-10-23 | 2026-10-23 | 2026-10-24 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | https://www.youtube.com/shorts/3wtRIEEN4WY |  |  |  |  |
@@ -376,3 +378,4 @@
 | MW_SPLASH_3D_S2206_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
 | MW_BUMPS_3D_S2216_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
 | MW_SPLASH_3D_S2205_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
+| MW_RACE_3D_S2460 | pre-review fix by agent: cold open cut a narrator line and clipped a speech bubble (reviewer A04/P03); recold, re-staged as _R2 | 2026-12-06 |

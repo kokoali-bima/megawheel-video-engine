@@ -5896,6 +5896,16 @@
    "gpu_seconds": 61.9,
    "wall_seconds": 91.1,
    "cost_usd": 0.0158
+  },
+  {
+   "date": "2026-12-06",
+   "note": "narrator LAB_R3D_S2485 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 61.0,
+   "wall_seconds": 91.4,
+   "cost_usd": 0.0156
   }
  ]
 }

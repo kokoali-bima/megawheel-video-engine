@@ -15383,6 +15383,138 @@
       "approved_date": "2026-12-06",
       "title": "Nitro vs a Giant Wrecking Ball! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 216 #Shorts",
       "replaces": "MW_PENDULUM_3D_S244"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2460",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2460,
+      "vehicles": [
+        "bus",
+        "monster",
+        "sports",
+        "taxi"
+      ],
+      "theme": "sunset-clear-desert",
+      "track_id": "race25d_scan2460@sunset-clear-desert",
+      "status": "REJECTED",
+      "duration": 36.53,
+      "outcomes": [
+        "p2",
+        "p3+puddle+dodge",
+        "win",
+        "p4+dragon_ice"
+      ],
+      "plan": {
+        "layout": "late_pair",
+        "zone": 221.2,
+        "start": 113.2,
+        "finish_gap": 110.7
+      },
+      "structure": "late_pair|dragon_ice,oil,puddle",
+      "created": "2026-12-06",
+      "render_date": "2026-12-06",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/rejected/2026-12-06_race3d_s2460",
+      "audit": "renders/megawheel_arena/rejected/2026-12-06_race3d_s2460/MW_RACE_3D_S2460_audit.md",
+      "title_base": "Can Tilly Survive the Ice Dragon? 🏁",
+      "episode": null,
+      "season": null,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1796589413.1,
+      "drive_id": "1XQ_jyDxA-HFDJ391A_K1PuszKirJxuoR",
+      "drive_path": "me/ai-develop/ipandu-video/archive/rejected/MW_RACE_3D_S2460.mp4",
+      "reject_reason": "pre-review fix by agent: cold open cut a narrator line and clipped a speech bubble (reviewer A04/P03); recold, re-staged as _R2",
+      "rejected_date": "2026-12-06"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2485",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2485,
+      "vehicles": [
+        "bus",
+        "monster",
+        "f1",
+        "sports"
+      ],
+      "theme": "night-rain-countryside",
+      "track_id": "race25d_scan2485@night-rain-countryside",
+      "status": "APPROVED",
+      "duration": 33.27,
+      "outcomes": [
+        "p4+pothole",
+        "p2+dodge",
+        "win",
+        "p3+oil"
+      ],
+      "plan": {
+        "layout": "early_pair",
+        "zone": 169.2,
+        "start": 108.4,
+        "finish_gap": 97.2
+      },
+      "structure": "early_pair|oil,pothole,puddle",
+      "created": "2026-12-06",
+      "render_date": "2026-12-06",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/S08/E221_2026-12-06_race25d",
+      "audit": "renders/megawheel_arena/S08/E221_2026-12-06_race25d/MW_RACE_3D_S2485_audit.md",
+      "title_base": "Zippy Meets the Oil Slick! Who Wins the Race? 🏁",
+      "episode": 221,
+      "season": 8,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1796589413.1,
+      "drive_id": "1nttcyMWQUTuS8iZLOquWLNVev2dnVNnc",
+      "drive_path": "me/ai-develop/ipandu-video/review/approved/E221_MW_RACE_3D_S2485.mp4",
+      "approved_date": "2026-12-07",
+      "title": "Zippy Meets the Oil Slick! Who Wins the Race? 🏁 #Shorts"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2460_R2",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2460,
+      "vehicles": [
+        "bus",
+        "monster",
+        "sports",
+        "taxi"
+      ],
+      "theme": "sunset-clear-desert",
+      "track_id": "race25d_scan2460@sunset-clear-desert",
+      "status": "APPROVED",
+      "duration": 36.53,
+      "outcomes": [
+        "p2",
+        "p3+puddle+dodge",
+        "win",
+        "p4+dragon_ice"
+      ],
+      "plan": {
+        "layout": "late_pair",
+        "zone": 221.2,
+        "start": 113.2,
+        "finish_gap": 110.7
+      },
+      "structure": "late_pair|dragon_ice,oil,puddle",
+      "created": "2026-12-06",
+      "render_date": "2026-12-06",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/S08/E220_2026-12-06_race25d",
+      "audit": "renders/megawheel_arena/S08/E220_2026-12-06_race25d/MW_RACE_3D_S2460_R2_audit.md",
+      "title_base": "Can Tilly Survive the Ice Dragon? 🏁",
+      "episode": 220,
+      "season": 8,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1796596276.5,
+      "drive_id": "1wN6-7Lo87thw_DLm243j0rPxwBM9_3-v",
+      "drive_path": "me/ai-develop/ipandu-video/review/approved/E220_MW_RACE_3D_S2460_R2.mp4",
+      "approved_date": "2026-12-07",
+      "title": "Can Tilly Survive the Ice Dragon? 🏁 #Shorts"
     }
   ]
 }

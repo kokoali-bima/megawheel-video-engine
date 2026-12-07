@@ -27,7 +27,7 @@ import episodes  # noqa: E402
 
 NY = ZoneInfo("America/New_York")
 WIB = ZoneInfo("Asia/Jakarta")
-SLOTS = [(11, 0), (15, 0), (19, 0)]      # ET: late morning, after school, evening prime time (BLUEPRINT 10)
+SLOTS = [(12, 0), (16, 0), (20, 0)]      # ET (owner 2026-12-07: all one hour later; was 11/15/19): late morning, after school, evening prime time (BLUEPRINT 10)
 # UPLOAD RULE (user 2026-10-01, strict): Shorts every day at 11:00 ET = CHALLENGE (2D side view) only,
 # 15:00 ET = RACE (race25d) only, 19:00 ET = SMASH ARENA (smash25d) only. The weekly long episode (story15) has its
 # OWN slot, Sunday 13:00 ET (user 2026-10-01, was Saturday), so Shorts and long-form both run (user: "short tetap ada, panjang tetap ada").
@@ -38,8 +38,8 @@ SMASH_SERIES = {"smash25d"}
 LONG_SERIES = {"story15"}                 # weekly long-form series id (reserved)
 PROMO_SERIES = {"story15_trailer"}        # trailer Short of a long episode: OWN fixed time ("publish_at_et" in the
                                           # registry entry), extra to the 3 daily slots (user 2026-10-02: Sat 17:00 ET)
-WEEKLY_LONG_SLOT = (6, 13)                # Sunday (weekday 6), 13:00 ET = Monday 00:00 WIB: long-form only
-LONG_HM = (13, 0)
+WEEKLY_LONG_SLOT = (6, 14)                # Sunday (weekday 6), 14:00 ET (owner 2026-12-07, was 13:00): long-form only
+LONG_HM = (14, 0)
 # Owner 2026-12-04: one-off slot roles, {"2026-12-08 11": "race"} = New York date + hour -> short | race | smash
 SLOT_OVERRIDES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "SLOT_OVERRIDES.json")
 SLOT_OVERRIDES = json.load(open(SLOT_OVERRIDES_FILE)) if os.path.exists(SLOT_OVERRIDES_FILE) else {}
@@ -51,9 +51,9 @@ def slot_role(t_utc):
         return SLOT_OVERRIDES[f"{et:%Y-%m-%d %H}"]
     if (et.weekday(), et.hour) == WEEKLY_LONG_SLOT:
         return "long"
-    if (et.hour, et.minute) == LONG_HM:                          # 13:00 on other days: no slot
+    if (et.hour, et.minute) == LONG_HM:                          # 14:00 on other days: no slot
         return None
-    return "race" if et.hour == 15 else "smash" if et.hour == 19 else "short"
+    return "race" if et.hour == 16 else "smash" if et.hour == 20 else "short"
 
 
 def role_of(series):
@@ -63,7 +63,7 @@ def role_of(series):
 
 SLOT_ROLES_OF = {"race": {"race"}, "smash": {"smash"}, "short": {"short"}, "long": {"long"}}
 PLAN_ORDER = {"race": 0, "long": 1, "smash": 2, "short": 3, "promo": 4}
-ROLE_NAME = {"short": "CHALLENGE (11:00 ET)", "race": "RACE race25d (15:00 ET)", "smash": "SMASH smash25d (19:00 ET)"}
+ROLE_NAME = {"short": "CHALLENGE (12:00 ET)", "race": "RACE race25d (16:00 ET)", "smash": "SMASH smash25d (20:00 ET)"}
 STOCK_DAYS = 7
 
 
