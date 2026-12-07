@@ -3,11 +3,25 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-07
+**📤 Upload / antrean / Drive**
+- `9236594` publish: daily run 2026-12-07 [cron daily_publish.sh]
+- `0f8302b` publishing: all MegaWheel slots one hour later (12/16/20 ET, long Sun 14 ET), transition overrides 7-14 Dec (owner 2026-12-07)
+
 ## 2026-12-06
+**🏁 RACE (race25d)**
+- `3bc9af3` race HUD v2 behind MW_HUD_V2=1 (standard M2-M5): question + PICK YOUR CAR!, check/cross marks, WINNER box; default off
+**🔧 Lain-lain**
+- `7209f9a` remove title backup files from the repo (kept in /root/lab/mw_new/titles_bak_1206)
+- `b9fde22` titles: drop NEW 3D Graphics and Ep. NN (owner 2026-12-06); 9 queued episodes retitled
+- `6cd7778` auto: records left uncommitted before daily run
 **📤 Upload / antrean / Drive**
 - `67f6cba` publish: daily run 2026-12-06 [cron daily_publish.sh]
-**🔧 Lain-lain**
-- `6cd7778` auto: records left uncommitted before daily run
+<details><summary>otomatis VM (1)</summary>
+
+- `a811c88` analytics: daily report 2026-12-06
+
+</details>
 
 ## 2026-12-05
 **🕳️ CHALLENGE (sim_engine)**
