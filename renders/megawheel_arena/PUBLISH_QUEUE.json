@@ -2086,9 +2086,12 @@
   {
    "episode": 220,
    "video_id": "MW_RACE_3D_S2460_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-09T17:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Can Tilly Survive the Ice Dragon? \ud83c\udfc1 #Shorts",
+   "upload_started": "2026-12-07T05:00:06.703339+00:00",
+   "url": "https://www.youtube.com/shorts/AcyvNwjPNC0"
   },
   {
    "episode": 204,
@@ -2113,9 +2116,12 @@
   {
    "episode": 221,
    "video_id": "MW_RACE_3D_S2485",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-10T17:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Zippy Meets the Oil Slick! Who Wins the Race? \ud83c\udfc1 #Shorts",
+   "upload_started": "2026-12-07T05:00:17.952338+00:00",
+   "url": "https://www.youtube.com/shorts/ZEQN9cFI5o0"
   },
   {
    "episode": 206,
@@ -2160,23 +2166,32 @@
   {
    "episode": 219,
    "video_id": "MW_SMASH_3D_S5757",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-12T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Guest Star Zippy Joins the Smash Arena! Who Survives? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-07T05:00:29.620496+00:00",
+   "url": "https://www.youtube.com/shorts/p-wefyNUEuY"
   },
   {
    "episode": 210,
    "video_id": "MW_DUNGEON_3D_S2392_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-12T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Nitro vs Deadly Dungeon Traps! Who Makes It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-07T05:00:42.851000+00:00",
+   "url": "https://www.youtube.com/shorts/QCK_OjKlWYo"
   },
   {
    "episode": 211,
    "video_id": "MW_SPLASH_3D_S2225_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-12T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can HYDRO Survive the Splash Zone? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-07T05:01:02.088124+00:00",
+   "url": "https://www.youtube.com/shorts/IVd1KaLIof4"
   },
   {
    "episode": 212,

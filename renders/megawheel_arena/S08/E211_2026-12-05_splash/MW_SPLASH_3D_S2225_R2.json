@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SPLASH_3D_S2225_R2",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-12T21:00:00Z",
   "series": "splash",
   "seed": 2225,
   "render3d": true,
@@ -37,5 +37,7 @@
   "season": 8,
   "approved_date": "2026-12-05",
   "replaces": "MW_SPLASH_3D_S2225",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E211_2026-12-05_splash/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E211_2026-12-05_splash/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/IVd1KaLIof4",
+  "upload_date": "2026-12-07"
 }
