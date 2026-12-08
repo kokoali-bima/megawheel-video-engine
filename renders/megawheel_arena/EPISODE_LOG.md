@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-07 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-08 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -218,11 +218,11 @@
 | 209 | S07 | domino | Tilly, Titan, Siren | 2026-12-06 | 2026-12-06 | 2026-12-06 | UPLOADED_SCHEDULED 2026-12-11T20:00:00Z | https://www.youtube.com/shorts/CIjYStqmb_I |  |  |  |  |
 | 210 | S07 | dungeon | Nitro, Hydro, Buster | 2026-12-05 | 2026-12-05 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-12T17:00:00Z | https://www.youtube.com/shorts/QCK_OjKlWYo |  |  |  |  |
 | 211 | S08 | splash | Siren, Sprinkles, Hydro | 2026-12-05 | 2026-12-05 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-12T21:00:00Z | https://www.youtube.com/shorts/IVd1KaLIof4 |  |  |  |  |
-| 212 | S08 | pendulum | Nitro, Sprinkles, Siren | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 213 | S08 | bumps | Siren, Hydro, Grizzly | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 214 | S08 | domino | Tilly, Sprinkles, Zippy | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 215 | S08 | dungeon | Zippy, Titan, Hydro | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
-| 216 | S08 | pendulum | Nitro, Sprinkles, Titan | 2026-12-06 | 2026-12-06 |  | APPROVED |  |  |  |  |  |
+| 212 | S08 | pendulum | Nitro, Sprinkles, Siren | 2026-12-05 | 2026-12-05 | 2026-12-08 | UPLOADED_SCHEDULED 2026-12-13T01:00:00Z | https://www.youtube.com/shorts/T65Qnw6ruyk |  |  |  |  |
+| 213 | S08 | bumps | Siren, Hydro, Grizzly | 2026-12-05 | 2026-12-05 | 2026-12-08 | UPLOADED_SCHEDULED 2026-12-13T17:00:00Z | https://www.youtube.com/shorts/3SNAelVtxk8 |  |  |  |  |
+| 214 | S08 | domino | Tilly, Sprinkles, Zippy | 2026-12-05 | 2026-12-05 | 2026-12-08 | UPLOADED_SCHEDULED 2026-12-13T21:00:00Z | https://www.youtube.com/shorts/iMc6MSWtryE |  |  |  |  |
+| 215 | S08 | dungeon | Zippy, Titan, Hydro | 2026-12-05 | 2026-12-05 | 2026-12-08 | UPLOADED_SCHEDULED 2026-12-14T17:00:00Z | https://www.youtube.com/shorts/wGHpQLkqOxY |  |  |  |  |
+| 216 | S08 | pendulum | Nitro, Sprinkles, Titan | 2026-12-06 | 2026-12-06 | 2026-12-08 | UPLOADED_SCHEDULED 2026-12-14T21:00:00Z | https://www.youtube.com/shorts/_Peqda20T2M |  |  |  |  |
 | 217 | S08 | splash | Zippy, Hydro, Grizzly | 2026-12-05 | 2026-12-05 |  | APPROVED |  |  |  |  |  |
 | 218 | S08 | race25d | Sprinkles, Grizzly, Tilly, Siren | 2026-12-05 | 2026-12-05 | 2026-12-06 | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | https://www.youtube.com/shorts/PO_XBH_BqDc |  |  |  |  |
 | 219 | S08 | smash25d | Titan, Grizzly, Nitro, Zippy | 2026-12-05 | 2026-12-05 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-12T01:00:00Z | https://www.youtube.com/shorts/p-wefyNUEuY |  |  |  |  |
@@ -238,7 +238,7 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| – | | | | | tidak ada |
+| MW_SMASH_3D_S6648 | smash25d | Buster, Rocky, Tilly, Nitro | 2026-12-08 | 55.67 s | `renders/megawheel_arena/pending/2026-12-08_smash3d_s6648` |
 
 ## Ditolak
 

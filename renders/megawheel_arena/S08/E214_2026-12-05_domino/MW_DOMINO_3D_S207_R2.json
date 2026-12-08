@@ -1,6 +1,6 @@
 {
   "video_id": "MW_DOMINO_3D_S207_R2",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-13T21:00:00Z",
   "series": "domino",
   "seed": 207,
   "render3d": true,
@@ -37,5 +37,7 @@
   "season": 8,
   "approved_date": "2026-12-05",
   "replaces": "MW_DOMINO_3D_S207",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E214_2026-12-05_domino/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E214_2026-12-05_domino/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/iMc6MSWtryE",
+  "upload_date": "2026-12-08"
 }

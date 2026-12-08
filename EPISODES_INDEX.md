@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-07 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-08 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -225,11 +225,11 @@
 | 209 | `MW_DOMINO_3D_S062_R3` | domino | UPLOADED_SCHEDULED 2026-12-11T20:00:00Z | Fri 2026-12-11 15:00 | https://www.youtube.com/shorts/CIjYStqmb_I |
 | 210 | `MW_DUNGEON_3D_S2392_R2` | dungeon | UPLOADED_SCHEDULED 2026-12-12T17:00:00Z | Sat 2026-12-12 12:00 | https://www.youtube.com/shorts/QCK_OjKlWYo |
 | 211 | `MW_SPLASH_3D_S2225_R2` | splash | UPLOADED_SCHEDULED 2026-12-12T21:00:00Z | Sat 2026-12-12 16:00 | https://www.youtube.com/shorts/IVd1KaLIof4 |
-| 212 | `MW_PENDULUM_3D_S289_R2` | pendulum | APPROVED | Sat 2026-12-12 20:00 |  |
-| 213 | `MW_BUMPS_3D_S2307_R2` | bumps | APPROVED | Sun 2026-12-13 12:00 |  |
-| 214 | `MW_DOMINO_3D_S207_R2` | domino | APPROVED | Sun 2026-12-13 16:00 |  |
-| 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | APPROVED | Mon 2026-12-14 12:00 |  |
-| 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | APPROVED | Mon 2026-12-14 16:00 |  |
+| 212 | `MW_PENDULUM_3D_S289_R2` | pendulum | UPLOADED_SCHEDULED 2026-12-13T01:00:00Z | Sat 2026-12-12 20:00 | https://www.youtube.com/shorts/T65Qnw6ruyk |
+| 213 | `MW_BUMPS_3D_S2307_R2` | bumps | UPLOADED_SCHEDULED 2026-12-13T17:00:00Z | Sun 2026-12-13 12:00 | https://www.youtube.com/shorts/3SNAelVtxk8 |
+| 214 | `MW_DOMINO_3D_S207_R2` | domino | UPLOADED_SCHEDULED 2026-12-13T21:00:00Z | Sun 2026-12-13 16:00 | https://www.youtube.com/shorts/iMc6MSWtryE |
+| 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | UPLOADED_SCHEDULED 2026-12-14T17:00:00Z | Mon 2026-12-14 12:00 | https://www.youtube.com/shorts/wGHpQLkqOxY |
+| 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | UPLOADED_SCHEDULED 2026-12-14T21:00:00Z | Mon 2026-12-14 16:00 | https://www.youtube.com/shorts/_Peqda20T2M |
 | 217 | `MW_SPLASH_3D_S2344_R2` | splash | APPROVED | Mon 2026-12-14 20:00 |  |
 | 218 | `MW_RACE_3D_S1454` | race25d | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | Tue 2026-12-08 11:00 | https://www.youtube.com/shorts/PO_XBH_BqDc |
 | 219 | `MW_SMASH_3D_S5757` | smash25d | UPLOADED_SCHEDULED 2026-12-12T01:00:00Z | Fri 2026-12-11 20:00 | https://www.youtube.com/shorts/p-wefyNUEuY |
@@ -2993,9 +2993,9 @@
 - **Tema / narator:** morning-clear-city / 
 - **Durasi:** 53.03 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Siren (police) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-13T01:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-13T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/T65Qnw6ruyk
 
 ## Ep. 213 — `MW_BUMPS_3D_S2307_R2`
 
@@ -3006,9 +3006,9 @@
 - **Tema / narator:** morning-clear-mountains / 
 - **Durasi:** 49.03 s
 - **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Hydro (firetruck) → stuck@obs1; Level 3 (juara): Grizzly (monster2) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-13T17:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-13T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/3SNAelVtxk8
 
 ## Ep. 214 — `MW_DOMINO_3D_S207_R2`
 
@@ -3019,9 +3019,9 @@
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 47.2 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Sprinkles (icecream) → chop@obs1; Level 3 (juara): Zippy (sports) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-13T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-13T21:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-13T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/iMc6MSWtryE
 
 ## Ep. 215 — `MW_DUNGEON_3D_S2440_R2`
 
@@ -3032,9 +3032,9 @@
 - **Tema / narator:** sunset-clear-volcano / 
 - **Durasi:** 50.32 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → smash@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Hydro (firetruck) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-14T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-14T17:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-14T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/wGHpQLkqOxY
 
 ## Ep. 216 — `MW_PENDULUM_3D_S244_R2`
 
@@ -3045,9 +3045,9 @@
 - **Tema / narator:** noon-clear-city / 
 - **Durasi:** 52.63 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → smash@obs0; Level 2: Sprinkles (icecream) → smash@obs1; Level 3 (juara): Titan (bigrig) → win
-- **Status:** APPROVED (approve 2026-12-06)
-- **Antrian:** QUEUED 2026-12-14T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-14T21:00:00Z (approve 2026-12-06)
+- **Antrian:** SCHEDULED 2026-12-14T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/_Peqda20T2M
 
 ## Ep. 217 — `MW_SPLASH_3D_S2344_R2`
 

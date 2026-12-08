@@ -2196,37 +2196,52 @@
   {
    "episode": 212,
    "video_id": "MW_PENDULUM_3D_S289_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-13T01:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Nitro Make It Past a Giant Wrecking Ball? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-08T05:00:07.732655+00:00",
+   "url": "https://www.youtube.com/shorts/T65Qnw6ruyk"
   },
   {
    "episode": 213,
    "video_id": "MW_BUMPS_3D_S2307_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-13T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Siren vs Giant Speed Bumps! Who Makes It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-08T05:00:27.750126+00:00",
+   "url": "https://www.youtube.com/shorts/3SNAelVtxk8"
   },
   {
    "episode": 214,
    "video_id": "MW_DOMINO_3D_S207_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-13T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Tilly vs Giant Falling Dominoes! Who Makes It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-08T05:00:45.949806+00:00",
+   "url": "https://www.youtube.com/shorts/iMc6MSWtryE"
   },
   {
    "episode": 215,
    "video_id": "MW_DUNGEON_3D_S2440_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-14T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Zippy vs Deadly Dungeon Traps! Who Makes It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-08T05:01:04.507180+00:00",
+   "url": "https://www.youtube.com/shorts/wGHpQLkqOxY"
   },
   {
    "episode": 216,
    "video_id": "MW_PENDULUM_3D_S244_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-14T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "A Giant Wrecking Ball: Can Nitro Make It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-08T05:01:22.154414+00:00",
+   "url": "https://www.youtube.com/shorts/_Peqda20T2M"
   },
   {
    "episode": 217,

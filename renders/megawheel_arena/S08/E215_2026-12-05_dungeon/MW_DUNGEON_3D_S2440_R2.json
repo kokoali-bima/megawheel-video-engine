@@ -1,6 +1,6 @@
 {
   "video_id": "MW_DUNGEON_3D_S2440_R2",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-14T17:00:00Z",
   "series": "dungeon",
   "seed": 2440,
   "render3d": true,
@@ -37,5 +37,7 @@
   "season": 8,
   "approved_date": "2026-12-05",
   "replaces": "MW_DUNGEON_3D_S2440",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E215_2026-12-05_dungeon/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E215_2026-12-05_dungeon/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/wGHpQLkqOxY",
+  "upload_date": "2026-12-08"
 }

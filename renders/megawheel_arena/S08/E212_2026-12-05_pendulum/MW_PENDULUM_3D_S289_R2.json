@@ -1,6 +1,6 @@
 {
   "video_id": "MW_PENDULUM_3D_S289_R2",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-13T01:00:00Z",
   "series": "pendulum",
   "seed": 289,
   "render3d": true,
@@ -37,5 +37,7 @@
   "season": 8,
   "approved_date": "2026-12-05",
   "replaces": "MW_PENDULUM_3D_S289",
-  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E212_2026-12-05_pendulum/thumb.jpg"
+  "thumbnail": "/root/video-engine/renders/megawheel_arena/S08/E212_2026-12-05_pendulum/thumb.jpg",
+  "youtube_url": "https://www.youtube.com/shorts/T65Qnw6ruyk",
+  "upload_date": "2026-12-08"
 }
