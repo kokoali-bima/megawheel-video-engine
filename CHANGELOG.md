@@ -3,10 +3,21 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-08
+**📤 Upload / antrean / Drive**
+- `156d17a` publish: daily run 2026-12-08 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `0f3bf4f` auto: records left uncommitted before daily run
+
 ## 2026-12-07
 **📤 Upload / antrean / Drive**
 - `9236594` publish: daily run 2026-12-07 [cron daily_publish.sh]
 - `0f8302b` publishing: all MegaWheel slots one hour later (12/16/20 ET, long Sun 14 ET), transition overrides 7-14 Dec (owner 2026-12-07)
+<details><summary>otomatis VM (1)</summary>
+
+- `d95835a` analytics: daily report 2026-12-07
+
+</details>
 
 ## 2026-12-06
 **🏁 RACE (race25d)**
