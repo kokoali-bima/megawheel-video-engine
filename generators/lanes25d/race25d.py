@@ -158,6 +158,13 @@ def setup(seed, appearances, forced=None):
     r = np.random.default_rng(8000 + seed)
     tie = {vk: float(r.random()) for vk in POOL}
     order = sorted(POOL, key=lambda vk: (appearances.get(vk, 0), tie[vk]))
+    if os.environ.get("MW_CAST_REST") == "1":                  # owner 2026-12-08: the last 4 Race winners sit out
+        def _t(e):                                               # air time; approved/pending (no time yet) = recent
+            st = str(e.get("status", ""))
+            return st.split(" ")[1] if " " in st else "2096"
+        races = sorted((e for e in ACTIVE if e.get("series") == SERIES), key=_t)[-4:]
+        rest = {e["vehicles"][i] for e in races for i, oc in enumerate(e.get("outcomes", [])) if str(oc).startswith("win")}
+        order = [vk for vk in order if vk not in rest] + [vk for vk in order if vk in rest]
     cast, bigs = [], 0
     for vk in order:                                             # max 1 big vehicle, max 1 monster truck
         if vk in BIG and bigs >= 1:
@@ -1292,16 +1299,22 @@ def question_for(cars):
     return next((f for f in forms if f not in used), forms[0])  # never the same title as another video
 
 
+_BOX_SEEN = [False]
+
+
 def draw_hud(ctx, cars, t):
     if os.environ.get("MW_HUD_V2") == "1":                     # standard M2-M5: question, PICK YOUR CAR!, marks, WINNER box
         import hud_v2, hud_v2_draw
         fin = [c for c in cars if c["finish"] is not None]
         win = min(fin, key=lambda c: c["finish"]) if fin else None
         order = sorted(cars, key=lambda c: (c["finish"] if c["finish"] is not None and c["finish"] <= t else 1e9, -state(c, t)[0]))
-        rows = [dict(nick=nick(c["key"]), color=se.VEHICLES[c["key"]]["color"], trig=c["trig"], dodge_t=c.get("dodge_t")) for c in order]
+        rows = [dict(nick=nick(c["key"]), color=se.VEHICLES[c["key"]]["color"], pattern="checker" if c["key"] == "taxi" else "", trig=c["trig"], dodge_t=c.get("dodge_t")) for c in order]
         if t >= hud_v2.OPEN_S:
             se.draw_text(ctx, "MEGAWHEEL RACE!", W / 2, 150, 92, fill=(1, 0.86, 0.12))
-        hud_v2_draw.draw(ctx, hud_v2.hud_items("race", rows, t, nick(win["key"]) if win else "?", win["finish"] if win else None), se)
+        if win and t >= win["finish"]:
+            _BOX_SEEN[0] = True                                  # the instant replay rewinds t: keep WINNER filled
+        fin_b = -1.0 if _BOX_SEEN[0] else (win["finish"] if win else None)
+        hud_v2_draw.draw(ctx, hud_v2.hud_items("race", rows, t, nick(win["key"]) if win else "?", fin_b), se)
         return
     if t < 3.4 and QUESTION_TEXT[0]:                             # first seconds: the question (same as the title)
         a = min(1.0, t / 0.25, (3.4 - t) / 0.4)

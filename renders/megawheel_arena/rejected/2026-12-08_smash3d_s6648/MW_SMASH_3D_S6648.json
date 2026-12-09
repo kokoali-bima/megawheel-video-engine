@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S6648",
-  "status": "RENDERED_PENDING_APPROVAL",
+  "status": "REJECTED",
   "series": "smash25d",
   "seed": 6648,
   "render3d": true,
@@ -30,7 +30,8 @@
     "shorts"
   ],
   "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
-  "video_path": "/root/video-engine/renders/megawheel_arena/pending/2026-12-08_smash3d_s6648/MW_SMASH_3D_S6648.mp4",
-  "preview_dir": "/root/video-engine/renders/megawheel_arena/pending/2026-12-08_smash3d_s6648/preview",
-  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)"
+  "video_path": "/root/video-engine/renders/megawheel_arena/rejected/2026-12-08_smash3d_s6648/MW_SMASH_3D_S6648.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/rejected/2026-12-08_smash3d_s6648/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
+  "reject_reason": "reviewer P03 BONK! overlap (regular Smash lacks C-087 layout) + P06 wheels off while fighting (C-088); slot redone as guest Smash (owner 2026-12-08)"
 }

@@ -5906,6 +5906,66 @@
    "gpu_seconds": 61.0,
    "wall_seconds": 91.4,
    "cost_usd": 0.0156
+  },
+  {
+   "date": "2026-12-09",
+   "note": "narrator LAB_R3D_S2693 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 42.1,
+   "wall_seconds": 70.3,
+   "cost_usd": 0.0107
+  },
+  {
+   "date": "2026-12-09",
+   "note": "E1 B opener: Pick your car r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 51.5,
+   "wall_seconds": 93.2,
+   "cost_usd": 0.0131
+  },
+  {
+   "date": "2026-12-09",
+   "note": "narrator TEST_lava_903 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 40.8,
+   "wall_seconds": 69.2,
+   "cost_usd": 0.0104
+  },
+  {
+   "date": "2026-12-09",
+   "note": "narrator TEST_race25d_901 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 59.9,
+   "wall_seconds": 88.3,
+   "cost_usd": 0.0153
+  },
+  {
+   "date": "2026-12-09",
+   "note": "narrator TEST_race25d_902 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 43.0,
+   "wall_seconds": 74.4,
+   "cost_usd": 0.011
+  },
+  {
+   "date": "2026-12-09",
+   "note": "narrator TEST_race25d_903 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 40.5,
+   "wall_seconds": 66.0,
+   "cost_usd": 0.0103
   }
  ]
 }

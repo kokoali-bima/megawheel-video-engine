@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-08 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-08 13:39). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -228,6 +228,8 @@
 | 219 | S08 | smash25d | Titan, Grizzly, Nitro, Zippy | 2026-12-05 | 2026-12-05 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-12T01:00:00Z | https://www.youtube.com/shorts/p-wefyNUEuY |  |  |  |  |
 | 220 | S08 | race25d | Buster, Rocky, Zippy, Tilly | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-09T17:00:00Z | https://www.youtube.com/shorts/AcyvNwjPNC0 |  |  |  |  |
 | 221 | S08 | race25d | Buster, Rocky, Nitro, Zippy | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-10T17:00:00Z | https://www.youtube.com/shorts/ZEQN9cFI5o0 |  |  |  |  |
+| 222 | S08 | smash25d | Buster, Rocky, Tilly, Nitro | 2026-12-08 | 2026-12-08 |  | APPROVED |  |  |  |  |  |
+| 223 | S08 | bumps | Tilly, Buster, Rocky | 2026-12-08 | 2026-12-08 |  | APPROVED |  |  |  |  |  |
 | 1001 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-02 | 2026-10-02 | 2026-10-03 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | https://www.youtube.com/shorts/gAVCxOicZyM |  |  |  |  |
 | 1002 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-07 | 2026-10-07 | 2026-10-08 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | https://www.youtube.com/shorts/SdByNtxACP4 |  |  |  |  |
 | 1003 | S01 | story15 | Sprinkles, Zippy, Rocky, Buster, Siren, Nitro, Hydro | 2026-10-23 | 2026-10-23 | 2026-10-24 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | https://www.youtube.com/shorts/3wtRIEEN4WY |  |  |  |  |
@@ -238,7 +240,7 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| MW_SMASH_3D_S6648 | smash25d | Buster, Rocky, Tilly, Nitro | 2026-12-08 | 55.67 s | `renders/megawheel_arena/pending/2026-12-08_smash3d_s6648` |
+| – | | | | | tidak ada |
 
 ## Ditolak
 
@@ -379,3 +381,5 @@
 | MW_BUMPS_3D_S2216_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
 | MW_SPLASH_3D_S2205_R3 | superseded: C-088 48 kHz stereo audio (S1157: TTS tail loop removed) | 2026-11-30 |
 | MW_RACE_3D_S2460 | pre-review fix by agent: cold open cut a narrator line and clipped a speech bubble (reviewer A04/P03); recold, re-staged as _R2 | 2026-12-06 |
+| MW_SMASH_3D_S6648 | reviewer P03 BONK! overlap (regular Smash lacks C-087 layout) + P06 wheels off while fighting (C-088); slot redone as guest Smash (owner 2026-12-08) | 2026-12-08 |
+| MW_BUMPS_3D_S2520 | reviewer P03: cold-open question over WHOA!/FAIL! (no recold y0 1420); re-staged as _R2 | 2026-12-08 |

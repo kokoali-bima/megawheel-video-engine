@@ -869,7 +869,7 @@ def ground_h(x):
 
 # ---------------------------------------------------------------- vehicles
 VEHICLES = {
-    "sports": dict(nick="Zippy", display="ZIPPY THE SPORTS CAR", color=(0.93, 0.16, 0.18),
+    "sports": dict(nick="Zippy", display="ZIPPY THE SPORTS CAR", color=(0.62, 0.25, 0.92),
                    body=(4.2, 0.62), mass=900, wheel_r=0.42, wheel_m=25, wheel_x=(-1.35, 1.4),
                    travel=0.45, speeds=(7, 17), break_dv=4.5, zoom=1.08,
                    cabin=[(-1.3, 0.31), (0.5, 0.31), (-0.1, 0.85), (-1.0, 0.85)], engine=(55, 2.2),
@@ -906,7 +906,7 @@ FACES = {
 FACES["monster2"] = FACES["monster"]
 # --- cast expansion (2026-09-30): F1 car, taxi, big rig, ice cream truck
 VEHICLES.update({
-    "f1": dict(nick="Nitro", display="NITRO THE RACE CAR", color=(0.1, 0.55, 0.95),
+    "f1": dict(nick="Nitro", display="NITRO THE RACE CAR", color=(0.0, 0.78, 0.78),
                body=(4.6, 0.45), mass=750, wheel_r=0.36, wheel_m=22, wheel_x=(-1.6, 1.7),
                travel=0.3, speeds=(8, 20), break_dv=4.5, zoom=1.1,
                cabin=[(-0.9, 0.22), (0.2, 0.22), (-0.1, 0.55), (-0.7, 0.55)], engine=(70, 3.0),

@@ -1,0 +1,37 @@
+{
+  "video_id": "MW_BUMPS_3D_S2520",
+  "status": "REJECTED",
+  "series": "bumps",
+  "seed": 2520,
+  "render3d": true,
+  "engine": "bumps + godot3d challenge (agy_car3d_beamng slate)",
+  "duration": 50.67,
+  "theme": {
+    "time": "sunset",
+    "weather": "clear",
+    "location": "desert"
+  },
+  "theme_id": "sunset-clear-desert",
+  "title_base": "Can Tilly the Taxi Survive Giant Speed Bumps? 🚗💥",
+  "title": "Can Tilly the Taxi Survive Giant Speed Bumps? 🚗💥 #Shorts",
+  "description": "Can Tilly, Buster and Rocky survive the challenge in NEW 3D graphics? 🚗💥\n\n💬 Comment A if you love the NEW 3D graphics, or B if you prefer the classic look!\n\nWatch till the end for the slow-motion replay! 🎬\n\n🏆 Comment who you think makes it!\n🔔 Subscribe to MegaWheel Arena for new car challenges every week.\n\n#Shorts #3DCars #CarChallenge #CartoonCars #3DAnimation #MonsterTruck #MegaWheelArena",
+  "tags": [
+    "3D cars",
+    "car challenge",
+    "cartoon cars",
+    "animated cars",
+    "monster truck",
+    "crash test",
+    "physics simulation",
+    "car crash",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts",
+    "bumps"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
+  "video_path": "/root/video-engine/renders/megawheel_arena/rejected/2026-12-08_bumps3d_s2520/MW_BUMPS_3D_S2520.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/rejected/2026-12-08_bumps3d_s2520/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
+  "reject_reason": "reviewer P03: cold-open question over WHOA!/FAIL! (no recold y0 1420); re-staged as _R2"
+}

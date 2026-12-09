@@ -3,6 +3,10 @@
 QUESTIONS = {"race": "WHO WILL WIN?", "challenge": "WHO SURVIVES?", "smash": "LAST CAR STANDING?"}
 OPEN_S = 3.4
 PICK = "PICK YOUR CAR!"
+CHIP_Y = 625
+CHIP_W = 320
+CHIP_H = 64
+CHIP_GAP = 18
 
 
 def mark(trig, dodge_t, t):
@@ -29,8 +33,30 @@ def opening(kind, t):
 
 def roster(cars, t):
     return [
-        dict(kind="row", rank=i + 1, y=260 + i * 74, color=c["color"], nick=c["nick"].upper(),
-             mark=mark(c.get("trig"), c.get("dodge_t"), t))
+        dict(kind="row", rank=i + 1, y=260 + i * 74, color=c["color"], pattern=c.get("pattern", ""),
+             nick=c["nick"].upper(), mark=mark(c.get("trig"), c.get("dodge_t"), t))
+        for i, c in enumerate(cars)
+    ]
+
+
+def chip_state(k, li, ev_type, reached):
+    if k < li:
+        return "x"
+    if k > li:
+        return ""
+    if not reached:
+        return "go"
+    return "ok" if ev_type == "win" else "x"
+
+
+def chips(cars, states):
+    n = len(cars)
+    if not n:
+        return []
+    x0 = 540 - (n * CHIP_W + (n - 1) * CHIP_GAP) / 2
+    return [
+        dict(kind="chip", x=x0 + i * (CHIP_W + CHIP_GAP), y=CHIP_Y, w=CHIP_W, h=CHIP_H,
+             color=c["color"], pattern=c.get("pattern", ""), nick=c["nick"].upper(), mark=states[i])
         for i, c in enumerate(cars)
     ]
 

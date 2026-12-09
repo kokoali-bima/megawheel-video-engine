@@ -76,6 +76,14 @@ def cached(text, style, who="m1", fx="arena"):
 
 
 def _generate(todo, items, note):
+    import fcntl                                             # 2026-12-09: two exports at once shared BATCH (rmtree)
+    os.makedirs(os.path.dirname(BATCH), exist_ok=True)
+    with open(BATCH + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        _generate_locked([it for it in todo if not os.path.exists(path(*it))], items, note)
+
+
+def _generate_locked(todo, items, note):
     if todo:
         shutil.rmtree(BATCH, ignore_errors=True)
         os.makedirs(BATCH)
