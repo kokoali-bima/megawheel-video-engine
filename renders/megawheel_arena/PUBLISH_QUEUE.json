@@ -2226,9 +2226,12 @@
   {
    "episode": 222,
    "video_id": "MW_SMASH_3D_S7452",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-14T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Guest Star Nitro Joins the Smash Arena! Who Survives? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-09T05:11:49.152384+00:00",
+   "url": "https://www.youtube.com/shorts/-EHoxMmih90"
   },
   {
    "episode": 215,
@@ -2253,16 +2256,22 @@
   {
    "episode": 217,
    "video_id": "MW_SPLASH_3D_S2344_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-15T01:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Zippy vs the Splash Zone! Who Makes It? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-09T05:12:03.428425+00:00",
+   "url": "https://www.youtube.com/shorts/UFAY9lhU_5I"
   },
   {
    "episode": 223,
    "video_id": "MW_BUMPS_3D_S2520_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-15T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can Tilly the Taxi Survive Giant Speed Bumps? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-09T05:12:20.814800+00:00",
+   "url": "https://www.youtube.com/shorts/kG61BJjzuI4"
   }
  ]
 }

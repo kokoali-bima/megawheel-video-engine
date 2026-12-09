@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-08 13:39) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-09 05:14) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -230,13 +230,13 @@
 | 214 | `MW_DOMINO_3D_S207_R2` | domino | UPLOADED_SCHEDULED 2026-12-13T21:00:00Z | Sun 2026-12-13 16:00 | https://www.youtube.com/shorts/iMc6MSWtryE |
 | 215 | `MW_DUNGEON_3D_S2440_R2` | dungeon | UPLOADED_SCHEDULED 2026-12-14T17:00:00Z | Mon 2026-12-14 12:00 | https://www.youtube.com/shorts/wGHpQLkqOxY |
 | 216 | `MW_PENDULUM_3D_S244_R2` | pendulum | UPLOADED_SCHEDULED 2026-12-14T21:00:00Z | Mon 2026-12-14 16:00 | https://www.youtube.com/shorts/_Peqda20T2M |
-| 217 | `MW_SPLASH_3D_S2344_R2` | splash | APPROVED | Mon 2026-12-14 20:00 |  |
+| 217 | `MW_SPLASH_3D_S2344_R2` | splash | UPLOADED_SCHEDULED 2026-12-15T01:00:00Z | Mon 2026-12-14 20:00 | https://www.youtube.com/shorts/UFAY9lhU_5I |
 | 218 | `MW_RACE_3D_S1454` | race25d | UPLOADED_SCHEDULED 2026-12-08T16:00:00Z | Tue 2026-12-08 11:00 | https://www.youtube.com/shorts/PO_XBH_BqDc |
 | 219 | `MW_SMASH_3D_S5757` | smash25d | UPLOADED_SCHEDULED 2026-12-12T01:00:00Z | Fri 2026-12-11 20:00 | https://www.youtube.com/shorts/p-wefyNUEuY |
 | 220 | `MW_RACE_3D_S2460_R2` | race25d | UPLOADED_SCHEDULED 2026-12-09T17:00:00Z | Wed 2026-12-09 12:00 | https://www.youtube.com/shorts/AcyvNwjPNC0 |
 | 221 | `MW_RACE_3D_S2485` | race25d | UPLOADED_SCHEDULED 2026-12-10T17:00:00Z | Thu 2026-12-10 12:00 | https://www.youtube.com/shorts/ZEQN9cFI5o0 |
-| 222 | `MW_SMASH_3D_S7452` | smash25d | APPROVED | Sun 2026-12-13 20:00 |  |
-| 223 | `MW_BUMPS_3D_S2520_R2` | bumps | APPROVED | Tue 2026-12-15 12:00 |  |
+| 222 | `MW_SMASH_3D_S7452` | smash25d | UPLOADED_SCHEDULED 2026-12-14T01:00:00Z | Sun 2026-12-13 20:00 | https://www.youtube.com/shorts/-EHoxMmih90 |
+| 223 | `MW_BUMPS_3D_S2520_R2` | bumps | UPLOADED_SCHEDULED 2026-12-15T17:00:00Z | Tue 2026-12-15 12:00 | https://www.youtube.com/shorts/kG61BJjzuI4 |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -3060,9 +3060,9 @@
 - **Tema / narator:** morning-rain-mountains / 
 - **Durasi:** 55.4 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → crash@obs0; Level 2: Hydro (firetruck) → pit@obs1; Level 3 (juara): Grizzly (monster2) → win
-- **Status:** APPROVED (approve 2026-12-05)
-- **Antrian:** QUEUED 2026-12-15T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-15T01:00:00Z (approve 2026-12-05)
+- **Antrian:** SCHEDULED 2026-12-15T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/UFAY9lhU_5I
 
 ## Ep. 218 — `MW_RACE_3D_S1454`
 
@@ -3125,9 +3125,9 @@
 - **Tema / narator:** sunset-clear-desert / 
 - **Durasi:** 28.73 s
 - **Tokoh dan hasil:** Level 1: Buster (bus) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Nitro (f1) → p2+wreck
-- **Status:** APPROVED (approve 2026-12-08)
-- **Antrian:** QUEUED 2026-12-14T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-14T01:00:00Z (approve 2026-12-08)
+- **Antrian:** SCHEDULED 2026-12-14T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/-EHoxMmih90
 
 ## Ep. 223 — `MW_BUMPS_3D_S2520_R2`
 
@@ -3138,9 +3138,9 @@
 - **Tema / narator:** sunset-clear-desert / 
 - **Durasi:** 50.67 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → flip@obs0; Level 2: Buster (bus) → flip@obs1; Level 3 (juara): Rocky (monster) → win
-- **Status:** APPROVED (approve 2026-12-08)
-- **Antrian:** QUEUED 2026-12-15T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-15T17:00:00Z (approve 2026-12-08)
+- **Antrian:** SCHEDULED 2026-12-15T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/kG61BJjzuI4
 
 ## Ep. 1001 — `2026-10-02_story15_e01`
 
