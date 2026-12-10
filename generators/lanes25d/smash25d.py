@@ -1965,7 +1965,7 @@ def main():
                 intro_card(ctx, c["key"], u - intro_starts[intro_i], intro_i == 3)
         if mode == "race" and t >= winner["finish"] + 0.4 and id(winner) in heads:   # winner showcase
             sx_, sy_, k_, _ = heads[id(winner)]
-            spotlight(ctx, sx_, sy_ + 60, 160, 520, 0.5)
+            spotlight(ctx, sx_, sy_ + 60, 160, 520, 0.5 * min(1.0, (t - winner["finish"] - 0.4) / 0.4))  # C-096: fade in; a 1-frame dim read as a glitch
             crown(ctx, sx_, sy_ - 70 - 6 * math.sin(t * 5), 0.9 * k_ * zoom)
         if mode not in ("cta", "intro"):
             for sx, sy, k, c in heads.values():
