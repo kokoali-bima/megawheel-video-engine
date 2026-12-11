@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-10T05:02:17Z",
+  "finished_utc": "2026-12-11T05:02:16Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-10T05:02:17Z",
+ "updated_utc": "2026-12-11T05:02:16Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -13,30 +13,33 @@
    "short": {
     "name": "CHALLENGE (12:00 ET)",
     "ok": false,
-    "covered_days": 5,
+    "covered_days": 4,
     "missing_days": [
      "2026-12-16",
-     "2026-12-17"
+     "2026-12-17",
+     "2026-12-18"
     ]
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
     "ok": false,
-    "covered_days": 4,
+    "covered_days": 3,
     "missing_days": [
      "2026-12-15",
      "2026-12-16",
-     "2026-12-17"
+     "2026-12-17",
+     "2026-12-18"
     ]
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
     "ok": false,
-    "covered_days": 4,
+    "covered_days": 3,
     "missing_days": [
      "2026-12-15",
      "2026-12-16",
-     "2026-12-17"
+     "2026-12-17",
+     "2026-12-18"
     ]
    }
   }
@@ -46,24 +49,6 @@
   "DELETED": 1
  },
  "next_uploads": [
-  {
-   "episode": 221,
-   "role": "race",
-   "publish_at_utc": "2026-12-10T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 206,
-   "role": "short",
-   "publish_at_utc": "2026-12-10T20:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 207,
-   "role": "short",
-   "publish_at_utc": "2026-12-11T00:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 208,
    "role": "short",
@@ -92,6 +77,24 @@
    "episode": 211,
    "role": "short",
    "publish_at_utc": "2026-12-12T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 212,
+   "role": "short",
+   "publish_at_utc": "2026-12-13T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 213,
+   "role": "short",
+   "publish_at_utc": "2026-12-13T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 214,
+   "role": "short",
+   "publish_at_utc": "2026-12-13T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]

@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-10 13:35). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-11 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -248,6 +248,17 @@
 | MW_PENDULUM_3D_S469 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 49.94 s | `renders/megawheel_arena/pending/2026-12-10_pendulum3d_s469` |
 | MW_BUMPS_3D_S2520_R4 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 52.76 s | `renders/megawheel_arena/pending/2026-12-10_bumps3d_s2520_R4` |
 | MW_DUNGEON_3D_S2715 | dungeon | Zippy, Hydro, Buster | 2026-12-10 | 49.19 s | `renders/megawheel_arena/pending/2026-12-10_dungeon3d_s2715` |
+| MW_SMASH_3D_S9111 | smash25d | Grizzly, Zippy, Siren, Sprinkles | 2026-12-10 | 35.81 s | `renders/megawheel_arena/pending/2026-12-10_smash3d_s9111` |
+| MW_SMASH_3D_S8869 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-12-10 | 35.43 s | `renders/megawheel_arena/pending/2026-12-10_smash3d_s8869` |
+| MW_SMASH_3D_S8650 | smash25d | Rocky, Zippy, Nitro, Sprinkles | 2026-12-10 | 35.97 s | `renders/megawheel_arena/pending/2026-12-10_smash3d_s8650` |
+| MW_RACE_3D_S2693_R2 | race25d | Sprinkles, Grizzly, Tilly, Zippy | 2026-12-11 | 35.53 s | `renders/megawheel_arena/pending/2026-12-11_race3d_s2693_R2` |
+| MW_RACE_3D_S2854_R2 | race25d | Hydro, Rocky, Tilly, Nitro | 2026-12-11 | 32.61 s | `renders/megawheel_arena/pending/2026-12-11_race3d_s2854_R2` |
+| MW_RACE_3D_S2583_R2 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-12-11 | 37.01 s | `renders/megawheel_arena/pending/2026-12-11_race3d_s2583_R2` |
+| MW_SMASH_3D_S8661 | smash25d | Sprinkles, Grizzly, Siren, Tilly | 2026-12-11 | 34.81 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8661` |
+| MW_SMASH_3D_S8779 | smash25d | Titan, Nitro, Zippy, Grizzly | 2026-12-11 | 33.03 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8779` |
+| MW_SMASH_3D_S8905 | smash25d | Hydro, Rocky, Zippy, Siren | 2026-12-11 | 35.97 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8905` |
+| MW_SMASH_3D_S8797 | smash25d | Titan, Nitro, Siren, Rocky | 2026-12-11 | 35.83 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8797` |
+| MW_SMASH_3D_S8732 | smash25d | Buster, Grizzly, Siren, Tilly | 2026-12-11 | 34.67 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8732` |
 
 ## Ditolak
 
