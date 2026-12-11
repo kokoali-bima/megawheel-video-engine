@@ -1,0 +1,36 @@
+{
+  "video_id": "MW_DUNGEON_3D_S2715",
+  "status": "RENDERED_PENDING_APPROVAL",
+  "series": "dungeon",
+  "seed": 2715,
+  "render3d": true,
+  "engine": "dungeon + godot3d challenge (agy_car3d_beamng slate)",
+  "duration": 49.19,
+  "theme": {
+    "time": "sunset",
+    "weather": "clear",
+    "location": "volcano"
+  },
+  "theme_id": "sunset-clear-volcano",
+  "title_base": "Will Zippy Make It Past Deadly Dungeon Traps? 🚗💥",
+  "title": "Will Zippy Make It Past Deadly Dungeon Traps? 🚗💥 #Shorts",
+  "description": "Can Zippy, Hydro and Buster survive the challenge in NEW 3D graphics? 🚗💥\n\n💬 Comment A if you love the NEW 3D graphics, or B if you prefer the classic look!\n\nWatch till the end for the slow-motion replay! 🎬\n\n🏆 Comment who you think makes it!\n🔔 Subscribe to MegaWheel Arena for new car challenges every week.\n\n#Shorts #3DCars #CarChallenge #CartoonCars #3DAnimation #MonsterTruck #MegaWheelArena",
+  "tags": [
+    "3D cars",
+    "car challenge",
+    "cartoon cars",
+    "animated cars",
+    "monster truck",
+    "crash test",
+    "physics simulation",
+    "car crash",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts",
+    "dungeon"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
+  "video_path": "/root/video-engine/renders/megawheel_arena/pending/2026-12-10_dungeon3d_s2715/MW_DUNGEON_3D_S2715.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/pending/2026-12-10_dungeon3d_s2715/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)"
+}

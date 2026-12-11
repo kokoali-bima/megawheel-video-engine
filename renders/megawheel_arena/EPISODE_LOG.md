@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-10 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-10 13:35). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -240,7 +240,14 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| MW_BUMPS_3D_S2520_R3 | bumps | Tilly, Buster, Rocky | 2026-12-09 | 52.76 s | `renders/megawheel_arena/pending/2026-12-09_bumps3d_s2520_R3` |
+| MW_DOMINO_3D_S312 | domino | Siren, Sprinkles, Tilly | 2026-12-10 | 48.89 s | `renders/megawheel_arena/pending/2026-12-10_domino3d_s312` |
+| MW_PENDULUM_3D_S445 | pendulum | Zippy, Hydro, Sprinkles | 2026-12-10 | 52.38 s | `renders/megawheel_arena/pending/2026-12-10_pendulum3d_s445` |
+| MW_SPLASH_3D_S2714 | splash | Nitro, Buster, Titan | 2026-12-10 | 52.28 s | `renders/megawheel_arena/pending/2026-12-10_splash3d_s2714` |
+| MW_BUMPS_3D_S2701 | bumps | Tilly, Sprinkles, Rocky | 2026-12-10 | 49.86 s | `renders/megawheel_arena/pending/2026-12-10_bumps3d_s2701` |
+| MW_SPLASH_3D_S2802 | splash | Nitro, Buster, Sprinkles | 2026-12-10 | 48.86 s | `renders/megawheel_arena/pending/2026-12-10_splash3d_s2802` |
+| MW_PENDULUM_3D_S469 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 49.94 s | `renders/megawheel_arena/pending/2026-12-10_pendulum3d_s469` |
+| MW_BUMPS_3D_S2520_R4 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 52.76 s | `renders/megawheel_arena/pending/2026-12-10_bumps3d_s2520_R4` |
+| MW_DUNGEON_3D_S2715 | dungeon | Zippy, Hydro, Buster | 2026-12-10 | 49.19 s | `renders/megawheel_arena/pending/2026-12-10_dungeon3d_s2715` |
 
 ## Ditolak
 
@@ -383,3 +390,12 @@
 | MW_RACE_3D_S2460 | pre-review fix by agent: cold open cut a narrator line and clipped a speech bubble (reviewer A04/P03); recold, re-staged as _R2 | 2026-12-06 |
 | MW_SMASH_3D_S6648 | reviewer P03 BONK! overlap (regular Smash lacks C-087 layout) + P06 wheels off while fighting (C-088); slot redone as guest Smash (owner 2026-12-08) | 2026-12-08 |
 | MW_BUMPS_3D_S2520 | reviewer P03: cold-open question over WHOA!/FAIL! (no recold y0 1420); re-staged as _R2 | 2026-12-08 |
+| MW_BUMPS_3D_S2520_R3 | owner 2026-12-09: car wrecks mid-air and snaps upright; must break on contact and flip naturally (fixed C-094/C-095, re-render R4) | 2026-12-10 |
+| MW_RACE_3D_S2693 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2854 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2525 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2488 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2551 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2562 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2519 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
+| MW_RACE_3D_S2583 | C-098 lane dashes strobe (owner 2026-12-10 on S2854: tersendat); superseded by the re-render | 2026-12-10 |
