@@ -3,12 +3,23 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-11
+**📤 Upload / antrean / Drive**
+- `dc9df57` publish: daily run 2026-12-11 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `c623285` auto: records left uncommitted before daily run
+
 ## 2026-12-10
 **🔧 Lain-lain**
 - `07bd69c` C-096: Smash winner spotlight fades in over 0.4 s
 - `a230496` auto: records left uncommitted before daily run
 **📤 Upload / antrean / Drive**
 - `69c9a21` publish: daily run 2026-12-10 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `f4178f4` analytics: daily report 2026-12-10
+
+</details>
 
 ## 2026-12-09
 **📤 Upload / antrean / Drive**
