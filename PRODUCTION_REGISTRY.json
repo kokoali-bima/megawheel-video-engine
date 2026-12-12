@@ -16744,6 +16744,132 @@
       "staged_at": 1796963586.9,
       "drive_id": "1dfGwNoGAxuLY76Jc8u1ARCCLIYrDPP1r",
       "drive_path": "me/ai-develop/ipandu-video/review/MW_SMASH_3D_S8732.mp4"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2525_R2",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2525,
+      "vehicles": [
+        "bigrig",
+        "police",
+        "taxi",
+        "monster"
+      ],
+      "theme": "sunset-clear-beach",
+      "track_id": "race25d_scan2525@sunset-clear-beach",
+      "status": "RENDERED_PENDING_APPROVAL",
+      "duration": 35.07,
+      "outcomes": [
+        "p4+dragon_ice",
+        "p3+meteor",
+        "win",
+        "p2+dodge"
+      ],
+      "plan": {
+        "layout": "early_pair",
+        "zone": 200.1,
+        "start": 100.7,
+        "finish_gap": 98.4
+      },
+      "structure": "early_pair|dragon_ice,meteor,oil",
+      "created": "2026-12-12",
+      "render_date": "2026-12-12",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/pending/2026-12-12_race3d_s2525_R2",
+      "audit": "renders/megawheel_arena/pending/2026-12-12_race3d_s2525_R2/MW_RACE_3D_S2525_R2_audit.md",
+      "title_base": "Titan vs the Ice Dragon! Who Wins the Race? 🏁",
+      "episode": null,
+      "season": null,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1797039306.5,
+      "drive_id": "1ovLwpv6ZLpir2Lu0OOxNOvPh6PHjIewQ",
+      "drive_path": "me/ai-develop/ipandu-video/review/MW_RACE_3D_S2525_R2.mp4"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2488_R2",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2488,
+      "vehicles": [
+        "bus",
+        "sports",
+        "police",
+        "monster2"
+      ],
+      "theme": "morning-clear-desert",
+      "track_id": "race25d_scan2488@morning-clear-desert",
+      "status": "RENDERED_PENDING_APPROVAL",
+      "duration": 34.93,
+      "outcomes": [
+        "p3+ramp",
+        "win",
+        "p4+container",
+        "p2+dodge"
+      ],
+      "plan": {
+        "layout": "stagger",
+        "zone": 217.2,
+        "start": 117.8,
+        "finish_gap": 109.6
+      },
+      "structure": "stagger|container,puddle,ramp",
+      "created": "2026-12-12",
+      "render_date": "2026-12-12",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/pending/2026-12-12_race3d_s2488_R2",
+      "audit": "renders/megawheel_arena/pending/2026-12-12_race3d_s2488_R2/MW_RACE_3D_S2488_R2_audit.md",
+      "title_base": "Will Siren Make It Past Falling Containers? 🏁",
+      "episode": null,
+      "season": null,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1797039310.6,
+      "drive_id": "1PWsCQdFT3yksvg3LsO60GlM8vrK4MUwW",
+      "drive_path": "me/ai-develop/ipandu-video/review/MW_RACE_3D_S2488_R2.mp4"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2551_R2",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2551,
+      "vehicles": [
+        "bus",
+        "f1",
+        "police",
+        "monster2"
+      ],
+      "theme": "noon-rain-city",
+      "track_id": "race25d_scan2551@noon-rain-city",
+      "status": "RENDERED_PENDING_APPROVAL",
+      "duration": 33.83,
+      "outcomes": [
+        "p4+dragon_fire",
+        "p3+dragon_ice",
+        "win",
+        "p2+dodge"
+      ],
+      "plan": {
+        "layout": "spread",
+        "zone": 187.3,
+        "start": 96.1,
+        "finish_gap": 94.1
+      },
+      "structure": "spread|dragon_fire,dragon_ice,oil",
+      "created": "2026-12-12",
+      "render_date": "2026-12-12",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/pending/2026-12-12_race3d_s2551_R2",
+      "audit": "renders/megawheel_arena/pending/2026-12-12_race3d_s2551_R2/MW_RACE_3D_S2551_R2_audit.md",
+      "title_base": "Can Buster Survive the Fire Dragon? 🏁",
+      "episode": null,
+      "season": null,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1797039313.1,
+      "drive_id": "1DOVnPCE5p5nV8qKMjHjfYwfK-Wk0kWAj",
+      "drive_path": "me/ai-develop/ipandu-video/review/MW_RACE_3D_S2551_R2.mp4"
     }
   ]
 }
