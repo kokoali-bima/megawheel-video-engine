@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-11 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-12 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -259,6 +259,9 @@
 | MW_SMASH_3D_S8905 | smash25d | Hydro, Rocky, Zippy, Siren | 2026-12-11 | 35.97 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8905` |
 | MW_SMASH_3D_S8797 | smash25d | Titan, Nitro, Siren, Rocky | 2026-12-11 | 35.83 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8797` |
 | MW_SMASH_3D_S8732 | smash25d | Buster, Grizzly, Siren, Tilly | 2026-12-11 | 34.67 s | `renders/megawheel_arena/pending/2026-12-11_smash3d_s8732` |
+| MW_RACE_3D_S2525_R2 | race25d | Titan, Siren, Tilly, Rocky | 2026-12-12 | 35.07 s | `renders/megawheel_arena/pending/2026-12-12_race3d_s2525_R2` |
+| MW_RACE_3D_S2488_R2 | race25d | Buster, Zippy, Siren, Grizzly | 2026-12-12 | 34.93 s | `renders/megawheel_arena/pending/2026-12-12_race3d_s2488_R2` |
+| MW_RACE_3D_S2551_R2 | race25d | Buster, Nitro, Siren, Grizzly | 2026-12-12 | 33.83 s | `renders/megawheel_arena/pending/2026-12-12_race3d_s2551_R2` |
 
 ## Ditolak
 
