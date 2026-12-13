@@ -3,11 +3,22 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-13
+**📤 Upload / antrean / Drive**
+- `8787bd3` queue: approve MW_RACE_3D_S2502 for 21 Dec 16:00 ET (replaces S2519, owner 2026-12-13)
+- `d499f9b` publish: daily run 2026-12-13 [cron daily_publish.sh]
+- `116fb0c` queue: approve 15-22 Dec batch (22 eps, owner 2026-12-13), pin race/smash to slate days
+
 ## 2026-12-12
 **📤 Upload / antrean / Drive**
 - `98e578c` publish: daily run 2026-12-12 [cron daily_publish.sh]
 **🔧 Lain-lain**
 - `46e085b` auto: records left uncommitted before daily run
+<details><summary>otomatis VM (1)</summary>
+
+- `fe75139` analytics: daily report 2026-12-12
+
+</details>
 
 ## 2026-12-11
 **📤 Upload / antrean / Drive**
