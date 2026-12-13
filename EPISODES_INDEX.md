@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:01) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -259,6 +259,7 @@
 | 243 | `MW_RACE_3D_S2488_R2` | race25d | APPROVED | Fri 2026-12-18 16:00 |  |
 | 244 | `MW_RACE_3D_S2551_R2` | race25d | APPROVED | Sat 2026-12-19 16:00 |  |
 | 245 | `MW_RACE_3D_S2562_R2` | race25d | APPROVED | Sun 2026-12-20 16:00 |  |
+| 246 | `MW_RACE_3D_S2502` | race25d | APPROVED | Mon 2026-12-21 16:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -3448,6 +3449,19 @@
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p3; Level 2: Grizzly (monster2) → win; Level 3 (juara): Nitro (f1) → p2+laser; Level 4: Zippy (sports) → p4+pothole+dodge
 - **Status:** APPROVED (approve 2026-12-13)
 - **Antrian:** QUEUED 2026-12-20T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 246 — `MW_RACE_3D_S2502`
+
+- **Judul YouTube:** Can Titan Survive the Crusher? 🏁 #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E246_2026-12-13_race25d/MW_RACE_3D_S2502.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E246_2026-12-13_race25d/MW_RACE_3D_S2502.json` · audit: `renders/megawheel_arena/S09/E246_2026-12-13_race25d/MW_RACE_3D_S2502_audit.md`
+- **Season / seri / seed:** S09 / race25d / 2502
+- **Tema / narator:** morning-snow-countryside / 
+- **Durasi:** 35.23 s
+- **Tokoh dan hasil:** Level 1: Titan (bigrig) → p3+crusher; Level 2: Rocky (monster) → p4+ufo; Level 3 (juara): Nitro (f1) → win; Level 4: Tilly (taxi) → p2+dodge
+- **Status:** APPROVED (approve 2026-12-13)
+- **Antrian:** QUEUED 2026-12-21T21:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`

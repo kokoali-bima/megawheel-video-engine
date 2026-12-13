@@ -2415,6 +2415,13 @@
    "role": "short"
   },
   {
+   "episode": 246,
+   "video_id": "MW_RACE_3D_S2502",
+   "status": "QUEUED",
+   "publish_at_utc": "2026-12-21T21:00:00Z",
+   "role": "race"
+  },
+  {
    "episode": 241,
    "video_id": "MW_SMASH_3D_S8732",
    "status": "QUEUED",

@@ -16971,6 +16971,51 @@
       "approved_date": "2026-12-13",
       "title": "Can Nitro Survive the Laser? 🏁 #Shorts",
       "pin_slot_et": "2026-12-20T16:00"
+    },
+    {
+      "video_id": "MW_RACE_3D_S2502",
+      "series": "race25d",
+      "engine_version": "3d",
+      "seed": 2502,
+      "vehicles": [
+        "bigrig",
+        "monster",
+        "f1",
+        "taxi"
+      ],
+      "theme": "morning-snow-countryside",
+      "track_id": "race25d_scan2502@morning-snow-countryside",
+      "status": "APPROVED",
+      "duration": 35.23,
+      "outcomes": [
+        "p3+crusher",
+        "p4+ufo",
+        "win",
+        "p2+dodge"
+      ],
+      "plan": {
+        "layout": "late_pair",
+        "zone": 227.0,
+        "start": 112.8,
+        "finish_gap": 87.4
+      },
+      "structure": "late_pair|crusher,oil,ufo",
+      "created": "2026-12-13",
+      "render_date": "2026-12-13",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/S09/E246_2026-12-13_race25d",
+      "audit": "renders/megawheel_arena/S09/E246_2026-12-13_race25d/MW_RACE_3D_S2502_audit.md",
+      "title_base": "Can Titan Survive the Crusher? 🏁",
+      "episode": 246,
+      "season": 9,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1797141680.7,
+      "drive_id": "1oTMA5fzi8yUDbFBpAG8Xt6MO__6OkZMI",
+      "drive_path": "me/ai-develop/ipandu-video/review/approved/E246_MW_RACE_3D_S2502.mp4",
+      "approved_date": "2026-12-13",
+      "title": "Can Titan Survive the Crusher? 🏁 #Shorts",
+      "pin_slot_et": "2026-12-21T16:00"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-13T05:03:32Z",
+ "updated_utc": "2026-12-13T06:01:27Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -33,7 +33,7 @@
  "queue": {
   "SCHEDULED": 232,
   "DELETED": 1,
-  "QUEUED": 17
+  "QUEUED": 18
  },
  "next_uploads": [
   {
