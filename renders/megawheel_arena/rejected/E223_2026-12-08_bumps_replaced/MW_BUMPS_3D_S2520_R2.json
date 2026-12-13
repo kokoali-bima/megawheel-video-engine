@@ -1,11 +1,11 @@
 {
-  "video_id": "MW_BUMPS_3D_S2520_R4",
-  "status": "RENDERED_PENDING_APPROVAL",
+  "video_id": "MW_BUMPS_3D_S2520_R2",
+  "status": "REPLACED",
   "series": "bumps",
   "seed": 2520,
   "render3d": true,
   "engine": "bumps + godot3d challenge (agy_car3d_beamng slate)",
-  "duration": 52.76,
+  "duration": 50.67,
   "theme": {
     "time": "sunset",
     "weather": "clear",
@@ -30,7 +30,13 @@
     "bumps"
   ],
   "assets": "100% procedurally generated (Godot 3D render of the MegaWheel simulation + synthesized audio), narration Chatterbox TTS (open source) synthetic voice",
-  "video_path": "/root/video-engine/renders/megawheel_arena/pending/2026-12-10_bumps3d_s2520_R4/MW_BUMPS_3D_S2520_R4.mp4",
-  "preview_dir": "/root/video-engine/renders/megawheel_arena/pending/2026-12-10_bumps3d_s2520_R4/preview",
-  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)"
+  "video_path": "/root/video-engine/renders/megawheel_arena/rejected/E223_2026-12-08_bumps_replaced/MW_BUMPS_3D_S2520_R2.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/rejected/E223_2026-12-08_bumps_replaced/preview",
+  "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
+  "episode": 223,
+  "season": 8,
+  "approved_date": "2026-12-08",
+  "youtube_url": "https://www.youtube.com/shorts/kG61BJjzuI4",
+  "upload_date": "2026-12-09",
+  "replaced_by": "MW_BUMPS_3D_S2520_R4"
 }

@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:30). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -229,7 +229,7 @@
 | 220 | S08 | race25d | Buster, Rocky, Zippy, Tilly | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-09T17:00:00Z | https://www.youtube.com/shorts/AcyvNwjPNC0 |  |  |  |  |
 | 221 | S08 | race25d | Buster, Rocky, Nitro, Zippy | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-10T17:00:00Z | https://www.youtube.com/shorts/ZEQN9cFI5o0 |  |  |  |  |
 | 222 | S08 | smash25d | Buster, Rocky, Tilly, Nitro | 2026-12-08 | 2026-12-08 | 2026-12-09 | UPLOADED_SCHEDULED 2026-12-14T01:00:00Z | https://www.youtube.com/shorts/-EHoxMmih90 |  |  |  |  |
-| 223 | S08 | bumps | Tilly, Buster, Rocky | 2026-12-08 | 2026-12-08 | 2026-12-09 | UPLOADED_SCHEDULED 2026-12-15T17:00:00Z | https://www.youtube.com/shorts/kG61BJjzuI4 |  |  |  |  |
+| 223 | S08 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 224 | S08 | domino | Siren, Sprinkles, Tilly | 2026-12-10 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T17:00:00Z | https://www.youtube.com/shorts/303cq1aJKPI |  |  |  |  |
 | 225 | S08 | pendulum | Zippy, Hydro, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 226 | S08 | splash | Nitro, Buster, Titan | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
@@ -263,7 +263,7 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| MW_BUMPS_3D_S2520_R4 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 52.76 s | `renders/megawheel_arena/pending/2026-12-10_bumps3d_s2520_R4` |
+| – | | | | | tidak ada |
 
 ## Ditolak
 

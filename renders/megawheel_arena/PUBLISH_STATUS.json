@@ -4,7 +4,7 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-13T06:01:27Z",
+ "updated_utc": "2026-12-13T06:30:50Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -31,9 +31,9 @@
   }
  },
  "queue": {
-  "SCHEDULED": 232,
+  "SCHEDULED": 231,
   "DELETED": 1,
-  "QUEUED": 18
+  "QUEUED": 19
  },
  "next_uploads": [
   {
@@ -76,7 +76,7 @@
    "episode": 223,
    "role": "short",
    "publish_at_utc": "2026-12-15T17:00:00Z",
-   "status": "SCHEDULED"
+   "status": "QUEUED"
   },
   {
    "episode": 234,

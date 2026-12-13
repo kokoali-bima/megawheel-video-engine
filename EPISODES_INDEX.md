@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:01) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:30) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -236,7 +236,7 @@
 | 220 | `MW_RACE_3D_S2460_R2` | race25d | UPLOADED_SCHEDULED 2026-12-09T17:00:00Z | Wed 2026-12-09 12:00 | https://www.youtube.com/shorts/AcyvNwjPNC0 |
 | 221 | `MW_RACE_3D_S2485` | race25d | UPLOADED_SCHEDULED 2026-12-10T17:00:00Z | Thu 2026-12-10 12:00 | https://www.youtube.com/shorts/ZEQN9cFI5o0 |
 | 222 | `MW_SMASH_3D_S7452` | smash25d | UPLOADED_SCHEDULED 2026-12-14T01:00:00Z | Sun 2026-12-13 20:00 | https://www.youtube.com/shorts/-EHoxMmih90 |
-| 223 | `MW_BUMPS_3D_S2520_R2` | bumps | UPLOADED_SCHEDULED 2026-12-15T17:00:00Z | Tue 2026-12-15 12:00 | https://www.youtube.com/shorts/kG61BJjzuI4 |
+| 223 | `MW_BUMPS_3D_S2520_R4` | bumps | APPROVED | Tue 2026-12-15 12:00 |  |
 | 224 | `MW_DOMINO_3D_S312` | domino | UPLOADED_SCHEDULED 2026-12-16T17:00:00Z | Wed 2026-12-16 12:00 | https://www.youtube.com/shorts/303cq1aJKPI |
 | 225 | `MW_PENDULUM_3D_S445` | pendulum | APPROVED | Thu 2026-12-17 12:00 |  |
 | 226 | `MW_SPLASH_3D_S2714` | splash | APPROVED | Fri 2026-12-18 12:00 |  |
@@ -3152,18 +3152,18 @@
 - **Antrian:** SCHEDULED 2026-12-14T01:00:00Z
 - **YouTube:** https://www.youtube.com/shorts/-EHoxMmih90
 
-## Ep. 223 — `MW_BUMPS_3D_S2520_R2`
+## Ep. 223 — `MW_BUMPS_3D_S2520_R4`
 
 - **Judul YouTube:** Can Tilly the Taxi Survive Giant Speed Bumps? 🚗💥 #Shorts
-- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E223_2026-12-08_bumps/MW_BUMPS_3D_S2520_R2.mp4`
-- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E223_2026-12-08_bumps/MW_BUMPS_3D_S2520_R2.json` · audit: `renders/megawheel_arena/S08/E223_2026-12-08_bumps/MW_BUMPS_3D_S2520_R2_audit.md`
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S08/E223_2026-12-10_bumps/MW_BUMPS_3D_S2520_R4.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S08/E223_2026-12-10_bumps/MW_BUMPS_3D_S2520_R4.json` · audit: `renders/megawheel_arena/S08/E223_2026-12-10_bumps/MW_BUMPS_3D_S2520_R4_audit.md`
 - **Season / seri / seed:** S08 / bumps / 2520
 - **Tema / narator:** sunset-clear-desert / 
-- **Durasi:** 50.67 s
+- **Durasi:** 52.76 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → flip@obs0; Level 2: Buster (bus) → flip@obs1; Level 3 (juara): Rocky (monster) → win
-- **Status:** UPLOADED_SCHEDULED 2026-12-15T17:00:00Z (approve 2026-12-08)
-- **Antrian:** SCHEDULED 2026-12-15T17:00:00Z
-- **YouTube:** https://www.youtube.com/shorts/kG61BJjzuI4
+- **Status:** APPROVED (approve 2026-12-13)
+- **Antrian:** QUEUED 2026-12-15T17:00:00Z
+- **YouTube:** belum diupload
 
 ## Ep. 224 — `MW_DOMINO_3D_S312`
 
