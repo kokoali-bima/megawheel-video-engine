@@ -1,6 +1,6 @@
 {
   "video_id": "MW_RACE_3D_S2693_R2",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-15T21:00:00Z",
   "series": "race25d",
   "seed": 2693,
   "render3d": true,
@@ -40,5 +40,7 @@
   "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
   "episode": 234,
   "season": 8,
-  "approved_date": "2026-12-13"
+  "approved_date": "2026-12-13",
+  "youtube_url": "https://www.youtube.com/shorts/VTffgBE_3P8",
+  "upload_date": "2026-12-13"
 }

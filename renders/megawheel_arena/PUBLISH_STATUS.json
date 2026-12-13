@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-12T05:02:13Z",
+  "finished_utc": "2026-12-13T05:03:32Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-13T01:22:55Z",
+ "updated_utc": "2026-12-13T05:03:32Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -31,9 +31,9 @@
   }
  },
  "queue": {
-  "SCHEDULED": 227,
+  "SCHEDULED": 232,
   "DELETED": 1,
-  "QUEUED": 22
+  "QUEUED": 17
  },
  "next_uploads": [
   {
@@ -82,7 +82,7 @@
    "episode": 234,
    "role": "race",
    "publish_at_utc": "2026-12-15T21:00:00Z",
-   "status": "QUEUED"
+   "status": "SCHEDULED"
   }
  ]
 }
