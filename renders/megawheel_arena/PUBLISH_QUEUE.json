@@ -2266,9 +2266,12 @@
   {
    "episode": 223,
    "video_id": "MW_BUMPS_3D_S2520_R4",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-15T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can Tilly the Taxi Survive Giant Speed Bumps? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-14T05:05:31.656939+00:00",
+   "url": "https://www.youtube.com/shorts/-hxaIXuVKb0"
   },
   {
    "episode": 234,
@@ -2323,30 +2326,42 @@
   {
    "episode": 225,
    "video_id": "MW_PENDULUM_3D_S445",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-17T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Sports Car vs A Giant Swinging Wrecking Ball! Can Zippy Make It? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-14T05:05:47.816093+00:00",
+   "url": "https://www.youtube.com/shorts/ykhT1vjSpuc"
   },
   {
    "episode": 242,
    "video_id": "MW_RACE_3D_S2525_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-17T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Titan vs the Ice Dragon! Who Wins the Race? \ud83c\udfc1 #Shorts",
+   "upload_started": "2026-12-14T05:06:04.657959+00:00",
+   "url": "https://www.youtube.com/shorts/DGSpBOgrq0o"
   },
   {
    "episode": 238,
    "video_id": "MW_SMASH_3D_S8779",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-18T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Guest Star Grizzly Joins the Smash Arena! Who Survives? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-14T05:06:21.418895+00:00",
+   "url": "https://www.youtube.com/shorts/_P8cFYt39PY"
   },
   {
    "episode": 226,
    "video_id": "MW_SPLASH_3D_S2714",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-18T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Nitro the Race Car Survive Slippery Splash Zone? \ud83d\udca6\ud83d\ude97 #Shorts",
+   "upload_started": "2026-12-14T05:06:37.684748+00:00",
+   "url": "https://www.youtube.com/shorts/L7J27RWSZjM"
   },
   {
    "episode": 243,

@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-13 06:30). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-14 05:06). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -229,10 +229,10 @@
 | 220 | S08 | race25d | Buster, Rocky, Zippy, Tilly | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-09T17:00:00Z | https://www.youtube.com/shorts/AcyvNwjPNC0 |  |  |  |  |
 | 221 | S08 | race25d | Buster, Rocky, Nitro, Zippy | 2026-12-06 | 2026-12-07 | 2026-12-07 | UPLOADED_SCHEDULED 2026-12-10T17:00:00Z | https://www.youtube.com/shorts/ZEQN9cFI5o0 |  |  |  |  |
 | 222 | S08 | smash25d | Buster, Rocky, Tilly, Nitro | 2026-12-08 | 2026-12-08 | 2026-12-09 | UPLOADED_SCHEDULED 2026-12-14T01:00:00Z | https://www.youtube.com/shorts/-EHoxMmih90 |  |  |  |  |
-| 223 | S08 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 223 | S08 | bumps | Tilly, Buster, Rocky | 2026-12-10 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-15T17:00:00Z | https://www.youtube.com/shorts/-hxaIXuVKb0 |  |  |  |  |
 | 224 | S08 | domino | Siren, Sprinkles, Tilly | 2026-12-10 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T17:00:00Z | https://www.youtube.com/shorts/303cq1aJKPI |  |  |  |  |
-| 225 | S08 | pendulum | Zippy, Hydro, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
-| 226 | S08 | splash | Nitro, Buster, Titan | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 225 | S08 | pendulum | Zippy, Hydro, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-17T17:00:00Z | https://www.youtube.com/shorts/ykhT1vjSpuc |  |  |  |  |
+| 226 | S08 | splash | Nitro, Buster, Titan | 2026-12-10 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-18T17:00:00Z | https://www.youtube.com/shorts/L7J27RWSZjM |  |  |  |  |
 | 227 | S08 | bumps | Tilly, Sprinkles, Rocky | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 228 | S08 | splash | Nitro, Buster, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 229 | S08 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
@@ -244,11 +244,11 @@
 | 235 | S08 | race25d | Hydro, Rocky, Tilly, Nitro | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T21:00:00Z | https://www.youtube.com/shorts/926gCtnl0Qg |  |  |  |  |
 | 236 | S08 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 237 | S08 | smash25d | Sprinkles, Grizzly, Siren, Tilly | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-17T01:00:00Z | https://www.youtube.com/shorts/SeYXy2Axosw |  |  |  |  |
-| 238 | S08 | smash25d | Titan, Nitro, Zippy, Grizzly | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 238 | S08 | smash25d | Titan, Nitro, Zippy, Grizzly | 2026-12-11 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-18T01:00:00Z | https://www.youtube.com/shorts/_P8cFYt39PY |  |  |  |  |
 | 239 | S08 | smash25d | Hydro, Rocky, Zippy, Siren | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 240 | S08 | smash25d | Titan, Nitro, Siren, Rocky | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 241 | S09 | smash25d | Buster, Grizzly, Siren, Tilly | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
-| 242 | S09 | race25d | Titan, Siren, Tilly, Rocky | 2026-12-12 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 242 | S09 | race25d | Titan, Siren, Tilly, Rocky | 2026-12-12 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-17T21:00:00Z | https://www.youtube.com/shorts/DGSpBOgrq0o |  |  |  |  |
 | 243 | S09 | race25d | Buster, Zippy, Siren, Grizzly | 2026-12-12 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 244 | S09 | race25d | Buster, Nitro, Siren, Grizzly | 2026-12-12 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 245 | S09 | race25d | Hydro, Grizzly, Nitro, Zippy | 2026-12-13 | 2026-12-13 |  | APPROVED |  |  |  |  |  |

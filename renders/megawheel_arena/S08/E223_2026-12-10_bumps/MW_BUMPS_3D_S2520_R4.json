@@ -1,6 +1,6 @@
 {
   "video_id": "MW_BUMPS_3D_S2520_R4",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-15T17:00:00Z",
   "series": "bumps",
   "seed": 2520,
   "render3d": true,
@@ -36,5 +36,7 @@
   "episode": 223,
   "season": 8,
   "approved_date": "2026-12-13",
-  "replaces": "MW_BUMPS_3D_S2520_R2"
+  "replaces": "MW_BUMPS_3D_S2520_R2",
+  "youtube_url": "https://www.youtube.com/shorts/-hxaIXuVKb0",
+  "upload_date": "2026-12-14"
 }

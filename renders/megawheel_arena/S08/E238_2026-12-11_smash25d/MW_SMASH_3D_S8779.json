@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S8779",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-18T01:00:00Z",
   "series": "smash25d",
   "seed": 8779,
   "render3d": true,
@@ -37,5 +37,7 @@
   "format": "guest35",
   "episode": 238,
   "season": 8,
-  "approved_date": "2026-12-13"
+  "approved_date": "2026-12-13",
+  "youtube_url": "https://www.youtube.com/shorts/_P8cFYt39PY",
+  "upload_date": "2026-12-14"
 }
