@@ -834,7 +834,8 @@ def make_theme(seed, force=None, used=None):
         return min(options, key=lambda o: (cnt[o], tie[o]))
 
     loc = least(RANDOM_LOCATIONS, 2)
-    time_ = least(list(TIMES), 0)
+    times = ["sunset", "night"] if os.environ.get("MW_EVENT") == "newyear" else list(TIMES)   # New Year event, owner 2026-12-14
+    time_ = least(times, 0)
     w = str(r.choice(["clear", "rain", "snow"], p=[0.5, 0.25, 0.25]))
     if w == "snow" and loc in NO_SNOW:
         w = "clear"
