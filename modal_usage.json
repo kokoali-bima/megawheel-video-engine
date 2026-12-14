@@ -6106,6 +6106,46 @@
    "gpu_seconds": 47.9,
    "wall_seconds": 76.9,
    "cost_usd": 0.0122
+  },
+  {
+   "date": "2026-12-13",
+   "note": "narrator TEST_lava_903 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 49.9,
+   "wall_seconds": 83.8,
+   "cost_usd": 0.0127
+  },
+  {
+   "date": "2026-12-14",
+   "note": "narrator TEST_race25d_901 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 46.8,
+   "wall_seconds": 85.5,
+   "cost_usd": 0.0119
+  },
+  {
+   "date": "2026-12-14",
+   "note": "narrator TEST_race25d_902 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 46.5,
+   "wall_seconds": 92.9,
+   "cost_usd": 0.0119
+  },
+  {
+   "date": "2026-12-14",
+   "note": "narrator TEST_race25d_903 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 51.6,
+   "wall_seconds": 83.9,
+   "cost_usd": 0.0132
   }
  ]
 }

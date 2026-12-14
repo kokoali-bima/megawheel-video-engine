@@ -1028,7 +1028,7 @@ def start_slide(t, vx, v, rng, kind=None):
         kind = "spin" if rng.uniform() < np.clip((ve - SPIN_V) / 5.0, 0.0, 0.8) else "wobble"
     sign = 1.0 if rng.uniform() < 0.5 else -1.0
     if kind == "spin":
-        turns = 2 if ve > 12.0 else 1
+        turns = 3 if ve > 14.0 else 2 if ve > 12.0 else 1      # C-104 (owner 2026-12-13): 1-3 turns by speed
         return dict(kind="spin", t0=t, dur=0.75 + 0.5 * turns, turns=turns, dir=sign, drive=0.5)
     return dict(kind="wobble", t0=t, dur=1.5, amp=float(np.clip(0.2 + 0.045 * vx, 0.3, 0.7)), dir=sign, drive=1.0)
 

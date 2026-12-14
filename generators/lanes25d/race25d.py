@@ -134,6 +134,16 @@ def ease_out(p):
     return 1 - (1 - p) ** 2.2
 
 
+def spin_turns(vk):
+    """C-104 (owner 2026-12-13): hydroplane spin turns by vehicle: big/heavy tyres 1, fastest cars 3, others 2."""
+    if se.VEHICLES[vk]["wheel_r"] >= 0.55:
+        return 1
+    return 3 if SPEED[vk] >= 24.0 else 2
+
+
+SPIN_DUR = {1: 0.9, 2: 1.4, 3: 1.8}                             # C-104: seconds per spin (2 turns = old 1.4 s)
+
+
 def nick(vk):
     return se.VEHICLES[vk]["nick"]
 
@@ -277,6 +287,8 @@ def simulate(seed):
                         c["hz"], c["trig"], a = h, t, 0.0
                         c["lane"] = h["lane"]
                         c["x0"] = c["x"]
+                        if behave(h["type"]) == "puddle":
+                            h["turns"], h["trig_t"] = spin_turns(c["key"]), t   # C-104
                         events.append((h["type"], t, c["x"], float(c["lane"])))
                         break
             hz = c["hz"]
@@ -293,7 +305,8 @@ def simulate(seed):
             if a is not None:
                 if ty == "puddle":
                     to_lane = c["lane"] - 1 if c["lane"] > 0 else 1
-                    c["yaw"] = 4 * math.pi * ease_out(a / 1.4)
+                    n = hz["turns"]
+                    c["yaw"] = 2 * math.pi * n * ease_out(a / SPIN_DUR[n])   # C-104: 1-3 turns
                     c["z"] = c["lane"] + (to_lane - c["lane"]) * 0.55 * ease_out(a / 1.0)
                     target *= 0.55 + 0.45 * min(1.0, max(0.0, (a - 1.2) / 2.5))
                 elif ty in ("ramp", "lava", "meteor") and c["land"] is None:
@@ -1521,7 +1534,7 @@ def ice_blast():
 
 
 HAZ_SFX = {
-    "puddle": lambda: [(0.0, se.synth_splash(1.0, seed=41), 1.0), (0.05, se.synth_spin(1.4, 2), 0.8)],
+    "puddle": lambda n=2: [(0.0, se.synth_splash(1.0, seed=41), 1.0), (0.05, se.synth_spin(SPIN_DUR[n], n), 0.8)],
     "ramp": lambda: [(0.0, se.synth_whoosh(), 0.6)],
     "pothole": lambda: [(0.05, se.synth_impact(0.7, seed=5), 0.9)],
     "lava": lambda: [(-0.2, se.synth_eruption(seed=43), 0.9), (0.05, se.synth_ignite(), 0.8)],
@@ -1537,7 +1550,7 @@ HAZ_SFX = {
     "hammer": lambda: [(-0.35, se.synth_whoosh(), 0.8), (-0.02, se.synth_impact(1.0, seed=19), 1.0), (1.3, boing(), 0.8)],
     "container": lambda: [(-0.45, se.sweep(1200, 300, 0.4, 0.5), 0.6), (-0.05, se.synth_impact(1.0, seed=23), 0.9),
                           (0.0, se.synth_wall_crash(1.0), 0.9)],
-    "oil": lambda: [(0.0, se.synth_spin(1.4, 2), 0.9), (0.0, se.synth_splash(0.5, seed=29), 0.4)],
+    "oil": lambda n=2: [(0.0, se.synth_spin(SPIN_DUR[n], n), 0.9), (0.0, se.synth_splash(0.5, seed=29), 0.4)],
 }
 
 
@@ -1591,7 +1604,8 @@ def build_audio(frames, events, winner, star, replay, lines, voice, out_of, cta_
     for kind, t, x, z in events:
         o = out_of(t)
         if kind in HAZ_SFX:
-            for dt_, sig, g in HAZ_SFX[kind]():
+            nt = [h["turns"] for h in HZ if h.get("trig_t") == t and h["type"] == kind][:1]   # C-104 (not n: place() uses it)
+            for dt_, sig, g in HAZ_SFX[kind](*nt):
                 place(sfx, sig, max(0.0, o + dt_), g)
         elif kind == "bump":
             place(sfx, se.synth_impact(0.6, seed=7), o, 0.8)
@@ -1606,7 +1620,7 @@ def build_audio(frames, events, winner, star, replay, lines, voice, out_of, cta_
         r0, a, b = replay
         o = r0 + (star["trig"] - a) / 0.4
         place(sfx, se.synth_rewind(), r0, 0.6)
-        for dt_, sig, g in HAZ_SFX[star["hz"]["type"]]():
+        for dt_, sig, g in HAZ_SFX[star["hz"]["type"]](*([star["hz"]["turns"]] if "turns" in star["hz"] else [])):
             place(sfx, se.stretch(sig, 0.5), max(r0, o + dt_ / 0.4), g)
     for tap in (CTA_LIKE_T, CTA_SUB_T):                         # end card: click pops + subscribe bell
         place(sfx, se.tone(1300, 0.06, "sine", decay=0.02), cta_start + tap, 0.8)
