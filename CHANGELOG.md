@@ -3,11 +3,24 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-14
+**📤 Upload / antrean / Drive**
+- `f886f27` publish: daily run 2026-12-14 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `0c3bd26` auto: records left uncommitted before daily run
+- `22e6178` C-104: hydroplane spin 1-3 turns (race by vehicle, challenge splash by speed)
+
 ## 2026-12-13
 **📤 Upload / antrean / Drive**
+- `9b93b1d` queue: Ep 223 R2 deleted on YouTube (private, scheduled), swapped to MW_BUMPS_3D_S2520_R4, pinned 15 Dec 12:00 ET (owner 2026-12-13)
 - `8787bd3` queue: approve MW_RACE_3D_S2502 for 21 Dec 16:00 ET (replaces S2519, owner 2026-12-13)
 - `d499f9b` publish: daily run 2026-12-13 [cron daily_publish.sh]
 - `116fb0c` queue: approve 15-22 Dec batch (22 eps, owner 2026-12-13), pin race/smash to slate days
+<details><summary>otomatis VM (1)</summary>
+
+- `1946d4e` analytics: daily report 2026-12-13
+
+</details>
 
 ## 2026-12-12
 **📤 Upload / antrean / Drive**
