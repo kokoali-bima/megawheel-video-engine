@@ -1,5 +1,5 @@
 {
-  "max_age_days": 60,
+  "max_age_days": 14,
   "warn_days": 7,
   "max_units_per_run": 50,
   "promote_dir": "/root/kept",
