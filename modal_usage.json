@@ -6166,6 +6166,16 @@
    "gpu_seconds": 60.1,
    "wall_seconds": 95.3,
    "cost_usd": 0.0153
+  },
+  {
+   "date": "2026-12-15",
+   "note": "announcer LAB_SCAN_S9842 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 41.2,
+   "wall_seconds": 69.6,
+   "cost_usd": 0.0105
   }
  ]
 }
