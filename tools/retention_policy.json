@@ -1,8 +1,12 @@
 {
-  "max_age_days": 30,
+  "max_age_days": 60,
   "warn_days": 7,
   "max_units_per_run": 50,
   "promote_dir": "/root/kept",
-  "roots": [{"path": "/root/lab", "keep": ["sfx", "branding"]}],
+  "roots": [{"path": "/root/lab", "keep": ["sfx", "branding", "tools", "channel2", "channel3", "anak_game"]},
+            {"path": "/root/lab/chk3d_render", "keep": []},
+            {"path": "/root/lab/mw_new", "keep": []},
+            {"path": "/root/lab/ch3d", "keep": []},
+            {"path": "/root/lab/aiko_test", "keep": []}],
   "globs": ["/root/*_lab", "/tmp/infrasoft-*"]
 }
