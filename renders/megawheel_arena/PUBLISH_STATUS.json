@@ -4,7 +4,7 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-14T05:09:02Z",
+ "updated_utc": "2026-12-15T02:49:53Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -37,24 +37,6 @@
  },
  "next_uploads": [
   {
-   "episode": 215,
-   "role": "short",
-   "publish_at_utc": "2026-12-14T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 216,
-   "role": "short",
-   "publish_at_utc": "2026-12-14T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 217,
-   "role": "short",
-   "publish_at_utc": "2026-12-15T01:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
    "episode": 223,
    "role": "short",
    "publish_at_utc": "2026-12-15T17:00:00Z",
@@ -82,6 +64,24 @@
    "episode": 235,
    "role": "race",
    "publish_at_utc": "2026-12-16T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 237,
+   "role": "smash",
+   "publish_at_utc": "2026-12-17T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 225,
+   "role": "short",
+   "publish_at_utc": "2026-12-17T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 242,
+   "role": "race",
+   "publish_at_utc": "2026-12-17T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]
