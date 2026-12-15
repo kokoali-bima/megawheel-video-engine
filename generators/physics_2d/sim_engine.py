@@ -833,9 +833,10 @@ def make_theme(seed, force=None, used=None):
         tie = {o: float(r.random()) for o in options}
         return min(options, key=lambda o: (cnt[o], tie[o]))
 
-    loc = least(RANDOM_LOCATIONS, 2)
+    ev = os.environ.get("MW_EVENT") == "newyear"                       # event: seed picks place + time (counts pin them)
+    loc = str(r.choice(RANDOM_LOCATIONS)) if ev else least(RANDOM_LOCATIONS, 2)
     times = ["sunset", "night"] if os.environ.get("MW_EVENT") == "newyear" else list(TIMES)   # New Year event, owner 2026-12-14
-    time_ = str(r.choice(times)) if len(times) == 2 else least(times, 0)   # event: seed picks the time (counts would fix it)
+    time_ = str(r.choice(times)) if ev else least(times, 0)
     w = str(r.choice(["clear", "rain", "snow"], p=[0.5, 0.25, 0.25]))
     if w == "snow" and loc in NO_SNOW:
         w = "clear"
