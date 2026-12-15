@@ -3,12 +3,26 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-15
+**📤 Upload / antrean / Drive**
+- `61e1485` publish: daily run 2026-12-15 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `e8e92e9` auto: records left uncommitted before daily run
+- `adbf7da` C-105: New Year event location picked by seed too (desert pinned by counts)
+- `50d027d` C-105: New Year event time picked by seed (count rotation pinned every seed to sunset)
+- `e58c0e2` C-105: MW_EVENT=newyear limits make_theme to sunset/night (New Year event 23-31 Dec)
+
 ## 2026-12-14
 **📤 Upload / antrean / Drive**
 - `f886f27` publish: daily run 2026-12-14 [cron daily_publish.sh]
 **🔧 Lain-lain**
 - `0c3bd26` auto: records left uncommitted before daily run
 - `22e6178` C-104: hydroplane spin 1-3 turns (race by vehicle, challenge splash by speed)
+<details><summary>otomatis VM (1)</summary>
+
+- `a1fa11d` analytics: daily report 2026-12-14
+
+</details>
 
 ## 2026-12-13
 **📤 Upload / antrean / Drive**
