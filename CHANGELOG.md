@@ -3,14 +3,25 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
-## 2026-12-15
+## 2026-12-16
 **📤 Upload / antrean / Drive**
-- `61e1485` publish: daily run 2026-12-15 [cron daily_publish.sh]
+- `7fd32df` publish: daily run 2026-12-16 [cron daily_publish.sh]
+
+## 2026-12-15
 **🔧 Lain-lain**
+- `f76a32a` retention: lab 14 days (owner 2026-12-15)
+- `689f93f` retention: lab 60 days per subfolder (owner 2026-12-15); chk3d_render/mw_new/ch3d/aiko_test judged per subfolder; channel2, channel3, anak_game, tools kept
 - `e8e92e9` auto: records left uncommitted before daily run
 - `adbf7da` C-105: New Year event location picked by seed too (desert pinned by counts)
 - `50d027d` C-105: New Year event time picked by seed (count rotation pinned every seed to sunset)
 - `e58c0e2` C-105: MW_EVENT=newyear limits make_theme to sunset/night (New Year event 23-31 Dec)
+**📤 Upload / antrean / Drive**
+- `61e1485` publish: daily run 2026-12-15 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `8cfa51d` analytics: daily report 2026-12-15
+
+</details>
 
 ## 2026-12-14
 **📤 Upload / antrean / Drive**
