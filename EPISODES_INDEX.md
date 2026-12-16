@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-15 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-16 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -241,11 +241,11 @@
 | 225 | `MW_PENDULUM_3D_S445` | pendulum | UPLOADED_SCHEDULED 2026-12-17T17:00:00Z | Thu 2026-12-17 12:00 | https://www.youtube.com/shorts/ykhT1vjSpuc |
 | 226 | `MW_SPLASH_3D_S2714` | splash | UPLOADED_SCHEDULED 2026-12-18T17:00:00Z | Fri 2026-12-18 12:00 | https://www.youtube.com/shorts/L7J27RWSZjM |
 | 227 | `MW_BUMPS_3D_S2701` | bumps | UPLOADED_SCHEDULED 2026-12-19T17:00:00Z | Sat 2026-12-19 12:00 | https://www.youtube.com/shorts/XKSHAWLVcIU |
-| 228 | `MW_SPLASH_3D_S2802` | splash | APPROVED | Sun 2026-12-20 12:00 |  |
-| 229 | `MW_PENDULUM_3D_S469` | pendulum | APPROVED | Mon 2026-12-21 12:00 |  |
+| 228 | `MW_SPLASH_3D_S2802` | splash | UPLOADED_SCHEDULED 2026-12-20T17:00:00Z | Sun 2026-12-20 12:00 | https://www.youtube.com/shorts/WnwOU7AOgm4 |
+| 229 | `MW_PENDULUM_3D_S469` | pendulum | UPLOADED_SCHEDULED 2026-12-21T17:00:00Z | Mon 2026-12-21 12:00 | https://www.youtube.com/shorts/FIJZMwPljvI |
 | 230 | `MW_DUNGEON_3D_S2715` | dungeon | APPROVED | Tue 2026-12-22 12:00 |  |
 | 231 | `MW_SMASH_3D_S9111` | smash25d | UPLOADED_SCHEDULED 2026-12-16T01:00:00Z | Tue 2026-12-15 20:00 | https://www.youtube.com/shorts/eECmKduAkkw |
-| 232 | `MW_SMASH_3D_S8869` | smash25d | APPROVED | Sun 2026-12-20 20:00 |  |
+| 232 | `MW_SMASH_3D_S8869` | smash25d | UPLOADED_SCHEDULED 2026-12-21T01:00:00Z | Sun 2026-12-20 20:00 | https://www.youtube.com/shorts/vCE7FJ8W0mU |
 | 233 | `MW_SMASH_3D_S8650` | smash25d | APPROVED | Tue 2026-12-22 20:00 |  |
 | 234 | `MW_RACE_3D_S2693_R2` | race25d | UPLOADED_SCHEDULED 2026-12-15T21:00:00Z | Tue 2026-12-15 16:00 | https://www.youtube.com/shorts/VTffgBE_3P8 |
 | 235 | `MW_RACE_3D_S2854_R2` | race25d | UPLOADED_SCHEDULED 2026-12-16T21:00:00Z | Wed 2026-12-16 16:00 | https://www.youtube.com/shorts/926gCtnl0Qg |
@@ -258,8 +258,8 @@
 | 242 | `MW_RACE_3D_S2525_R2` | race25d | UPLOADED_SCHEDULED 2026-12-17T21:00:00Z | Thu 2026-12-17 16:00 | https://www.youtube.com/shorts/DGSpBOgrq0o |
 | 243 | `MW_RACE_3D_S2488_R2` | race25d | UPLOADED_SCHEDULED 2026-12-18T21:00:00Z | Fri 2026-12-18 16:00 | https://www.youtube.com/shorts/ZFkSdJIxzeA |
 | 244 | `MW_RACE_3D_S2551_R2` | race25d | UPLOADED_SCHEDULED 2026-12-19T21:00:00Z | Sat 2026-12-19 16:00 | https://www.youtube.com/shorts/HQ1kk1FF7Ag |
-| 245 | `MW_RACE_3D_S2562_R2` | race25d | APPROVED | Sun 2026-12-20 16:00 |  |
-| 246 | `MW_RACE_3D_S2502` | race25d | APPROVED | Mon 2026-12-21 16:00 |  |
+| 245 | `MW_RACE_3D_S2562_R2` | race25d | UPLOADED_SCHEDULED 2026-12-20T21:00:00Z | Sun 2026-12-20 16:00 | https://www.youtube.com/shorts/1fIlzEOcLAs |
+| 246 | `MW_RACE_3D_S2502` | race25d | UPLOADED_SCHEDULED 2026-12-21T21:00:00Z | Mon 2026-12-21 16:00 | https://www.youtube.com/shorts/MLKRCxfzyFE |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -3226,9 +3226,9 @@
 - **Tema / narator:** noon-rain-beach / 
 - **Durasi:** 48.86 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → crash@obs0; Level 2: Buster (bus) → crash@obs1; Level 3 (juara): Sprinkles (icecream) → win
-- **Status:** APPROVED (approve 2026-12-13)
-- **Antrian:** QUEUED 2026-12-20T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-20T17:00:00Z (approve 2026-12-13)
+- **Antrian:** SCHEDULED 2026-12-20T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/WnwOU7AOgm4
 
 ## Ep. 229 — `MW_PENDULUM_3D_S469`
 
@@ -3239,9 +3239,9 @@
 - **Tema / narator:** morning-clear-city / 
 - **Durasi:** 49.94 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → smash@obs0; Level 2: Hydro (firetruck) → smash@obs1; Level 3 (juara): Titan (bigrig) → win
-- **Status:** APPROVED (approve 2026-12-13)
-- **Antrian:** QUEUED 2026-12-21T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-21T17:00:00Z (approve 2026-12-13)
+- **Antrian:** SCHEDULED 2026-12-21T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/FIJZMwPljvI
 
 ## Ep. 230 — `MW_DUNGEON_3D_S2715`
 
@@ -3278,9 +3278,9 @@
 - **Tema / narator:** noon-clear-countryside / 
 - **Durasi:** 35.43 s
 - **Tokoh dan hasil:** Level 1: Grizzly (monster2) → p4+wreck; Level 2: Zippy (sports) → win; Level 3 (juara): Nitro (f1) → p3+wreck; Level 4: Hydro (firetruck) → p2+wreck
-- **Status:** APPROVED (approve 2026-12-13)
-- **Antrian:** QUEUED 2026-12-21T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-21T01:00:00Z (approve 2026-12-13)
+- **Antrian:** SCHEDULED 2026-12-21T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/vCE7FJ8W0mU
 
 ## Ep. 233 — `MW_SMASH_3D_S8650`
 
@@ -3447,9 +3447,9 @@
 - **Tema / narator:** night-clear-mountains / 
 - **Durasi:** 32.2 s
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p3; Level 2: Grizzly (monster2) → win; Level 3 (juara): Nitro (f1) → p2+laser; Level 4: Zippy (sports) → p4+pothole+dodge
-- **Status:** APPROVED (approve 2026-12-13)
-- **Antrian:** QUEUED 2026-12-20T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-20T21:00:00Z (approve 2026-12-13)
+- **Antrian:** SCHEDULED 2026-12-20T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/1fIlzEOcLAs
 
 ## Ep. 246 — `MW_RACE_3D_S2502`
 
@@ -3460,9 +3460,9 @@
 - **Tema / narator:** morning-snow-countryside / 
 - **Durasi:** 35.23 s
 - **Tokoh dan hasil:** Level 1: Titan (bigrig) → p3+crusher; Level 2: Rocky (monster) → p4+ufo; Level 3 (juara): Nitro (f1) → win; Level 4: Tilly (taxi) → p2+dodge
-- **Status:** APPROVED (approve 2026-12-13)
-- **Antrian:** QUEUED 2026-12-21T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-21T21:00:00Z (approve 2026-12-13)
+- **Antrian:** SCHEDULED 2026-12-21T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/MLKRCxfzyFE
 
 ## Ep. 1001 — `2026-10-02_story15_e01`
 

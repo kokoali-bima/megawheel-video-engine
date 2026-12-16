@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-15 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-16 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -234,11 +234,11 @@
 | 225 | S08 | pendulum | Zippy, Hydro, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-17T17:00:00Z | https://www.youtube.com/shorts/ykhT1vjSpuc |  |  |  |  |
 | 226 | S08 | splash | Nitro, Buster, Titan | 2026-12-10 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-18T17:00:00Z | https://www.youtube.com/shorts/L7J27RWSZjM |  |  |  |  |
 | 227 | S08 | bumps | Tilly, Sprinkles, Rocky | 2026-12-10 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-19T17:00:00Z | https://www.youtube.com/shorts/XKSHAWLVcIU |  |  |  |  |
-| 228 | S08 | splash | Nitro, Buster, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
-| 229 | S08 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 228 | S08 | splash | Nitro, Buster, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-20T17:00:00Z | https://www.youtube.com/shorts/WnwOU7AOgm4 |  |  |  |  |
+| 229 | S08 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-21T17:00:00Z | https://www.youtube.com/shorts/FIJZMwPljvI |  |  |  |  |
 | 230 | S08 | dungeon | Zippy, Hydro, Buster | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 231 | S08 | smash25d | Grizzly, Zippy, Siren, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T01:00:00Z | https://www.youtube.com/shorts/eECmKduAkkw |  |  |  |  |
-| 232 | S08 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 232 | S08 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-21T01:00:00Z | https://www.youtube.com/shorts/vCE7FJ8W0mU |  |  |  |  |
 | 233 | S08 | smash25d | Rocky, Zippy, Nitro, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
 | 234 | S08 | race25d | Sprinkles, Grizzly, Tilly, Zippy | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-15T21:00:00Z | https://www.youtube.com/shorts/VTffgBE_3P8 |  |  |  |  |
 | 235 | S08 | race25d | Hydro, Rocky, Tilly, Nitro | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T21:00:00Z | https://www.youtube.com/shorts/926gCtnl0Qg |  |  |  |  |
@@ -251,8 +251,8 @@
 | 242 | S09 | race25d | Titan, Siren, Tilly, Rocky | 2026-12-12 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-17T21:00:00Z | https://www.youtube.com/shorts/DGSpBOgrq0o |  |  |  |  |
 | 243 | S09 | race25d | Buster, Zippy, Siren, Grizzly | 2026-12-12 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-18T21:00:00Z | https://www.youtube.com/shorts/ZFkSdJIxzeA |  |  |  |  |
 | 244 | S09 | race25d | Buster, Nitro, Siren, Grizzly | 2026-12-12 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-19T21:00:00Z | https://www.youtube.com/shorts/HQ1kk1FF7Ag |  |  |  |  |
-| 245 | S09 | race25d | Hydro, Grizzly, Nitro, Zippy | 2026-12-13 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
-| 246 | S09 | race25d | Titan, Rocky, Nitro, Tilly | 2026-12-13 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 245 | S09 | race25d | Hydro, Grizzly, Nitro, Zippy | 2026-12-13 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-20T21:00:00Z | https://www.youtube.com/shorts/1fIlzEOcLAs |  |  |  |  |
+| 246 | S09 | race25d | Titan, Rocky, Nitro, Tilly | 2026-12-13 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-21T21:00:00Z | https://www.youtube.com/shorts/MLKRCxfzyFE |  |  |  |  |
 | 1001 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-02 | 2026-10-02 | 2026-10-03 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | https://www.youtube.com/shorts/gAVCxOicZyM |  |  |  |  |
 | 1002 | S01 | story15 | Sprinkles, Zippy, Buster, Rocky, Siren, Tilly, Nitro | 2026-10-07 | 2026-10-07 | 2026-10-08 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | https://www.youtube.com/shorts/SdByNtxACP4 |  |  |  |  |
 | 1003 | S01 | story15 | Sprinkles, Zippy, Rocky, Buster, Siren, Nitro, Hydro | 2026-10-23 | 2026-10-23 | 2026-10-24 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | https://www.youtube.com/shorts/3wtRIEEN4WY |  |  |  |  |

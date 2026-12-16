@@ -1,59 +1,47 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-15T05:03:44Z",
+  "finished_utc": "2026-12-16T05:03:22Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-15T05:03:44Z",
+ "updated_utc": "2026-12-16T05:03:22Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
-  "all_ok": true,
+  "all_ok": false,
   "roles": {
    "short": {
     "name": "CHALLENGE (12:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2026-12-23"
+    ]
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2026-12-23"
+    ]
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2026-12-23"
+    ]
    }
   }
  },
  "queue": {
-  "SCHEDULED": 241,
+  "SCHEDULED": 246,
   "DELETED": 1,
-  "QUEUED": 9
+  "QUEUED": 4
  },
  "next_uploads": [
-  {
-   "episode": 223,
-   "role": "short",
-   "publish_at_utc": "2026-12-15T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 234,
-   "role": "race",
-   "publish_at_utc": "2026-12-15T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 231,
-   "role": "smash",
-   "publish_at_utc": "2026-12-16T01:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 224,
    "role": "short",
@@ -82,6 +70,24 @@
    "episode": 242,
    "role": "race",
    "publish_at_utc": "2026-12-17T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 238,
+   "role": "smash",
+   "publish_at_utc": "2026-12-18T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 226,
+   "role": "short",
+   "publish_at_utc": "2026-12-18T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 243,
+   "role": "race",
+   "publish_at_utc": "2026-12-18T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]
