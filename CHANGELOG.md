@@ -3,9 +3,20 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-17
+**📤 Upload / antrean / Drive**
+- `a8d88c0` publish: daily run 2026-12-17 [cron daily_publish.sh]
+
 ## 2026-12-16
+**🔧 Lain-lain**
+- `ae03ecc` tools/mw_autoclean.py: delete lab render folders only after Drive archive, not QUEUED (Neon MW9; owner 2026-12-16)
 **📤 Upload / antrean / Drive**
 - `7fd32df` publish: daily run 2026-12-16 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `c3d917f` analytics: daily report 2026-12-16
+
+</details>
 
 ## 2026-12-15
 **🔧 Lain-lain**
