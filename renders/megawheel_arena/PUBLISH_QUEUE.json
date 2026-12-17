@@ -2466,30 +2466,42 @@
   {
    "episode": 241,
    "video_id": "MW_SMASH_3D_S8732",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-22T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "School Bus vs Monster Truck vs Police Car vs Taxi! Who Survives? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-17T05:00:08.190163+00:00",
+   "url": "https://www.youtube.com/shorts/mHq0GW2OUQs"
   },
   {
    "episode": 230,
    "video_id": "MW_DUNGEON_3D_S2715",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-22T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Will Zippy Make It Past Deadly Dungeon Traps? \ud83d\ude97\ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-17T05:00:27.635736+00:00",
+   "url": "https://www.youtube.com/shorts/yD9iHco7zuA"
   },
   {
    "episode": 236,
    "video_id": "MW_RACE_3D_S2583_R2",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-22T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "Sprinkles vs the Oil Slick! Who Wins the Race? \ud83c\udfc1 #Shorts",
+   "upload_started": "2026-12-17T05:00:43.595820+00:00",
+   "url": "https://www.youtube.com/shorts/NfuHpllhzuM"
   },
   {
    "episode": 233,
    "video_id": "MW_SMASH_3D_S8650",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-23T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "Guest Star Sprinkles Joins the Smash Arena! Who Survives? \ud83d\udca5 #Shorts",
+   "upload_started": "2026-12-17T05:01:00.040529+00:00",
+   "url": "https://www.youtube.com/shorts/FQ5tyNG27HM"
   }
  ]
 }

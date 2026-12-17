@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-16 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-17 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -236,18 +236,18 @@
 | 227 | S08 | bumps | Tilly, Sprinkles, Rocky | 2026-12-10 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-19T17:00:00Z | https://www.youtube.com/shorts/XKSHAWLVcIU |  |  |  |  |
 | 228 | S08 | splash | Nitro, Buster, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-20T17:00:00Z | https://www.youtube.com/shorts/WnwOU7AOgm4 |  |  |  |  |
 | 229 | S08 | pendulum | Zippy, Hydro, Titan | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-21T17:00:00Z | https://www.youtube.com/shorts/FIJZMwPljvI |  |  |  |  |
-| 230 | S08 | dungeon | Zippy, Hydro, Buster | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 230 | S08 | dungeon | Zippy, Hydro, Buster | 2026-12-10 | 2026-12-13 | 2026-12-17 | UPLOADED_SCHEDULED 2026-12-22T17:00:00Z | https://www.youtube.com/shorts/yD9iHco7zuA |  |  |  |  |
 | 231 | S08 | smash25d | Grizzly, Zippy, Siren, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T01:00:00Z | https://www.youtube.com/shorts/eECmKduAkkw |  |  |  |  |
 | 232 | S08 | smash25d | Grizzly, Zippy, Nitro, Hydro | 2026-12-10 | 2026-12-13 | 2026-12-16 | UPLOADED_SCHEDULED 2026-12-21T01:00:00Z | https://www.youtube.com/shorts/vCE7FJ8W0mU |  |  |  |  |
-| 233 | S08 | smash25d | Rocky, Zippy, Nitro, Sprinkles | 2026-12-10 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 233 | S08 | smash25d | Rocky, Zippy, Nitro, Sprinkles | 2026-12-10 | 2026-12-13 | 2026-12-17 | UPLOADED_SCHEDULED 2026-12-23T01:00:00Z | https://www.youtube.com/shorts/FQ5tyNG27HM |  |  |  |  |
 | 234 | S08 | race25d | Sprinkles, Grizzly, Tilly, Zippy | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-15T21:00:00Z | https://www.youtube.com/shorts/VTffgBE_3P8 |  |  |  |  |
 | 235 | S08 | race25d | Hydro, Rocky, Tilly, Nitro | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-16T21:00:00Z | https://www.youtube.com/shorts/926gCtnl0Qg |  |  |  |  |
-| 236 | S08 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 236 | S08 | race25d | Sprinkles, Rocky, Tilly, Siren | 2026-12-11 | 2026-12-13 | 2026-12-17 | UPLOADED_SCHEDULED 2026-12-22T21:00:00Z | https://www.youtube.com/shorts/NfuHpllhzuM |  |  |  |  |
 | 237 | S08 | smash25d | Sprinkles, Grizzly, Siren, Tilly | 2026-12-11 | 2026-12-13 | 2026-12-13 | UPLOADED_SCHEDULED 2026-12-17T01:00:00Z | https://www.youtube.com/shorts/SeYXy2Axosw |  |  |  |  |
 | 238 | S08 | smash25d | Titan, Nitro, Zippy, Grizzly | 2026-12-11 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-18T01:00:00Z | https://www.youtube.com/shorts/_P8cFYt39PY |  |  |  |  |
 | 239 | S08 | smash25d | Hydro, Rocky, Zippy, Siren | 2026-12-11 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-19T01:00:00Z | https://www.youtube.com/shorts/akgsBZZVw4s |  |  |  |  |
 | 240 | S08 | smash25d | Titan, Nitro, Siren, Rocky | 2026-12-11 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-20T01:00:00Z | https://www.youtube.com/shorts/AZc6zcAnIq4 |  |  |  |  |
-| 241 | S09 | smash25d | Buster, Grizzly, Siren, Tilly | 2026-12-11 | 2026-12-13 |  | APPROVED |  |  |  |  |  |
+| 241 | S09 | smash25d | Buster, Grizzly, Siren, Tilly | 2026-12-11 | 2026-12-13 | 2026-12-17 | UPLOADED_SCHEDULED 2026-12-22T01:00:00Z | https://www.youtube.com/shorts/mHq0GW2OUQs |  |  |  |  |
 | 242 | S09 | race25d | Titan, Siren, Tilly, Rocky | 2026-12-12 | 2026-12-13 | 2026-12-14 | UPLOADED_SCHEDULED 2026-12-17T21:00:00Z | https://www.youtube.com/shorts/DGSpBOgrq0o |  |  |  |  |
 | 243 | S09 | race25d | Buster, Zippy, Siren, Grizzly | 2026-12-12 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-18T21:00:00Z | https://www.youtube.com/shorts/ZFkSdJIxzeA |  |  |  |  |
 | 244 | S09 | race25d | Buster, Nitro, Siren, Grizzly | 2026-12-12 | 2026-12-13 | 2026-12-15 | UPLOADED_SCHEDULED 2026-12-19T21:00:00Z | https://www.youtube.com/shorts/HQ1kk1FF7Ag |  |  |  |  |

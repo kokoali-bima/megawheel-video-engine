@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-16T05:03:22Z",
+  "finished_utc": "2026-12-17T05:03:20Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-16T05:03:22Z",
+ "updated_utc": "2026-12-17T05:03:20Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -13,53 +13,37 @@
    "short": {
     "name": "CHALLENGE (12:00 ET)",
     "ok": false,
-    "covered_days": 6,
+    "covered_days": 5,
     "missing_days": [
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ]
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
     "ok": false,
-    "covered_days": 6,
+    "covered_days": 5,
     "missing_days": [
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ]
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
     "ok": false,
-    "covered_days": 6,
+    "covered_days": 5,
     "missing_days": [
-     "2026-12-23"
+     "2026-12-23",
+     "2026-12-24"
     ]
    }
   }
  },
  "queue": {
-  "SCHEDULED": 246,
-  "DELETED": 1,
-  "QUEUED": 4
+  "SCHEDULED": 250,
+  "DELETED": 1
  },
  "next_uploads": [
-  {
-   "episode": 224,
-   "role": "short",
-   "publish_at_utc": "2026-12-16T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 235,
-   "role": "race",
-   "publish_at_utc": "2026-12-16T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 237,
-   "role": "smash",
-   "publish_at_utc": "2026-12-17T01:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 225,
    "role": "short",
@@ -88,6 +72,24 @@
    "episode": 243,
    "role": "race",
    "publish_at_utc": "2026-12-18T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 239,
+   "role": "smash",
+   "publish_at_utc": "2026-12-19T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 227,
+   "role": "short",
+   "publish_at_utc": "2026-12-19T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 244,
+   "role": "race",
+   "publish_at_utc": "2026-12-19T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]
