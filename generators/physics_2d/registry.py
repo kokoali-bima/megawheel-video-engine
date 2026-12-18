@@ -8,7 +8,7 @@ import json
 import os
 
 BASE = "/root/video-engine"
-PATH = f"{BASE}/PRODUCTION_REGISTRY.json"
+PATH = os.environ.get("MW_REGISTRY") or f"{BASE}/PRODUCTION_REGISTRY.json"   # MW_REGISTRY: frozen copy for slate re-exports
 LOCK = PATH + ".lock"
 ABOUT = ("Registry video MegaWheel Arena: keunikan + episode/season + status upload. Aturan: BLUEPRINT.md bagian 7. "
          "Diisi otomatis oleh engine dan episodes.py; jangan diedit manual, jangan hapus entri lama.")
