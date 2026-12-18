@@ -3,9 +3,23 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-18
+**📤 Upload / antrean / Drive**
+- `cabe394` publish: daily run 2026-12-18 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `3c2d37d` records before analytics
+
+</details>
+
 ## 2026-12-17
 **📤 Upload / antrean / Drive**
 - `a8d88c0` publish: daily run 2026-12-17 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `45b685f` analytics: daily report 2026-12-17
+
+</details>
 
 ## 2026-12-16
 **🔧 Lain-lain**
