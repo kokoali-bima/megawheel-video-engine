@@ -3,11 +3,26 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
-## 2026-12-18
+## 2026-12-19
 **📤 Upload / antrean / Drive**
-- `cabe394` publish: daily run 2026-12-18 [cron daily_publish.sh]
+- `d643c23` publish: daily run 2026-12-19 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `07aabd4` auto: records left uncommitted before daily run
 <details><summary>otomatis VM (1)</summary>
 
+- `34af721` records before analytics
+
+</details>
+
+## 2026-12-18
+**🔧 Lain-lain**
+- `e9582bc` C-105: MW_REGISTRY env reads a frozen registry copy (slate re-exports stay equal to the scan)
+**📤 Upload / antrean / Drive**
+- `cabe394` publish: daily run 2026-12-18 [cron daily_publish.sh]
+<details><summary>otomatis VM (3)</summary>
+
+- `758a67a` records: modal usage (auto)
+- `b7fda7e` analytics: daily report 2026-12-18
 - `3c2d37d` records before analytics
 
 </details>
