@@ -6296,6 +6296,26 @@
    "gpu_seconds": 58.0,
    "wall_seconds": 89.5,
    "cost_usd": 0.0148
+  },
+  {
+   "date": "2026-12-18",
+   "note": "narrator LAB_R3D_S3778 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 41.5,
+   "wall_seconds": 69.7,
+   "cost_usd": 0.0106
+  },
+  {
+   "date": "2026-12-18",
+   "note": "narrator LAB_R3D_S3995 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 44.6,
+   "wall_seconds": 74.4,
+   "cost_usd": 0.0114
   }
  ]
 }
