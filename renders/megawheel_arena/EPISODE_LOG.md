@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-19 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-20 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -263,7 +263,33 @@
 
 | Video ID | Seri | Tokoh | Render | Durasi | Folder |
 |---|---|---|---|---|---|
-| – | | | | | tidak ada |
+| MW_DOMINO_3D_S603 | domino | Tilly, Buster, Nitro | 2026-12-19 | 47.99 s | `renders/megawheel_arena/pending/2026-12-19_domino3d_s603` |
+| MW_BUMPS_3D_S3317 | bumps | Siren, Titan, Rocky | 2026-12-19 | 50.89 s | `renders/megawheel_arena/pending/2026-12-19_bumps3d_s3317` |
+| MW_SPLASH_3D_S3236 | splash | Tilly, Hydro, Grizzly | 2026-12-19 | 55.23 s | `renders/megawheel_arena/pending/2026-12-19_splash3d_s3236` |
+| MW_PENDULUM_3D_S717 | pendulum | Siren, Buster, Hydro | 2026-12-19 | 51.08 s | `renders/megawheel_arena/pending/2026-12-19_pendulum3d_s717` |
+| MW_DOMINO_3D_S664 | domino | Tilly, Titan, Siren | 2026-12-19 | 48.72 s | `renders/megawheel_arena/pending/2026-12-19_domino3d_s664` |
+| MW_BUMPS_3D_S3269 | bumps | Zippy, Buster, Rocky | 2026-12-19 | 48.26 s | `renders/megawheel_arena/pending/2026-12-19_bumps3d_s3269` |
+| MW_SPLASH_3D_S3281 | splash | Nitro, Sprinkles, Buster | 2026-12-19 | 47.45 s | `renders/megawheel_arena/pending/2026-12-19_splash3d_s3281` |
+| MW_PENDULUM_3D_S813 | pendulum | Tilly, Titan, Sprinkles | 2026-12-19 | 49.26 s | `renders/megawheel_arena/pending/2026-12-19_pendulum3d_s813` |
+| MW_DOMINO_3D_S748 | domino | Siren, Hydro, Zippy | 2026-12-19 | 47.61 s | `renders/megawheel_arena/pending/2026-12-19_domino3d_s748` |
+| MW_RACE_3D_S3778 | race25d | Buster, Rocky, Tilly, Zippy | 2026-12-19 | 34.27 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3778` |
+| MW_RACE_3D_S3995 | race25d | Buster, Rocky, Tilly, Siren | 2026-12-19 | 33.13 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3995` |
+| MW_RACE_3D_S4035 | race25d | Titan, Rocky, Tilly, Nitro | 2026-12-19 | 35.37 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s4035` |
+| MW_RACE_3D_S3693 | race25d | Hydro, Grizzly, Tilly, Nitro | 2026-12-19 | 34.4 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3693` |
+| MW_RACE_3D_S3699 | race25d | Hydro, Grizzly, Tilly, Zippy | 2026-12-19 | 34.33 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3699` |
+| MW_RACE_3D_S3686 | race25d | Buster, Zippy, Tilly, Grizzly | 2026-12-19 | 34.87 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3686` |
+| MW_RACE_3D_S3818 | race25d | Titan, Siren, Zippy, Rocky | 2026-12-19 | 32.77 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3818` |
+| MW_RACE_3D_S3768 | race25d | Buster, Rocky, Siren, Nitro | 2026-12-19 | 33.8 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3768` |
+| MW_RACE_3D_S3831 | race25d | Hydro, Rocky, Nitro, Siren | 2026-12-19 | 33.47 s | `renders/megawheel_arena/pending/2026-12-19_race3d_s3831` |
+| MW_SMASH_3D_S10193 | smash25d | Buster, Rocky, Tilly, Siren | 2026-12-19 | 37.01 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10193` |
+| MW_SMASH_3D_S10002 | smash25d | Grizzly, Tilly, Nitro, Buster | 2026-12-19 | 36.47 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10002` |
+| MW_SMASH_3D_S9872 | smash25d | Hydro, Rocky, Zippy, Nitro | 2026-12-19 | 36.83 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s9872` |
+| MW_SMASH_3D_S10131 | smash25d | Titan, Grizzly, Tilly, Zippy | 2026-12-19 | 33.87 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10131` |
+| MW_SMASH_3D_S10648 | smash25d | Grizzly, Siren, Tilly, Titan | 2026-12-19 | 34.91 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10648` |
+| MW_SMASH_3D_S9873 | smash25d | Rocky, Nitro, Siren, Hydro | 2026-12-19 | 36.83 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s9873` |
+| MW_SMASH_3D_S10153 | smash25d | Buster, Zippy, Siren, Rocky | 2026-12-19 | 33.73 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10153` |
+| MW_SMASH_3D_S10047 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-12-19 | 36.87 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s10047` |
+| MW_SMASH_3D_S11185 | smash25d | Buster, Rocky, Tilly, Zippy | 2026-12-19 | 36.07 s | `renders/megawheel_arena/pending/2026-12-19_smash3d_s11185` |
 
 ## Ditolak
 
