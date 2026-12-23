@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-22 05:02) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-22 14:30) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -260,6 +260,33 @@
 | 244 | `MW_RACE_3D_S2551_R2` | race25d | UPLOADED_SCHEDULED 2026-12-19T21:00:00Z | Sat 2026-12-19 16:00 | https://www.youtube.com/shorts/HQ1kk1FF7Ag |
 | 245 | `MW_RACE_3D_S2562_R2` | race25d | UPLOADED_SCHEDULED 2026-12-20T21:00:00Z | Sun 2026-12-20 16:00 | https://www.youtube.com/shorts/1fIlzEOcLAs |
 | 246 | `MW_RACE_3D_S2502` | race25d | UPLOADED_SCHEDULED 2026-12-21T21:00:00Z | Mon 2026-12-21 16:00 | https://www.youtube.com/shorts/MLKRCxfzyFE |
+| 247 | `MW_DOMINO_3D_S603` | domino | APPROVED | Wed 2026-12-23 12:00 |  |
+| 248 | `MW_RACE_3D_S3778` | race25d | APPROVED | Wed 2026-12-23 16:00 |  |
+| 249 | `MW_SMASH_3D_S10193` | smash25d | APPROVED | Wed 2026-12-23 20:00 |  |
+| 250 | `MW_BUMPS_3D_S3317` | bumps | APPROVED | Thu 2026-12-24 12:00 |  |
+| 251 | `MW_RACE_3D_S3995` | race25d | APPROVED | Thu 2026-12-24 16:00 |  |
+| 252 | `MW_SMASH_3D_S10002` | smash25d | APPROVED | Thu 2026-12-24 20:00 |  |
+| 253 | `MW_SPLASH_3D_S3236` | splash | APPROVED | Fri 2026-12-25 12:00 |  |
+| 254 | `MW_RACE_3D_S4035` | race25d | APPROVED | Fri 2026-12-25 16:00 |  |
+| 255 | `MW_SMASH_3D_S9872` | smash25d | APPROVED | Fri 2026-12-25 20:00 |  |
+| 256 | `MW_PENDULUM_3D_S717` | pendulum | APPROVED | Sat 2026-12-26 12:00 |  |
+| 257 | `MW_RACE_3D_S3693` | race25d | APPROVED | Sat 2026-12-26 16:00 |  |
+| 258 | `MW_SMASH_3D_S10131` | smash25d | APPROVED | Sat 2026-12-26 20:00 |  |
+| 259 | `MW_DOMINO_3D_S664` | domino | APPROVED | Sun 2026-12-27 12:00 |  |
+| 260 | `MW_RACE_3D_S3699` | race25d | APPROVED | Sun 2026-12-27 16:00 |  |
+| 261 | `MW_SMASH_3D_S10648` | smash25d | APPROVED | Sun 2026-12-27 20:00 |  |
+| 262 | `MW_BUMPS_3D_S3269` | bumps | APPROVED | Mon 2026-12-28 12:00 |  |
+| 263 | `MW_RACE_3D_S3686` | race25d | APPROVED | Mon 2026-12-28 16:00 |  |
+| 264 | `MW_SMASH_3D_S9873` | smash25d | APPROVED | Mon 2026-12-28 20:00 |  |
+| 265 | `MW_SPLASH_3D_S3281` | splash | APPROVED | Tue 2026-12-29 12:00 |  |
+| 266 | `MW_RACE_3D_S3818` | race25d | APPROVED | Tue 2026-12-29 16:00 |  |
+| 267 | `MW_SMASH_3D_S10153` | smash25d | APPROVED | Tue 2026-12-29 20:00 |  |
+| 268 | `MW_PENDULUM_3D_S813` | pendulum | APPROVED | Wed 2026-12-30 12:00 |  |
+| 269 | `MW_RACE_3D_S3768` | race25d | APPROVED | Wed 2026-12-30 16:00 |  |
+| 270 | `MW_SMASH_3D_S10047` | smash25d | APPROVED | Wed 2026-12-30 20:00 |  |
+| 271 | `MW_DOMINO_3D_S748` | domino | APPROVED | Thu 2026-12-31 12:00 |  |
+| 272 | `MW_RACE_3D_S3831` | race25d | APPROVED | Thu 2026-12-31 16:00 |  |
+| 273 | `MW_SMASH_3D_S11185` | smash25d | APPROVED | Thu 2026-12-31 20:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -3463,6 +3490,357 @@
 - **Status:** UPLOADED_SCHEDULED 2026-12-21T21:00:00Z (approve 2026-12-13)
 - **Antrian:** SCHEDULED 2026-12-21T21:00:00Z
 - **YouTube:** https://www.youtube.com/shorts/MLKRCxfzyFE
+
+## Ep. 247 — `MW_DOMINO_3D_S603`
+
+- **Judul YouTube:** 🎆 New Year: Giant Falling Dominoes: Can Tilly Make It? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E247_2026-12-19_domino/MW_DOMINO_3D_S603.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E247_2026-12-19_domino/MW_DOMINO_3D_S603.json` · audit: `renders/megawheel_arena/S09/E247_2026-12-19_domino/MW_DOMINO_3D_S603_audit.md`
+- **Season / seri / seed:** S09 / domino / 603
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 47.99 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Buster (bus) → chop@obs1; Level 3 (juara): Nitro (f1) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-23T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 248 — `MW_RACE_3D_S3778`
+
+- **Judul YouTube:** 🎆 New Year: Can Buster Survive Falling Containers? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E248_2026-12-19_race25d/MW_RACE_3D_S3778.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E248_2026-12-19_race25d/MW_RACE_3D_S3778.json` · audit: `renders/megawheel_arena/S09/E248_2026-12-19_race25d/MW_RACE_3D_S3778_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3778
+- **Tema / narator:** night-clear-desert / 
+- **Durasi:** 34.27 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+container; Level 2: Rocky (monster) → p3+meteor; Level 3 (juara): Tilly (taxi) → p2+dodge; Level 4: Zippy (sports) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-23T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 249 — `MW_SMASH_3D_S10193`
+
+- **Judul YouTube:** 🎆 New Year: School Bus vs Monster Truck vs Taxi vs Police Car! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E249_2026-12-19_smash25d/MW_SMASH_3D_S10193.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E249_2026-12-19_smash25d/MW_SMASH_3D_S10193.json` · audit: `renders/megawheel_arena/S09/E249_2026-12-19_smash25d/MW_SMASH_3D_S10193_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10193
+- **Tema / narator:** night-clear-beach / 
+- **Durasi:** 37.01 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+wreck; Level 2: Rocky (monster) → p3+wreck; Level 3 (juara): Tilly (taxi) → p2+wreck; Level 4: Siren (police) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-24T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 250 — `MW_BUMPS_3D_S3317`
+
+- **Judul YouTube:** 🎆 New Year: Will Siren Make It Past Giant Speed Bumps? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E250_2026-12-19_bumps/MW_BUMPS_3D_S3317.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E250_2026-12-19_bumps/MW_BUMPS_3D_S3317.json` · audit: `renders/megawheel_arena/S09/E250_2026-12-19_bumps/MW_BUMPS_3D_S3317_audit.md`
+- **Season / seri / seed:** S09 / bumps / 3317
+- **Tema / narator:** night-clear-countryside / 
+- **Durasi:** 50.89 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → flip@obs0; Level 2: Titan (bigrig) → stuck@obs1; Level 3 (juara): Rocky (monster) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-24T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 251 — `MW_RACE_3D_S3995`
+
+- **Judul YouTube:** 🎆 New Year: Can Buster Survive the Laser? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E251_2026-12-19_race25d/MW_RACE_3D_S3995.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E251_2026-12-19_race25d/MW_RACE_3D_S3995.json` · audit: `renders/megawheel_arena/S09/E251_2026-12-19_race25d/MW_RACE_3D_S3995_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3995
+- **Tema / narator:** sunset-rain-city / 
+- **Durasi:** 33.13 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+laser; Level 2: Rocky (monster) → p3+puddle; Level 3 (juara): Tilly (taxi) → p2+dodge; Level 4: Siren (police) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-24T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 252 — `MW_SMASH_3D_S10002`
+
+- **Judul YouTube:** 🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E252_2026-12-19_smash25d/MW_SMASH_3D_S10002.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E252_2026-12-19_smash25d/MW_SMASH_3D_S10002.json` · audit: `renders/megawheel_arena/S09/E252_2026-12-19_smash25d/MW_SMASH_3D_S10002_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10002
+- **Tema / narator:** sunset-clear-desert / 
+- **Durasi:** 36.47 s
+- **Tokoh dan hasil:** Level 1: Grizzly (monster2) → p4+wreck; Level 2: Tilly (taxi) → p3+wreck; Level 3 (juara): Nitro (f1) → p2+wreck; Level 4: Buster (bus) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-25T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 253 — `MW_SPLASH_3D_S3236`
+
+- **Judul YouTube:** 🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E253_2026-12-19_splash/MW_SPLASH_3D_S3236.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E253_2026-12-19_splash/MW_SPLASH_3D_S3236.json` · audit: `renders/megawheel_arena/S09/E253_2026-12-19_splash/MW_SPLASH_3D_S3236_audit.md`
+- **Season / seri / seed:** S09 / splash / 3236
+- **Tema / narator:** sunset-clear-mountains / 
+- **Durasi:** 55.23 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → crash@obs0; Level 2: Hydro (firetruck) → pit@obs1; Level 3 (juara): Grizzly (monster2) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-25T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 254 — `MW_RACE_3D_S4035`
+
+- **Judul YouTube:** 🎆 New Year: Tilly vs the Ice Dragon! Who Wins the Race? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E254_2026-12-19_race25d/MW_RACE_3D_S4035.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E254_2026-12-19_race25d/MW_RACE_3D_S4035.json` · audit: `renders/megawheel_arena/S09/E254_2026-12-19_race25d/MW_RACE_3D_S4035_audit.md`
+- **Season / seri / seed:** S09 / race25d / 4035
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 35.37 s
+- **Tokoh dan hasil:** Level 1: Titan (bigrig) → p3+dodge; Level 2: Rocky (monster) → win; Level 3 (juara): Tilly (taxi) → p4+dragon_ice; Level 4: Nitro (f1) → p2+puddle
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-25T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 255 — `MW_SMASH_3D_S9872`
+
+- **Judul YouTube:** 🎆 New Year: Fire Truck vs Monster Truck vs Sports Car vs Race Car! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E255_2026-12-19_smash25d/MW_SMASH_3D_S9872.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E255_2026-12-19_smash25d/MW_SMASH_3D_S9872.json` · audit: `renders/megawheel_arena/S09/E255_2026-12-19_smash25d/MW_SMASH_3D_S9872_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 9872
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 36.83 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Zippy (sports) → p3+wreck; Level 4: Nitro (f1) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-26T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 256 — `MW_PENDULUM_3D_S717`
+
+- **Judul YouTube:** 🎆 New Year: Can Siren the Police Car Survive A Giant Swinging Wrecking Ball? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E256_2026-12-19_pendulum/MW_PENDULUM_3D_S717.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E256_2026-12-19_pendulum/MW_PENDULUM_3D_S717.json` · audit: `renders/megawheel_arena/S09/E256_2026-12-19_pendulum/MW_PENDULUM_3D_S717_audit.md`
+- **Season / seri / seed:** S09 / pendulum / 717
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 51.08 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → smash@obs0; Level 2: Buster (bus) → smash@obs1; Level 3 (juara): Hydro (firetruck) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-26T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 257 — `MW_RACE_3D_S3693`
+
+- **Judul YouTube:** 🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E257_2026-12-19_race25d/MW_RACE_3D_S3693.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E257_2026-12-19_race25d/MW_RACE_3D_S3693.json` · audit: `renders/megawheel_arena/S09/E257_2026-12-19_race25d/MW_RACE_3D_S3693_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3693
+- **Tema / narator:** sunset-rain-mountains / 
+- **Durasi:** 34.4 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2; Level 2: Grizzly (monster2) → p3+meteor; Level 3 (juara): Tilly (taxi) → p4+oil+dodge; Level 4: Nitro (f1) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-26T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 258 — `MW_SMASH_3D_S10131`
+
+- **Judul YouTube:** 🎆 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E258_2026-12-19_smash25d/MW_SMASH_3D_S10131.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E258_2026-12-19_smash25d/MW_SMASH_3D_S10131.json` · audit: `renders/megawheel_arena/S09/E258_2026-12-19_smash25d/MW_SMASH_3D_S10131_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10131
+- **Tema / narator:** sunset-rain-mountains / 
+- **Durasi:** 33.87 s
+- **Tokoh dan hasil:** Level 1: Titan (bigrig) → win; Level 2: Grizzly (monster2) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-27T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 259 — `MW_DOMINO_3D_S664`
+
+- **Judul YouTube:** 🎆 New Year: Can Titan Survive Giant Falling Dominoes? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E259_2026-12-19_domino/MW_DOMINO_3D_S664.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E259_2026-12-19_domino/MW_DOMINO_3D_S664.json` · audit: `renders/megawheel_arena/S09/E259_2026-12-19_domino/MW_DOMINO_3D_S664_audit.md`
+- **Season / seri / seed:** S09 / domino / 664
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 48.72 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Siren (police) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-27T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 260 — `MW_RACE_3D_S3699`
+
+- **Judul YouTube:** 🎆 New Year: Tilly Meets Falling Containers! Who Wins the Race? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E260_2026-12-19_race25d/MW_RACE_3D_S3699.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E260_2026-12-19_race25d/MW_RACE_3D_S3699.json` · audit: `renders/megawheel_arena/S09/E260_2026-12-19_race25d/MW_RACE_3D_S3699_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3699
+- **Tema / narator:** sunset-rain-countryside / 
+- **Durasi:** 34.33 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2; Level 2: Grizzly (monster2) → win; Level 3 (juara): Tilly (taxi) → p3+container; Level 4: Zippy (sports) → p4+ufo+dodge
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-27T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 261 — `MW_SMASH_3D_S10648`
+
+- **Judul YouTube:** 🎆 New Year: Race Champion Titan Crashes the Smash Arena! 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E261_2026-12-19_smash25d/MW_SMASH_3D_S10648.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E261_2026-12-19_smash25d/MW_SMASH_3D_S10648.json` · audit: `renders/megawheel_arena/S09/E261_2026-12-19_smash25d/MW_SMASH_3D_S10648_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10648
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 34.91 s
+- **Tokoh dan hasil:** Level 1: Grizzly (monster2) → p4+wreck; Level 2: Siren (police) → p3+wreck; Level 3 (juara): Tilly (taxi) → win; Level 4: Titan (bigrig) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-28T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 262 — `MW_BUMPS_3D_S3269`
+
+- **Judul YouTube:** 🎆 New Year: Zippy vs Giant Speed Bumps! Who Makes It? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E262_2026-12-19_bumps/MW_BUMPS_3D_S3269.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E262_2026-12-19_bumps/MW_BUMPS_3D_S3269.json` · audit: `renders/megawheel_arena/S09/E262_2026-12-19_bumps/MW_BUMPS_3D_S3269_audit.md`
+- **Season / seri / seed:** S09 / bumps / 3269
+- **Tema / narator:** sunset-clear-beach / 
+- **Durasi:** 48.26 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → flip@obs0; Level 2: Buster (bus) → stuck@obs1; Level 3 (juara): Rocky (monster) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-28T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 263 — `MW_RACE_3D_S3686`
+
+- **Judul YouTube:** 🎆 New Year: Can Buster Survive the Meteors? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E263_2026-12-19_race25d/MW_RACE_3D_S3686.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E263_2026-12-19_race25d/MW_RACE_3D_S3686.json` · audit: `renders/megawheel_arena/S09/E263_2026-12-19_race25d/MW_RACE_3D_S3686_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3686
+- **Tema / narator:** sunset-clear-desert / 
+- **Durasi:** 34.87 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+meteor; Level 2: Zippy (sports) → p3+puddle+dodge; Level 3 (juara): Tilly (taxi) → win; Level 4: Grizzly (monster2) → p2
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-28T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 264 — `MW_SMASH_3D_S9873`
+
+- **Judul YouTube:** 🎆 New Year: Monster Truck vs Race Car vs Police Car vs Fire Truck! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E264_2026-12-19_smash25d/MW_SMASH_3D_S9873.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E264_2026-12-19_smash25d/MW_SMASH_3D_S9873.json` · audit: `renders/megawheel_arena/S09/E264_2026-12-19_smash25d/MW_SMASH_3D_S9873_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 9873
+- **Tema / narator:** sunset-clear-beach / 
+- **Durasi:** 36.83 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → p4+wreck; Level 2: Nitro (f1) → win; Level 3 (juara): Siren (police) → p3+wreck; Level 4: Hydro (firetruck) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-29T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 265 — `MW_SPLASH_3D_S3281`
+
+- **Judul YouTube:** 🎆 New Year: The Splash Zone: Can Nitro Make It? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E265_2026-12-19_splash/MW_SPLASH_3D_S3281.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E265_2026-12-19_splash/MW_SPLASH_3D_S3281.json` · audit: `renders/megawheel_arena/S09/E265_2026-12-19_splash/MW_SPLASH_3D_S3281_audit.md`
+- **Season / seri / seed:** S09 / splash / 3281
+- **Tema / narator:** night-clear-desert / 
+- **Durasi:** 47.45 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → crash@obs0; Level 2: Sprinkles (icecream) → rollback@obs1; Level 3 (juara): Buster (bus) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-29T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 266 — `MW_RACE_3D_S3818`
+
+- **Judul YouTube:** 🎆 New Year: Can Rocky Survive the Wall? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E266_2026-12-19_race25d/MW_RACE_3D_S3818.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E266_2026-12-19_race25d/MW_RACE_3D_S3818.json` · audit: `renders/megawheel_arena/S09/E266_2026-12-19_race25d/MW_RACE_3D_S3818_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3818
+- **Tema / narator:** sunset-rain-beach / 
+- **Durasi:** 32.77 s
+- **Tokoh dan hasil:** Level 1: Titan (bigrig) → p3+dodge; Level 2: Siren (police) → p2+ramp; Level 3 (juara): Zippy (sports) → win; Level 4: Rocky (monster) → p4+wall
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-29T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 267 — `MW_SMASH_3D_S10153`
+
+- **Judul YouTube:** 🎆 New Year: Guest Star Rocky Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E267_2026-12-19_smash25d/MW_SMASH_3D_S10153.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E267_2026-12-19_smash25d/MW_SMASH_3D_S10153.json` · audit: `renders/megawheel_arena/S09/E267_2026-12-19_smash25d/MW_SMASH_3D_S10153_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10153
+- **Tema / narator:** sunset-rain-beach / 
+- **Durasi:** 33.73 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p4+wreck; Level 2: Zippy (sports) → p3+wreck; Level 3 (juara): Siren (police) → p2+wreck; Level 4: Rocky (monster) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-30T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 268 — `MW_PENDULUM_3D_S813`
+
+- **Judul YouTube:** 🎆 New Year: Can Tilly the Taxi Survive A Giant Swinging Wrecking Ball? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E268_2026-12-19_pendulum/MW_PENDULUM_3D_S813.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E268_2026-12-19_pendulum/MW_PENDULUM_3D_S813.json` · audit: `renders/megawheel_arena/S09/E268_2026-12-19_pendulum/MW_PENDULUM_3D_S813_audit.md`
+- **Season / seri / seed:** S09 / pendulum / 813
+- **Tema / narator:** sunset-clear-city / 
+- **Durasi:** 49.26 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → smash@obs0; Level 2: Titan (bigrig) → smash@obs1; Level 3 (juara): Sprinkles (icecream) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-30T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 269 — `MW_RACE_3D_S3768`
+
+- **Judul YouTube:** 🎆 New Year: Rocky Meets Falling Containers! Who Wins the Race? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E269_2026-12-19_race25d/MW_RACE_3D_S3768.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E269_2026-12-19_race25d/MW_RACE_3D_S3768.json` · audit: `renders/megawheel_arena/S09/E269_2026-12-19_race25d/MW_RACE_3D_S3768_audit.md`
+- **Season / seri / seed:** S09 / race25d / 3768
+- **Tema / narator:** sunset-clear-mountains / 
+- **Durasi:** 33.8 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → p2; Level 2: Rocky (monster) → p3+container; Level 3 (juara): Siren (police) → win; Level 4: Nitro (f1) → p4+ufo+dodge
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-30T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 270 — `MW_SMASH_3D_S10047`
+
+- **Judul YouTube:** 🎆 New Year: Fire Truck vs Monster Truck vs Race Car vs Police Car! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S09/E270_2026-12-19_smash25d/MW_SMASH_3D_S10047.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S09/E270_2026-12-19_smash25d/MW_SMASH_3D_S10047.json` · audit: `renders/megawheel_arena/S09/E270_2026-12-19_smash25d/MW_SMASH_3D_S10047_audit.md`
+- **Season / seri / seed:** S09 / smash25d / 10047
+- **Tema / narator:** night-clear-mountains / 
+- **Durasi:** 36.87 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p4+wreck; Level 2: Grizzly (monster2) → win; Level 3 (juara): Nitro (f1) → p3+wreck; Level 4: Siren (police) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-31T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 271 — `MW_DOMINO_3D_S748`
+
+- **Judul YouTube:** 🎆 New Year: Will Siren Make It Past Giant Falling Dominoes? 🚗💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E271_2026-12-19_domino/MW_DOMINO_3D_S748.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E271_2026-12-19_domino/MW_DOMINO_3D_S748.json` · audit: `renders/megawheel_arena/S10/E271_2026-12-19_domino/MW_DOMINO_3D_S748_audit.md`
+- **Season / seri / seed:** S10 / domino / 748
+- **Tema / narator:** night-clear-city / 
+- **Durasi:** 47.61 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → chop@obs0; Level 2: Hydro (firetruck) → chop@obs1; Level 3 (juara): Zippy (sports) → win
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-31T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 272 — `MW_RACE_3D_S3831`
+
+- **Judul YouTube:** 🎆 New Year: Can Siren Survive the Ice Dragon? 🏁 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E272_2026-12-19_race25d/MW_RACE_3D_S3831.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E272_2026-12-19_race25d/MW_RACE_3D_S3831.json` · audit: `renders/megawheel_arena/S10/E272_2026-12-19_race25d/MW_RACE_3D_S3831_audit.md`
+- **Season / seri / seed:** S10 / race25d / 3831
+- **Tema / narator:** night-snow-city / 
+- **Durasi:** 33.47 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2+dodge; Level 2: Rocky (monster) → p4+ufo; Level 3 (juara): Nitro (f1) → win; Level 4: Siren (police) → p3+dragon_ice
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2026-12-31T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 273 — `MW_SMASH_3D_S11185`
+
+- **Judul YouTube:** 🎆 New Year: School Bus vs Monster Truck vs Taxi vs Sports Car! Who Survives? 💥 #NewYear #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E273_2026-12-19_smash25d/MW_SMASH_3D_S11185.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E273_2026-12-19_smash25d/MW_SMASH_3D_S11185.json` · audit: `renders/megawheel_arena/S10/E273_2026-12-19_smash25d/MW_SMASH_3D_S11185_audit.md`
+- **Season / seri / seed:** S10 / smash25d / 11185
+- **Tema / narator:** sunset-snow-countryside / 
+- **Durasi:** 36.07 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
+- **Status:** APPROVED (approve 2026-12-22)
+- **Antrian:** QUEUED 2027-01-01T01:00:00Z
+- **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`
 

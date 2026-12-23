@@ -4,59 +4,36 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-22T05:02:35Z",
+ "updated_utc": "2026-12-22T14:30:15Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
-  "all_ok": false,
+  "all_ok": true,
   "roles": {
    "short": {
     "name": "CHALLENGE (12:00 ET)",
-    "ok": false,
-    "covered_days": 0,
-    "missing_days": [
-     "2026-12-23",
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
-    "ok": false,
-    "covered_days": 0,
-    "missing_days": [
-     "2026-12-23",
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
-    "ok": false,
-    "covered_days": 0,
-    "missing_days": [
-     "2026-12-23",
-     "2026-12-24",
-     "2026-12-25",
-     "2026-12-26",
-     "2026-12-27",
-     "2026-12-28",
-     "2026-12-29"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    }
   }
  },
  "queue": {
   "SCHEDULED": 250,
-  "DELETED": 1
+  "DELETED": 1,
+  "QUEUED": 27
  },
  "next_uploads": [
   {
@@ -76,6 +53,36 @@
    "role": "smash",
    "publish_at_utc": "2026-12-23T01:00:00Z",
    "status": "SCHEDULED"
+  },
+  {
+   "episode": 247,
+   "role": "short",
+   "publish_at_utc": "2026-12-23T17:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 248,
+   "role": "race",
+   "publish_at_utc": "2026-12-23T21:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 249,
+   "role": "smash",
+   "publish_at_utc": "2026-12-24T01:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 250,
+   "role": "short",
+   "publish_at_utc": "2026-12-24T17:00:00Z",
+   "status": "QUEUED"
+  },
+  {
+   "episode": 251,
+   "role": "race",
+   "publish_at_utc": "2026-12-24T21:00:00Z",
+   "status": "QUEUED"
   }
  ]
 }

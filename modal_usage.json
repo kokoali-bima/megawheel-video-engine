@@ -6316,6 +6316,46 @@
    "gpu_seconds": 44.6,
    "wall_seconds": 74.4,
    "cost_usd": 0.0114
+  },
+  {
+   "date": "2026-12-22",
+   "note": "story3d r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 10,
+   "gpu_seconds": 90.9,
+   "wall_seconds": 120.2,
+   "cost_usd": 0.0232
+  },
+  {
+   "date": "2026-12-22",
+   "note": "story3d r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 51.0,
+   "wall_seconds": 79.7,
+   "cost_usd": 0.013
+  },
+  {
+   "date": "2026-12-22",
+   "note": "story3d r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 48.8,
+   "wall_seconds": 77.2,
+   "cost_usd": 0.0125
+  },
+  {
+   "date": "2026-12-22",
+   "note": "story3d v5 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 11,
+   "gpu_seconds": 79.7,
+   "wall_seconds": 107.7,
+   "cost_usd": 0.0203
   }
  ]
 }
