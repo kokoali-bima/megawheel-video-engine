@@ -1,6 +1,6 @@
 {
   "video_id": "MW_BUMPS_3D_S3317",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-24T17:00:00Z",
   "series": "bumps",
   "seed": 3317,
   "render3d": true,
@@ -38,5 +38,7 @@
   "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
   "episode": 250,
   "season": 9,
-  "approved_date": "2026-12-22"
+  "approved_date": "2026-12-22",
+  "youtube_url": "https://www.youtube.com/shorts/L9jQD3by7x8",
+  "upload_date": "2026-12-23"
 }

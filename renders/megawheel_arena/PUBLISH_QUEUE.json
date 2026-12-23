@@ -2506,37 +2506,52 @@
   {
    "episode": 247,
    "video_id": "MW_DOMINO_3D_S603",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-23T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Giant Falling Dominoes: Can Tilly Make It? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-23T05:00:09.845668+00:00",
+   "url": "https://www.youtube.com/shorts/zGY3oOPkAQU"
   },
   {
    "episode": 248,
    "video_id": "MW_RACE_3D_S3778",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-23T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Buster Survive Falling Containers? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-23T05:00:31.892026+00:00",
+   "url": "https://www.youtube.com/shorts/0r1CgDwe4nw"
   },
   {
    "episode": 249,
    "video_id": "MW_SMASH_3D_S10193",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-24T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: School Bus vs Monster Truck vs Taxi vs Police Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-23T05:00:46.377745+00:00",
+   "url": "https://www.youtube.com/shorts/EvVBbyde_sc"
   },
   {
    "episode": 250,
    "video_id": "MW_BUMPS_3D_S3317",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-24T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Will Siren Make It Past Giant Speed Bumps? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-23T05:01:03.379682+00:00",
+   "url": "https://www.youtube.com/shorts/L9jQD3by7x8"
   },
   {
    "episode": 251,
    "video_id": "MW_RACE_3D_S3995",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-24T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Buster Survive the Laser? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-23T05:01:19.344819+00:00",
+   "url": "https://www.youtube.com/shorts/o8DdlsUwZyg"
   },
   {
    "episode": 252,
