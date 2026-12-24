@@ -2556,37 +2556,52 @@
   {
    "episode": 252,
    "video_id": "MW_SMASH_3D_S10002",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-25T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-24T05:00:08.096461+00:00",
+   "url": "https://www.youtube.com/shorts/f_3Ttn4Ir_M"
   },
   {
    "episode": 253,
    "video_id": "MW_SPLASH_3D_S3236",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-25T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? \ud83d\udca6\ud83d\ude97 #NewYear #Shorts",
+   "upload_started": "2026-12-24T05:00:25.788623+00:00",
+   "url": "https://www.youtube.com/shorts/0VlegO2XcIM"
   },
   {
    "episode": 254,
    "video_id": "MW_RACE_3D_S4035",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-25T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Tilly vs the Ice Dragon! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-24T05:00:42.073109+00:00",
+   "url": "https://www.youtube.com/shorts/yPuj1mOY8ZQ"
   },
   {
    "episode": 255,
    "video_id": "MW_SMASH_3D_S9872",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-26T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Fire Truck vs Monster Truck vs Sports Car vs Race Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-24T05:00:56.035491+00:00",
+   "url": "https://www.youtube.com/shorts/Zs3y4MjVQ50"
   },
   {
    "episode": 256,
    "video_id": "MW_PENDULUM_3D_S717",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-26T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Can Siren the Police Car Survive A Giant Swinging Wrecking Ball? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-24T05:01:12.101829+00:00",
+   "url": "https://www.youtube.com/shorts/DsjG0DnXdis"
   },
   {
    "episode": 257,
