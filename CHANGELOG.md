@@ -3,9 +3,21 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-25
+**📤 Upload / antrean / Drive**
+- `1abe630` publish: Ep. 274 story Short E4 chase approved by the owner, queued for 2027-01-01 12:00 ET
+- `285cdf4` publish: daily run 2026-12-25 [cron daily_publish.sh]
+**🔧 Lain-lain**
+- `5355141` auto: records left uncommitted before daily run
+
 ## 2026-12-24
 **📤 Upload / antrean / Drive**
 - `abd67bf` publish: daily run 2026-12-24 [cron daily_publish.sh]
+<details><summary>otomatis VM (1)</summary>
+
+- `2fcb5bc` analytics: daily report 2026-12-24
+
+</details>
 
 ## 2026-12-23
 **📤 Upload / antrean / Drive**
