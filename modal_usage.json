@@ -6356,6 +6356,16 @@
    "gpu_seconds": 79.7,
    "wall_seconds": 107.7,
    "cost_usd": 0.0203
+  },
+  {
+   "date": "2026-12-25",
+   "note": "story_e4 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 11,
+   "gpu_seconds": 111.9,
+   "wall_seconds": 141.6,
+   "cost_usd": 0.0286
   }
  ]
 }
