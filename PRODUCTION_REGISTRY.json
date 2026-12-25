@@ -18095,6 +18095,36 @@
       "drive_path": "me/ai-develop/ipandu-video/review/approved/E273_MW_SMASH_3D_S11185.mp4",
       "approved_date": "2026-12-22",
       "title": "🎆 New Year: School Bus vs Monster Truck vs Taxi vs Sports Car! Who Survives? 💥 #NewYear #Shorts"
+    },
+    {
+      "video_id": "MW_STORY_3D_S2512",
+      "series": "story3d",
+      "engine_version": "3d",
+      "seed": 2512,
+      "vehicles": [
+        "sports",
+        "police"
+      ],
+      "theme": "morning-clear-countryside",
+      "track_id": "story3d_e4_chase@morning-clear-countryside",
+      "status": "APPROVED",
+      "duration": 26.1,
+      "outcomes": [],
+      "created": "2026-12-25",
+      "render_date": "2026-12-25",
+      "render3d": true,
+      "folder": "renders/megawheel_arena/S10/E274_2026-12-25_story3d",
+      "audit": "renders/megawheel_arena/S10/E274_2026-12-25_story3d/MW_STORY_3D_S2512_audit.md",
+      "title_base": "Why Won't This Police Car Stop Chasing Him?",
+      "episode": 274,
+      "season": 10,
+      "upload_date": null,
+      "youtube_url": null,
+      "staged_at": 1798179173.8,
+      "approved_date": "2026-12-25",
+      "title": "Why Won't This Police Car Stop Chasing Him? #Shorts",
+      "drive_id": "1qCScYJTHaqYKsOnm3mW3BJphr01IDFlj",
+      "drive_path": "me/ai-develop/ipandu-video/review/approved/E274_MW_STORY_3D_S2512.mp4"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-25 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-25 06:12) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -287,6 +287,7 @@
 | 271 | `MW_DOMINO_3D_S748` | domino | APPROVED | Thu 2026-12-31 12:00 |  |
 | 272 | `MW_RACE_3D_S3831` | race25d | APPROVED | Thu 2026-12-31 16:00 |  |
 | 273 | `MW_SMASH_3D_S11185` | smash25d | APPROVED | Thu 2026-12-31 20:00 |  |
+| 274 | `MW_STORY_3D_S2512` | story3d | APPROVED | Fri 2027-01-01 12:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -3840,6 +3841,19 @@
 - **Tokoh dan hasil:** Level 1: Buster (bus) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
 - **Status:** APPROVED (approve 2026-12-22)
 - **Antrian:** QUEUED 2027-01-01T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 274 — `MW_STORY_3D_S2512`
+
+- **Judul YouTube:** Why Won't This Police Car Stop Chasing Him? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E274_2026-12-25_story3d/MW_STORY_3D_S2512.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E274_2026-12-25_story3d/MW_STORY_3D_S2512.json` · audit: `renders/megawheel_arena/S10/E274_2026-12-25_story3d/MW_STORY_3D_S2512_audit.md`
+- **Season / seri / seed:** S10 / story3d / 2512
+- **Tema / narator:** morning-clear-countryside / 
+- **Durasi:** 26.1 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Siren (police) → 
+- **Status:** APPROVED (approve 2026-12-25)
+- **Antrian:** QUEUED 2027-01-01T17:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`

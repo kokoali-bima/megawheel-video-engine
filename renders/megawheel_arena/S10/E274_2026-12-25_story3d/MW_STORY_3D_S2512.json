@@ -1,0 +1,40 @@
+{
+  "video_id": "MW_STORY_3D_S2512",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 2512,
+  "render3d": true,
+  "engine": "story_kit E4 chase + godot3d race (lab/godot3d_story)",
+  "duration": 26.1,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "countryside"
+  },
+  "theme_id": "morning-clear-countryside",
+  "title_base": "Why Won't This Police Car Stop Chasing Him?",
+  "title": "Why Won't This Police Car Stop Chasing Him? #Shorts",
+  "description": "Zippy thinks nobody is faster than him. So why won't Siren the police car stop chasing him? 🚓💨\n\n👀 The clue is there from the very first second. Did you spot it? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #PoliceCar #CarChase #FunnyCars #3DAnimation #MegaWheelArena",
+  "tags": [
+    "cartoon cars",
+    "police car",
+    "car chase",
+    "police chase",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "sports car",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E274_2026-12-25_story3d/MW_STORY_3D_S2512.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E274_2026-12-25_story3d/preview",
+  "approval_instruction": "Owner approved in chat 2026-12-25 (\"Boleh... Gaas\")",
+  "episode": 274,
+  "season": 10,
+  "approved_date": "2026-12-25"
+}

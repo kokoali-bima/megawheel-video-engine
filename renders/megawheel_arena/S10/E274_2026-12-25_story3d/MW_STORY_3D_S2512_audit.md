@@ -1,0 +1,7 @@
+# Checks MW_STORY_3D_S2512
+
+- ✅ stream: h264 1080x1920 30/1 audio=aac
+- ✅ duration: 26.1
+- ✅ story_kit check: no touching cars, no 4 s without an event
+- ✅ loudness: -14.0 LUFS
+- ✅ owner review: approved in chat 2026-12-25
