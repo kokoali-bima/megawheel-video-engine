@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-24 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-25 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -263,11 +263,11 @@
 | 254 | S09 | race25d | Titan, Rocky, Tilly, Nitro | 2026-12-19 | 2026-12-22 | 2026-12-24 | UPLOADED_SCHEDULED 2026-12-25T21:00:00Z | https://www.youtube.com/shorts/yPuj1mOY8ZQ |  |  |  |  |
 | 255 | S09 | smash25d | Hydro, Rocky, Zippy, Nitro | 2026-12-19 | 2026-12-22 | 2026-12-24 | UPLOADED_SCHEDULED 2026-12-26T01:00:00Z | https://www.youtube.com/shorts/Zs3y4MjVQ50 |  |  |  |  |
 | 256 | S09 | pendulum | Siren, Buster, Hydro | 2026-12-19 | 2026-12-22 | 2026-12-24 | UPLOADED_SCHEDULED 2026-12-26T17:00:00Z | https://www.youtube.com/shorts/DsjG0DnXdis |  |  |  |  |
-| 257 | S09 | race25d | Hydro, Grizzly, Tilly, Nitro | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 258 | S09 | smash25d | Titan, Grizzly, Tilly, Zippy | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 259 | S09 | domino | Tilly, Titan, Siren | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 260 | S09 | race25d | Hydro, Grizzly, Tilly, Zippy | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 261 | S09 | smash25d | Grizzly, Siren, Tilly, Titan | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
+| 257 | S09 | race25d | Hydro, Grizzly, Tilly, Nitro | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-26T21:00:00Z | https://www.youtube.com/shorts/BAiYXiT6c3g |  |  |  |  |
+| 258 | S09 | smash25d | Titan, Grizzly, Tilly, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-27T01:00:00Z | https://www.youtube.com/shorts/4vkEl10mEOw |  |  |  |  |
+| 259 | S09 | domino | Tilly, Titan, Siren | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-27T17:00:00Z | https://www.youtube.com/shorts/2Jxe3eoHs4s |  |  |  |  |
+| 260 | S09 | race25d | Hydro, Grizzly, Tilly, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-27T21:00:00Z | https://www.youtube.com/shorts/HD4hqG2hKg8 |  |  |  |  |
+| 261 | S09 | smash25d | Grizzly, Siren, Tilly, Titan | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-28T01:00:00Z | https://www.youtube.com/shorts/kIdDaUg2taw |  |  |  |  |
 | 262 | S09 | bumps | Zippy, Buster, Rocky | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 263 | S09 | race25d | Buster, Zippy, Tilly, Grizzly | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 264 | S09 | smash25d | Rocky, Nitro, Siren, Hydro | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |

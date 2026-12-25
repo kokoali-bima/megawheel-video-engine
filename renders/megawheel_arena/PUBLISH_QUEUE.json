@@ -2606,37 +2606,52 @@
   {
    "episode": 257,
    "video_id": "MW_RACE_3D_S3693",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-26T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Tilly vs the Oil Slick! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-25T05:00:08.955905+00:00",
+   "url": "https://www.youtube.com/shorts/BAiYXiT6c3g"
   },
   {
    "episode": 258,
    "video_id": "MW_SMASH_3D_S10131",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-27T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-25T05:00:22.191831+00:00",
+   "url": "https://www.youtube.com/shorts/4vkEl10mEOw"
   },
   {
    "episode": 259,
    "video_id": "MW_DOMINO_3D_S664",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-27T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Can Titan Survive Giant Falling Dominoes? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-25T05:00:36.326570+00:00",
+   "url": "https://www.youtube.com/shorts/2Jxe3eoHs4s"
   },
   {
    "episode": 260,
    "video_id": "MW_RACE_3D_S3699",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-27T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Tilly Meets Falling Containers! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-25T05:00:51.388503+00:00",
+   "url": "https://www.youtube.com/shorts/HD4hqG2hKg8"
   },
   {
    "episode": 261,
    "video_id": "MW_SMASH_3D_S10648",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-28T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Race Champion Titan Crashes the Smash Arena! \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-25T05:01:03.006959+00:00",
+   "url": "https://www.youtube.com/shorts/kIdDaUg2taw"
   },
   {
    "episode": 262,

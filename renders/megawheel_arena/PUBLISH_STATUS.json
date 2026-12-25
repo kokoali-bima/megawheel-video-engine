@@ -1,59 +1,47 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-24T05:03:39Z",
+  "finished_utc": "2026-12-25T05:03:49Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-24T05:03:39Z",
+ "updated_utc": "2026-12-25T05:03:49Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
-  "all_ok": true,
+  "all_ok": false,
   "roles": {
    "short": {
     "name": "CHALLENGE (12:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2027-01-01"
+    ]
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2027-01-01"
+    ]
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2027-01-01"
+    ]
    }
   }
  },
  "queue": {
-  "SCHEDULED": 260,
+  "SCHEDULED": 265,
   "DELETED": 1,
-  "QUEUED": 17
+  "QUEUED": 12
  },
  "next_uploads": [
-  {
-   "episode": 250,
-   "role": "short",
-   "publish_at_utc": "2026-12-24T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 251,
-   "role": "race",
-   "publish_at_utc": "2026-12-24T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 252,
-   "role": "smash",
-   "publish_at_utc": "2026-12-25T01:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 253,
    "role": "short",
@@ -82,7 +70,25 @@
    "episode": 257,
    "role": "race",
    "publish_at_utc": "2026-12-26T21:00:00Z",
-   "status": "QUEUED"
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 258,
+   "role": "smash",
+   "publish_at_utc": "2026-12-27T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 259,
+   "role": "short",
+   "publish_at_utc": "2026-12-27T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 260,
+   "role": "race",
+   "publish_at_utc": "2026-12-27T21:00:00Z",
+   "status": "SCHEDULED"
   }
  ]
 }

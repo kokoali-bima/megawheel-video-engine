@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-24 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-25 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -270,11 +270,11 @@
 | 254 | `MW_RACE_3D_S4035` | race25d | UPLOADED_SCHEDULED 2026-12-25T21:00:00Z | Fri 2026-12-25 16:00 | https://www.youtube.com/shorts/yPuj1mOY8ZQ |
 | 255 | `MW_SMASH_3D_S9872` | smash25d | UPLOADED_SCHEDULED 2026-12-26T01:00:00Z | Fri 2026-12-25 20:00 | https://www.youtube.com/shorts/Zs3y4MjVQ50 |
 | 256 | `MW_PENDULUM_3D_S717` | pendulum | UPLOADED_SCHEDULED 2026-12-26T17:00:00Z | Sat 2026-12-26 12:00 | https://www.youtube.com/shorts/DsjG0DnXdis |
-| 257 | `MW_RACE_3D_S3693` | race25d | APPROVED | Sat 2026-12-26 16:00 |  |
-| 258 | `MW_SMASH_3D_S10131` | smash25d | APPROVED | Sat 2026-12-26 20:00 |  |
-| 259 | `MW_DOMINO_3D_S664` | domino | APPROVED | Sun 2026-12-27 12:00 |  |
-| 260 | `MW_RACE_3D_S3699` | race25d | APPROVED | Sun 2026-12-27 16:00 |  |
-| 261 | `MW_SMASH_3D_S10648` | smash25d | APPROVED | Sun 2026-12-27 20:00 |  |
+| 257 | `MW_RACE_3D_S3693` | race25d | UPLOADED_SCHEDULED 2026-12-26T21:00:00Z | Sat 2026-12-26 16:00 | https://www.youtube.com/shorts/BAiYXiT6c3g |
+| 258 | `MW_SMASH_3D_S10131` | smash25d | UPLOADED_SCHEDULED 2026-12-27T01:00:00Z | Sat 2026-12-26 20:00 | https://www.youtube.com/shorts/4vkEl10mEOw |
+| 259 | `MW_DOMINO_3D_S664` | domino | UPLOADED_SCHEDULED 2026-12-27T17:00:00Z | Sun 2026-12-27 12:00 | https://www.youtube.com/shorts/2Jxe3eoHs4s |
+| 260 | `MW_RACE_3D_S3699` | race25d | UPLOADED_SCHEDULED 2026-12-27T21:00:00Z | Sun 2026-12-27 16:00 | https://www.youtube.com/shorts/HD4hqG2hKg8 |
+| 261 | `MW_SMASH_3D_S10648` | smash25d | UPLOADED_SCHEDULED 2026-12-28T01:00:00Z | Sun 2026-12-27 20:00 | https://www.youtube.com/shorts/kIdDaUg2taw |
 | 262 | `MW_BUMPS_3D_S3269` | bumps | APPROVED | Mon 2026-12-28 12:00 |  |
 | 263 | `MW_RACE_3D_S3686` | race25d | APPROVED | Mon 2026-12-28 16:00 |  |
 | 264 | `MW_SMASH_3D_S9873` | smash25d | APPROVED | Mon 2026-12-28 20:00 |  |
@@ -3630,9 +3630,9 @@
 - **Tema / narator:** sunset-rain-mountains / 
 - **Durasi:** 34.4 s
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2; Level 2: Grizzly (monster2) → p3+meteor; Level 3 (juara): Tilly (taxi) → p4+oil+dodge; Level 4: Nitro (f1) → win
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-26T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-26T21:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-26T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/BAiYXiT6c3g
 
 ## Ep. 258 — `MW_SMASH_3D_S10131`
 
@@ -3643,9 +3643,9 @@
 - **Tema / narator:** sunset-rain-mountains / 
 - **Durasi:** 33.87 s
 - **Tokoh dan hasil:** Level 1: Titan (bigrig) → win; Level 2: Grizzly (monster2) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-27T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-27T01:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-27T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/4vkEl10mEOw
 
 ## Ep. 259 — `MW_DOMINO_3D_S664`
 
@@ -3656,9 +3656,9 @@
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 48.72 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → chop@obs0; Level 2: Titan (bigrig) → chop@obs1; Level 3 (juara): Siren (police) → win
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-27T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-27T17:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-27T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/2Jxe3eoHs4s
 
 ## Ep. 260 — `MW_RACE_3D_S3699`
 
@@ -3669,9 +3669,9 @@
 - **Tema / narator:** sunset-rain-countryside / 
 - **Durasi:** 34.33 s
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2; Level 2: Grizzly (monster2) → win; Level 3 (juara): Tilly (taxi) → p3+container; Level 4: Zippy (sports) → p4+ufo+dodge
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-27T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-27T21:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-27T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/HD4hqG2hKg8
 
 ## Ep. 261 — `MW_SMASH_3D_S10648`
 
@@ -3682,9 +3682,9 @@
 - **Tema / narator:** night-clear-city / 
 - **Durasi:** 34.91 s
 - **Tokoh dan hasil:** Level 1: Grizzly (monster2) → p4+wreck; Level 2: Siren (police) → p3+wreck; Level 3 (juara): Tilly (taxi) → win; Level 4: Titan (bigrig) → p2+wreck
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-28T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-28T01:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-28T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/kIdDaUg2taw
 
 ## Ep. 262 — `MW_BUMPS_3D_S3269`
 
