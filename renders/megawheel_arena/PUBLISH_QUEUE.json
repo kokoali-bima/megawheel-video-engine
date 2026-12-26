@@ -2656,37 +2656,52 @@
   {
    "episode": 262,
    "video_id": "MW_BUMPS_3D_S3269",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-28T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Zippy vs Giant Speed Bumps! Who Makes It? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-26T05:00:09.178187+00:00",
+   "url": "https://www.youtube.com/shorts/uSby8d6bqMk"
   },
   {
    "episode": 263,
    "video_id": "MW_RACE_3D_S3686",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-28T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Buster Survive the Meteors? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-26T05:00:26.583313+00:00",
+   "url": "https://www.youtube.com/shorts/i1NURCPY-NI"
   },
   {
    "episode": 264,
    "video_id": "MW_SMASH_3D_S9873",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-29T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Monster Truck vs Race Car vs Police Car vs Fire Truck! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-26T05:00:38.373764+00:00",
+   "url": "https://www.youtube.com/shorts/Ye4HkeJPd_Y"
   },
   {
    "episode": 265,
    "video_id": "MW_SPLASH_3D_S3281",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-29T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: The Splash Zone: Can Nitro Make It? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-26T05:00:52.281085+00:00",
+   "url": "https://www.youtube.com/shorts/sjbOJuXTz2c"
   },
   {
    "episode": 266,
    "video_id": "MW_RACE_3D_S3818",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-29T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Rocky Survive the Wall? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-26T05:01:08.966550+00:00",
+   "url": "https://www.youtube.com/shorts/WL7YWExejH4"
   },
   {
    "episode": 267,

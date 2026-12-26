@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SPLASH_3D_S3281",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-29T17:00:00Z",
   "series": "splash",
   "seed": 3281,
   "render3d": true,
@@ -38,5 +38,7 @@
   "approval_instruction": "Waiting for the owner's review in chat (owner 2026-11-04: review first, approve, then upload)",
   "episode": 265,
   "season": 9,
-  "approved_date": "2026-12-22"
+  "approved_date": "2026-12-22",
+  "youtube_url": "https://www.youtube.com/shorts/sjbOJuXTz2c",
+  "upload_date": "2026-12-26"
 }

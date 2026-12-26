@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-25T05:03:49Z",
+  "finished_utc": "2026-12-26T05:03:34Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-25T06:12:58Z",
+ "updated_utc": "2026-12-26T05:03:34Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -12,52 +12,38 @@
   "roles": {
    "short": {
     "name": "CHALLENGE (12:00 ET)",
-    "ok": true,
-    "covered_days": 7,
-    "missing_days": []
+    "ok": false,
+    "covered_days": 6,
+    "missing_days": [
+     "2027-01-02"
+    ]
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
     "ok": false,
-    "covered_days": 6,
+    "covered_days": 5,
     "missing_days": [
-     "2027-01-01"
+     "2027-01-01",
+     "2027-01-02"
     ]
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
     "ok": false,
-    "covered_days": 6,
+    "covered_days": 5,
     "missing_days": [
-     "2027-01-01"
+     "2027-01-01",
+     "2027-01-02"
     ]
    }
   }
  },
  "queue": {
-  "SCHEDULED": 265,
+  "SCHEDULED": 270,
   "DELETED": 1,
-  "QUEUED": 13
+  "QUEUED": 8
  },
  "next_uploads": [
-  {
-   "episode": 253,
-   "role": "short",
-   "publish_at_utc": "2026-12-25T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 254,
-   "role": "race",
-   "publish_at_utc": "2026-12-25T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 255,
-   "role": "smash",
-   "publish_at_utc": "2026-12-26T01:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 256,
    "role": "short",
@@ -86,6 +72,24 @@
    "episode": 260,
    "role": "race",
    "publish_at_utc": "2026-12-27T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 261,
+   "role": "smash",
+   "publish_at_utc": "2026-12-28T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 262,
+   "role": "short",
+   "publish_at_utc": "2026-12-28T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 263,
+   "role": "race",
+   "publish_at_utc": "2026-12-28T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]

@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-25 06:12). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-26 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -268,11 +268,11 @@
 | 259 | S09 | domino | Tilly, Titan, Siren | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-27T17:00:00Z | https://www.youtube.com/shorts/2Jxe3eoHs4s |  |  |  |  |
 | 260 | S09 | race25d | Hydro, Grizzly, Tilly, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-27T21:00:00Z | https://www.youtube.com/shorts/HD4hqG2hKg8 |  |  |  |  |
 | 261 | S09 | smash25d | Grizzly, Siren, Tilly, Titan | 2026-12-19 | 2026-12-22 | 2026-12-25 | UPLOADED_SCHEDULED 2026-12-28T01:00:00Z | https://www.youtube.com/shorts/kIdDaUg2taw |  |  |  |  |
-| 262 | S09 | bumps | Zippy, Buster, Rocky | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 263 | S09 | race25d | Buster, Zippy, Tilly, Grizzly | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 264 | S09 | smash25d | Rocky, Nitro, Siren, Hydro | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 265 | S09 | splash | Nitro, Sprinkles, Buster | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 266 | S09 | race25d | Titan, Siren, Zippy, Rocky | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
+| 262 | S09 | bumps | Zippy, Buster, Rocky | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-28T17:00:00Z | https://www.youtube.com/shorts/uSby8d6bqMk |  |  |  |  |
+| 263 | S09 | race25d | Buster, Zippy, Tilly, Grizzly | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-28T21:00:00Z | https://www.youtube.com/shorts/i1NURCPY-NI |  |  |  |  |
+| 264 | S09 | smash25d | Rocky, Nitro, Siren, Hydro | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T01:00:00Z | https://www.youtube.com/shorts/Ye4HkeJPd_Y |  |  |  |  |
+| 265 | S09 | splash | Nitro, Sprinkles, Buster | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T17:00:00Z | https://www.youtube.com/shorts/sjbOJuXTz2c |  |  |  |  |
+| 266 | S09 | race25d | Titan, Siren, Zippy, Rocky | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T21:00:00Z | https://www.youtube.com/shorts/WL7YWExejH4 |  |  |  |  |
 | 267 | S09 | smash25d | Buster, Zippy, Siren, Rocky | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 268 | S09 | pendulum | Tilly, Titan, Sprinkles | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 269 | S09 | race25d | Buster, Rocky, Siren, Nitro | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
