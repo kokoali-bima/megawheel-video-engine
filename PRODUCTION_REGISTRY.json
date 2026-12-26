@@ -18107,7 +18107,7 @@
       ],
       "theme": "morning-clear-countryside",
       "track_id": "story3d_e4_chase@morning-clear-countryside",
-      "status": "APPROVED",
+      "status": "UPLOADED_SCHEDULED 2026-12-26T19:00:00Z",
       "duration": 26.1,
       "outcomes": [],
       "created": "2026-12-25",
@@ -18118,13 +18118,15 @@
       "title_base": "Why Won't This Police Car Stop Chasing Him?",
       "episode": 274,
       "season": 10,
-      "upload_date": null,
-      "youtube_url": null,
+      "upload_date": "2026-12-26",
+      "youtube_url": "https://www.youtube.com/shorts/985stcV0PZc",
       "staged_at": 1798179173.8,
       "approved_date": "2026-12-25",
       "title": "Why Won't This Police Car Stop Chasing Him? #Shorts",
       "drive_id": "1qCScYJTHaqYKsOnm3mW3BJphr01IDFlj",
-      "drive_path": "me/ai-develop/ipandu-video/review/approved/E274_MW_STORY_3D_S2512.mp4"
+      "drive_path": "me/ai-develop/ipandu-video/archive/S10/E274_MW_STORY_3D_S2512.mp4",
+      "pin_slot_et": "2026-12-26T14:00",
+      "note": "extra 4th Short of the day, owner 2026-12-26 'Percepat, jadi ke-4'"
     }
   ]
 }

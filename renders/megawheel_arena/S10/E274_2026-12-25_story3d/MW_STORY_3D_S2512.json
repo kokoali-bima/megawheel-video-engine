@@ -1,6 +1,6 @@
 {
   "video_id": "MW_STORY_3D_S2512",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2026-12-26T19:00:00Z",
   "series": "story3d",
   "seed": 2512,
   "render3d": true,
@@ -36,5 +36,7 @@
   "approval_instruction": "Owner approved in chat 2026-12-25 (\"Boleh... Gaas\")",
   "episode": 274,
   "season": 10,
-  "approved_date": "2026-12-25"
+  "approved_date": "2026-12-25",
+  "youtube_url": "https://www.youtube.com/shorts/985stcV0PZc",
+  "upload_date": "2026-12-26"
 }
