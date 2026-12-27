@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-27 02:03). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-27 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -273,11 +273,11 @@
 | 264 | S09 | smash25d | Rocky, Nitro, Siren, Hydro | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T01:00:00Z | https://www.youtube.com/shorts/Ye4HkeJPd_Y |  |  |  |  |
 | 265 | S09 | splash | Nitro, Sprinkles, Buster | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T17:00:00Z | https://www.youtube.com/shorts/sjbOJuXTz2c |  |  |  |  |
 | 266 | S09 | race25d | Titan, Siren, Zippy, Rocky | 2026-12-19 | 2026-12-22 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-29T21:00:00Z | https://www.youtube.com/shorts/WL7YWExejH4 |  |  |  |  |
-| 267 | S09 | smash25d | Buster, Zippy, Siren, Rocky | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 268 | S09 | pendulum | Tilly, Titan, Sprinkles | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 269 | S09 | race25d | Buster, Rocky, Siren, Nitro | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 270 | S09 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 271 | S10 | domino | Siren, Hydro, Zippy | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
+| 267 | S09 | smash25d | Buster, Zippy, Siren, Rocky | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-30T01:00:00Z | https://www.youtube.com/shorts/0c5hM4kt6Wo |  |  |  |  |
+| 268 | S09 | pendulum | Tilly, Titan, Sprinkles | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-30T17:00:00Z | https://www.youtube.com/shorts/dIcaHiFk-Ak |  |  |  |  |
+| 269 | S09 | race25d | Buster, Rocky, Siren, Nitro | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-30T21:00:00Z | https://www.youtube.com/shorts/b2c5aeRqJ_k |  |  |  |  |
+| 270 | S09 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-31T01:00:00Z | https://www.youtube.com/shorts/AakzAI_aW5o |  |  |  |  |
+| 271 | S10 | domino | Siren, Hydro, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-31T17:00:00Z | https://www.youtube.com/shorts/tmKwd8OikfY |  |  |  |  |
 | 272 | S10 | race25d | Hydro, Rocky, Nitro, Siren | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 273 | S10 | smash25d | Buster, Rocky, Tilly, Zippy | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
 | 274 | S10 | story3d | Zippy, Siren | 2026-12-25 | 2026-12-25 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-26T19:00:00Z | https://www.youtube.com/shorts/985stcV0PZc |  |  |  | extra 4th Short of the day, owner 2026-12-26 'Percepat, jadi ke-4' |

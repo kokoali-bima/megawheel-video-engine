@@ -2716,37 +2716,52 @@
   {
    "episode": 267,
    "video_id": "MW_SMASH_3D_S10153",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-30T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Guest Star Rocky Joins the Smash Arena! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:00:08.323552+00:00",
+   "url": "https://www.youtube.com/shorts/0c5hM4kt6Wo"
   },
   {
    "episode": 268,
    "video_id": "MW_PENDULUM_3D_S813",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-30T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Can Tilly the Taxi Survive A Giant Swinging Wrecking Ball? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:00:28.234682+00:00",
+   "url": "https://www.youtube.com/shorts/dIcaHiFk-Ak"
   },
   {
    "episode": 269,
    "video_id": "MW_RACE_3D_S3768",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-30T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Rocky Meets Falling Containers! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:00:46.812860+00:00",
+   "url": "https://www.youtube.com/shorts/b2c5aeRqJ_k"
   },
   {
    "episode": 270,
    "video_id": "MW_SMASH_3D_S10047",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-31T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Fire Truck vs Monster Truck vs Race Car vs Police Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:01:01.433651+00:00",
+   "url": "https://www.youtube.com/shorts/AakzAI_aW5o"
   },
   {
    "episode": 271,
    "video_id": "MW_DOMINO_3D_S748",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-31T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Will Siren Make It Past Giant Falling Dominoes? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:01:17.964893+00:00",
+   "url": "https://www.youtube.com/shorts/tmKwd8OikfY"
   },
   {
    "episode": 272,
