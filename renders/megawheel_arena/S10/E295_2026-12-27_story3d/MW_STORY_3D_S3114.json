@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3114",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3114,
+  "render3d": true,
+  "engine": "story_kit J14 + godot3d race (lab/godot3d_story)",
+  "duration": 21.43,
+  "theme": {
+    "time": "sunset",
+    "weather": "clear",
+    "location": "mountains"
+  },
+  "theme_id": "sunset-clear-mountains",
+  "title_base": "Whoever Wears This Crown Gets Crushed",
+  "title": "Whoever Wears This Crown Gets Crushed #Shorts",
+  "description": "Everybody wants the golden crown. Everybody who wears it gets crushed. 👑\n\n👀 Who is the real king? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "cursed crown",
+    "hydraulic press",
+    "duck",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E295_2026-12-27_story3d/MW_STORY_3D_S3114.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E295_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 295,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

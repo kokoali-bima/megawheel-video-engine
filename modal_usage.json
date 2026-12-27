@@ -6366,6 +6366,116 @@
    "gpu_seconds": 111.9,
    "wall_seconds": 141.6,
    "cost_usd": 0.0286
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 370.4,
+   "wall_seconds": 402.1,
+   "cost_usd": 0.0946
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 5,
+   "gpu_seconds": 76.6,
+   "wall_seconds": 111.4,
+   "cost_usd": 0.0196
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 409.5,
+   "wall_seconds": 441.4,
+   "cost_usd": 0.1046
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 10,
+   "gpu_seconds": 144.1,
+   "wall_seconds": 173.6,
+   "cost_usd": 0.0368
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 421.8,
+   "wall_seconds": 454.3,
+   "cost_usd": 0.1077
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 8,
+   "gpu_seconds": 159.2,
+   "wall_seconds": 188.9,
+   "cost_usd": 0.0406
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 40.8,
+   "wall_seconds": 73.4,
+   "cost_usd": 0.0104
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 4,
+   "gpu_seconds": 98.7,
+   "wall_seconds": 126.7,
+   "cost_usd": 0.0252
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 5,
+   "gpu_seconds": 72.7,
+   "wall_seconds": 106.8,
+   "cost_usd": 0.0186
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 51.3,
+   "wall_seconds": 78.9,
+   "cost_usd": 0.0131
+  },
+  {
+   "date": "2026-12-26",
+   "note": "story week Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 39.8,
+   "wall_seconds": 66.2,
+   "cost_usd": 0.0102
   }
  ]
 }

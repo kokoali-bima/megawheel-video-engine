@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3105",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3105,
+  "render3d": true,
+  "engine": "story_kit J05 + godot3d race (lab/godot3d_story)",
+  "duration": 20.6,
+  "theme": {
+    "time": "noon",
+    "weather": "clear",
+    "location": "beach"
+  },
+  "theme_id": "noon-clear-beach",
+  "title_base": "Can A School Bus Outrun This Rock?",
+  "title": "Can A School Bus Outrun This Rock? #Shorts",
+  "description": "A giant rock is rolling straight at Buster the school bus. Look closely at it. 🪨\n\n👀 Did you see the twist coming? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "school bus",
+    "giant boulder",
+    "disaster",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E281_2026-12-27_story3d/MW_STORY_3D_S3105.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E281_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 281,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

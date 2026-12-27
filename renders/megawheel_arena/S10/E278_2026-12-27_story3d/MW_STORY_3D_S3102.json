@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3102",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3102,
+  "render3d": true,
+  "engine": "story_kit J02 + godot3d race (lab/godot3d_story)",
+  "duration": 21.0,
+  "theme": {
+    "time": "noon",
+    "weather": "clear",
+    "location": "city"
+  },
+  "theme_id": "noon-clear-city",
+  "title_base": "This Box Is Not A Box",
+  "title": "This Box Is Not A Box #Shorts",
+  "description": "Zippy has the perfect disguise: a cardboard box. Siren the police car is not so sure. 📦\n\n👀 When did you spot the second box? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "stealth",
+    "hide and sneak",
+    "police car",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E278_2026-12-27_story3d/MW_STORY_3D_S3102.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E278_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 278,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

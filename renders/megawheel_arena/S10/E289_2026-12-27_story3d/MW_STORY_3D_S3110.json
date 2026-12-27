@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3110",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3110,
+  "render3d": true,
+  "engine": "story_kit J10 + godot3d race (lab/godot3d_story)",
+  "duration": 21.6,
+  "theme": {
+    "time": "night",
+    "weather": "clear",
+    "location": "desert"
+  },
+  "theme_id": "night-clear-desert",
+  "title_base": "Why Did The UFO Take This Car?",
+  "title": "Why Did The UFO Take This Car? #Shorts",
+  "description": "A UFO takes Zippy, and gives him back... a little different. 🛸\n\n👀 What did the UFO do to him? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "ufo",
+    "alien",
+    "tiny car",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E289_2026-12-27_story3d/MW_STORY_3D_S3110.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E289_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 289,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

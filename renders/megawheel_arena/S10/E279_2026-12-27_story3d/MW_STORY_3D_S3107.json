@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3107",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3107,
+  "render3d": true,
+  "engine": "story_kit J07 + godot3d race (lab/godot3d_story)",
+  "duration": 23.7,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "mountains"
+  },
+  "theme_id": "morning-clear-mountains",
+  "title_base": "Why Is This Monster Truck So Slow?",
+  "title": "Why Is This Monster Truck So Slow? #Shorts",
+  "description": "The toughest truck in town is driving like a snail. There is a good reason. 🥚\n\n👀 Did you guess what he was hiding? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "monster truck",
+    "egg",
+    "wholesome",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E279_2026-12-27_story3d/MW_STORY_3D_S3107.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E279_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 279,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

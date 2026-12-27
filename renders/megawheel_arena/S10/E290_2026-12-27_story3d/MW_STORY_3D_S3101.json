@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3101",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3101,
+  "render3d": true,
+  "engine": "story_kit J01 + godot3d race (lab/godot3d_story)",
+  "duration": 18.8,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "countryside"
+  },
+  "theme_id": "morning-clear-countryside",
+  "title_base": "Why Did Every Car Stop Here?",
+  "title": "Why Did Every Car Stop Here? #Shorts",
+  "description": "Every car is honking, but Buster the bus will not move. The reason is very small. 🦆\n\n👀 Would you have waited too? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "ducklings",
+    "wholesome",
+    "school bus",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E290_2026-12-27_story3d/MW_STORY_3D_S3101.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E290_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 290,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}

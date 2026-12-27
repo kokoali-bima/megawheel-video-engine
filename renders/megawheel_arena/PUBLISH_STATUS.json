@@ -4,71 +4,38 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-26T13:19:34Z",
+ "updated_utc": "2026-12-27T02:03:59Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
-  "all_ok": false,
+  "all_ok": true,
   "roles": {
    "short": {
     "name": "CHALLENGE (12:00 ET)",
-    "ok": false,
-    "covered_days": 5,
-    "missing_days": [
-     "2027-01-01",
-     "2027-01-02"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "race": {
     "name": "RACE race25d (16:00 ET)",
-    "ok": false,
-    "covered_days": 5,
-    "missing_days": [
-     "2027-01-01",
-     "2027-01-02"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    },
    "smash": {
     "name": "SMASH smash25d (20:00 ET)",
-    "ok": false,
-    "covered_days": 5,
-    "missing_days": [
-     "2027-01-01",
-     "2027-01-02"
-    ]
+    "ok": true,
+    "covered_days": 7,
+    "missing_days": []
    }
   }
  },
  "queue": {
-  "SCHEDULED": 270,
+  "SCHEDULED": 271,
   "DELETED": 1,
-  "QUEUED": 8
+  "QUEUED": 28
  },
  "next_uploads": [
-  {
-   "episode": 256,
-   "role": "short",
-   "publish_at_utc": "2026-12-26T17:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 274,
-   "role": "short",
-   "publish_at_utc": "2026-12-26T19:00:00Z",
-   "status": "QUEUED"
-  },
-  {
-   "episode": 257,
-   "role": "race",
-   "publish_at_utc": "2026-12-26T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 258,
-   "role": "smash",
-   "publish_at_utc": "2026-12-27T01:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 259,
    "role": "short",
@@ -91,6 +58,30 @@
    "episode": 262,
    "role": "short",
    "publish_at_utc": "2026-12-28T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 263,
+   "role": "race",
+   "publish_at_utc": "2026-12-28T21:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 264,
+   "role": "smash",
+   "publish_at_utc": "2026-12-29T01:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 265,
+   "role": "short",
+   "publish_at_utc": "2026-12-29T17:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 266,
+   "role": "race",
+   "publish_at_utc": "2026-12-29T21:00:00Z",
    "status": "SCHEDULED"
   }
  ]

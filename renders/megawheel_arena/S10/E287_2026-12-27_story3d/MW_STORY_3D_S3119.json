@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3119",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3119,
+  "render3d": true,
+  "engine": "story_kit J19 + godot3d race (lab/godot3d_story)",
+  "duration": 20.63,
+  "theme": {
+    "time": "noon",
+    "weather": "clear",
+    "location": "countryside"
+  },
+  "theme_id": "noon-clear-countryside",
+  "title_base": "One Of These 3 Gifts Is A Trap",
+  "title": "One Of These 3 Gifts Is A Trap #Shorts",
+  "description": "Three gifts. One of them is a trap. Pick your number before they open. 🎁\n\n👀 Which one did you pick? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "pick a box",
+    "game show",
+    "gift",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC/royalty-free and synthesized sound effects, music made with Google Lyria), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E287_2026-12-27_story3d/MW_STORY_3D_S3119.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E287_2026-12-27_story3d/preview",
+  "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
+  "episode": 287,
+  "season": 10,
+  "approved_date": "2026-12-27"
+}
