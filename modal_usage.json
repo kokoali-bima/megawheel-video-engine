@@ -6476,6 +6476,86 @@
    "gpu_seconds": 39.8,
    "wall_seconds": 66.2,
    "cost_usd": 0.0102
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 297.9,
+   "wall_seconds": 331.4,
+   "cost_usd": 0.076
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 2,
+   "gpu_seconds": 49.2,
+   "wall_seconds": 76.7,
+   "cost_usd": 0.0126
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 371.7,
+   "wall_seconds": 402.0,
+   "cost_usd": 0.0949
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 5,
+   "gpu_seconds": 77.4,
+   "wall_seconds": 105.4,
+   "cost_usd": 0.0198
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 60,
+   "gpu_seconds": 310.2,
+   "wall_seconds": 351.2,
+   "cost_usd": 0.0792
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 4,
+   "gpu_seconds": 60.6,
+   "wall_seconds": 89.4,
+   "cost_usd": 0.0155
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 28,
+   "gpu_seconds": 179.1,
+   "wall_seconds": 209.6,
+   "cost_usd": 0.0457
+  },
+  {
+   "date": "2026-12-27",
+   "note": "story week 8-14 Jan 2027 r2",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 50.3,
+   "wall_seconds": 79.8,
+   "cost_usd": 0.0129
   }
  ]
 }
