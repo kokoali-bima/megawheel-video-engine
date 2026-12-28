@@ -2766,37 +2766,52 @@
   {
    "episode": 272,
    "video_id": "MW_RACE_3D_S3831",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2026-12-31T21:00:00Z",
-   "role": "race"
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Siren Survive the Ice Dragon? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-28T05:00:09.557821+00:00",
+   "url": "https://www.youtube.com/shorts/6Ny_-AuAhIs"
   },
   {
    "episode": 273,
    "video_id": "MW_SMASH_3D_S11185",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-01T01:00:00Z",
-   "role": "smash"
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: School Bus vs Monster Truck vs Taxi vs Sports Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-28T05:00:23.780113+00:00",
+   "url": "https://www.youtube.com/shorts/t_72lbe4jbk"
   },
   {
    "episode": 275,
    "video_id": "MW_STORY_3D_S3106",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-01T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "What's Ticking Inside This Gift? #Shorts",
+   "upload_started": "2026-12-28T05:00:37.718162+00:00",
+   "url": "https://www.youtube.com/shorts/1OmQWTplmWI"
   },
   {
    "episode": 276,
    "video_id": "MW_STORY_3D_S3120",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-01T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Wait... Who Is Driving This Car? #Shorts",
+   "upload_started": "2026-12-28T05:00:52.477107+00:00",
+   "url": "https://www.youtube.com/shorts/pfJAgRL51hM"
   },
   {
    "episode": 277,
    "video_id": "MW_STORY_3D_S3103",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-02T01:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Something Is Following The Taxi #Shorts",
+   "upload_started": "2026-12-28T05:01:06.694706+00:00",
+   "url": "https://www.youtube.com/shorts/RKgIS4V2JHw"
   },
   {
    "episode": 278,

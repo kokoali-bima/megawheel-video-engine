@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-27 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-28 05:01). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -278,12 +278,12 @@
 | 269 | S09 | race25d | Buster, Rocky, Siren, Nitro | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-30T21:00:00Z | https://www.youtube.com/shorts/b2c5aeRqJ_k |  |  |  |  |
 | 270 | S09 | smash25d | Hydro, Grizzly, Nitro, Siren | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-31T01:00:00Z | https://www.youtube.com/shorts/AakzAI_aW5o |  |  |  |  |
 | 271 | S10 | domino | Siren, Hydro, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-27 | UPLOADED_SCHEDULED 2026-12-31T17:00:00Z | https://www.youtube.com/shorts/tmKwd8OikfY |  |  |  |  |
-| 272 | S10 | race25d | Hydro, Rocky, Nitro, Siren | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
-| 273 | S10 | smash25d | Buster, Rocky, Tilly, Zippy | 2026-12-19 | 2026-12-22 |  | APPROVED |  |  |  |  |  |
+| 272 | S10 | race25d | Hydro, Rocky, Nitro, Siren | 2026-12-19 | 2026-12-22 | 2026-12-28 | UPLOADED_SCHEDULED 2026-12-31T21:00:00Z | https://www.youtube.com/shorts/6Ny_-AuAhIs |  |  |  |  |
+| 273 | S10 | smash25d | Buster, Rocky, Tilly, Zippy | 2026-12-19 | 2026-12-22 | 2026-12-28 | UPLOADED_SCHEDULED 2027-01-01T01:00:00Z | https://www.youtube.com/shorts/t_72lbe4jbk |  |  |  |  |
 | 274 | S10 | story3d | Zippy, Siren | 2026-12-25 | 2026-12-25 | 2026-12-26 | UPLOADED_SCHEDULED 2026-12-26T19:00:00Z | https://www.youtube.com/shorts/985stcV0PZc |  |  |  | extra 4th Short of the day, owner 2026-12-26 'Percepat, jadi ke-4' |
-| 275 | S10 | story3d | Tilly, Siren, Zippy, Buster | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
-| 276 | S10 | story3d | Zippy, Tilly, Siren, Buster | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
-| 277 | S10 | story3d | Tilly, Sprinkles, Rocky | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
+| 275 | S10 | story3d | Tilly, Siren, Zippy, Buster | 2026-12-27 | 2026-12-27 | 2026-12-28 | UPLOADED_SCHEDULED 2027-01-01T17:00:00Z | https://www.youtube.com/shorts/1OmQWTplmWI |  |  |  |  |
+| 276 | S10 | story3d | Zippy, Tilly, Siren, Buster | 2026-12-27 | 2026-12-27 | 2026-12-28 | UPLOADED_SCHEDULED 2027-01-01T21:00:00Z | https://www.youtube.com/shorts/pfJAgRL51hM |  |  |  |  |
+| 277 | S10 | story3d | Tilly, Sprinkles, Rocky | 2026-12-27 | 2026-12-27 | 2026-12-28 | UPLOADED_SCHEDULED 2027-01-02T01:00:00Z | https://www.youtube.com/shorts/RKgIS4V2JHw |  |  |  |  |
 | 278 | S10 | story3d | Zippy, Siren | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
 | 279 | S10 | story3d | Rocky, Zippy | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
 | 280 | S10 | story3d | Nitro, Sprinkles | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |

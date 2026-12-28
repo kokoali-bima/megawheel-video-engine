@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-27 05:04) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-28 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -285,12 +285,12 @@
 | 269 | `MW_RACE_3D_S3768` | race25d | UPLOADED_SCHEDULED 2026-12-30T21:00:00Z | Wed 2026-12-30 16:00 | https://www.youtube.com/shorts/b2c5aeRqJ_k |
 | 270 | `MW_SMASH_3D_S10047` | smash25d | UPLOADED_SCHEDULED 2026-12-31T01:00:00Z | Wed 2026-12-30 20:00 | https://www.youtube.com/shorts/AakzAI_aW5o |
 | 271 | `MW_DOMINO_3D_S748` | domino | UPLOADED_SCHEDULED 2026-12-31T17:00:00Z | Thu 2026-12-31 12:00 | https://www.youtube.com/shorts/tmKwd8OikfY |
-| 272 | `MW_RACE_3D_S3831` | race25d | APPROVED | Thu 2026-12-31 16:00 |  |
-| 273 | `MW_SMASH_3D_S11185` | smash25d | APPROVED | Thu 2026-12-31 20:00 |  |
+| 272 | `MW_RACE_3D_S3831` | race25d | UPLOADED_SCHEDULED 2026-12-31T21:00:00Z | Thu 2026-12-31 16:00 | https://www.youtube.com/shorts/6Ny_-AuAhIs |
+| 273 | `MW_SMASH_3D_S11185` | smash25d | UPLOADED_SCHEDULED 2027-01-01T01:00:00Z | Thu 2026-12-31 20:00 | https://www.youtube.com/shorts/t_72lbe4jbk |
 | 274 | `MW_STORY_3D_S2512` | story3d | UPLOADED_SCHEDULED 2026-12-26T19:00:00Z | Sat 2026-12-26 14:00 | https://www.youtube.com/shorts/985stcV0PZc |
-| 275 | `MW_STORY_3D_S3106` | story3d | APPROVED | Fri 2027-01-01 12:00 |  |
-| 276 | `MW_STORY_3D_S3120` | story3d | APPROVED | Fri 2027-01-01 16:00 |  |
-| 277 | `MW_STORY_3D_S3103` | story3d | APPROVED | Fri 2027-01-01 20:00 |  |
+| 275 | `MW_STORY_3D_S3106` | story3d | UPLOADED_SCHEDULED 2027-01-01T17:00:00Z | Fri 2027-01-01 12:00 | https://www.youtube.com/shorts/1OmQWTplmWI |
+| 276 | `MW_STORY_3D_S3120` | story3d | UPLOADED_SCHEDULED 2027-01-01T21:00:00Z | Fri 2027-01-01 16:00 | https://www.youtube.com/shorts/pfJAgRL51hM |
+| 277 | `MW_STORY_3D_S3103` | story3d | UPLOADED_SCHEDULED 2027-01-02T01:00:00Z | Fri 2027-01-01 20:00 | https://www.youtube.com/shorts/RKgIS4V2JHw |
 | 278 | `MW_STORY_3D_S3102` | story3d | APPROVED | Sat 2027-01-02 12:00 |  |
 | 279 | `MW_STORY_3D_S3107` | story3d | APPROVED | Sat 2027-01-02 16:00 |  |
 | 280 | `MW_STORY_3D_S3112` | story3d | APPROVED | Sat 2027-01-02 20:00 |  |
@@ -3847,9 +3847,9 @@
 - **Tema / narator:** night-snow-city / 
 - **Durasi:** 33.47 s
 - **Tokoh dan hasil:** Level 1: Hydro (firetruck) → p2+dodge; Level 2: Rocky (monster) → p4+ufo; Level 3 (juara): Nitro (f1) → win; Level 4: Siren (police) → p3+dragon_ice
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2026-12-31T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2026-12-31T21:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2026-12-31T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/6Ny_-AuAhIs
 
 ## Ep. 273 — `MW_SMASH_3D_S11185`
 
@@ -3860,9 +3860,9 @@
 - **Tema / narator:** sunset-snow-countryside / 
 - **Durasi:** 36.07 s
 - **Tokoh dan hasil:** Level 1: Buster (bus) → win; Level 2: Rocky (monster) → p4+wreck; Level 3 (juara): Tilly (taxi) → p3+wreck; Level 4: Zippy (sports) → p2+wreck
-- **Status:** APPROVED (approve 2026-12-22)
-- **Antrian:** QUEUED 2027-01-01T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-01T01:00:00Z (approve 2026-12-22)
+- **Antrian:** SCHEDULED 2027-01-01T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/t_72lbe4jbk
 
 ## Ep. 274 — `MW_STORY_3D_S2512`
 
@@ -3886,9 +3886,9 @@
 - **Tema / narator:** noon-clear-city / 
 - **Durasi:** 22.3 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Siren (police) → ; Level 3 (juara): Zippy (sports) → ; Level 4: Buster (bus) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-01T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-01T17:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-01T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/1OmQWTplmWI
 
 ## Ep. 276 — `MW_STORY_3D_S3120`
 
@@ -3899,9 +3899,9 @@
 - **Tema / narator:** sunset-clear-beach / 
 - **Durasi:** 20.63 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Tilly (taxi) → ; Level 3 (juara): Siren (police) → ; Level 4: Buster (bus) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-01T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-01T21:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-01T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/pfJAgRL51hM
 
 ## Ep. 277 — `MW_STORY_3D_S3103`
 
@@ -3912,9 +3912,9 @@
 - **Tema / narator:** night-clear-countryside / 
 - **Durasi:** 20.6 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Sprinkles (icecream) → ; Level 3 (juara): Rocky (monster) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-02T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-02T01:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-02T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/RKgIS4V2JHw
 
 ## Ep. 278 — `MW_STORY_3D_S3102`
 

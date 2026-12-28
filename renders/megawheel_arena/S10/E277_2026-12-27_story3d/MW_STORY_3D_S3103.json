@@ -1,6 +1,6 @@
 {
   "video_id": "MW_STORY_3D_S3103",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2027-01-02T01:00:00Z",
   "series": "story3d",
   "seed": 3103,
   "render3d": true,
@@ -35,5 +35,7 @@
   "approval_instruction": "Owner approved in chat: gas, jadwalkan 1-7 januari (2026-12-27)",
   "episode": 277,
   "season": 10,
-  "approved_date": "2026-12-27"
+  "approved_date": "2026-12-27",
+  "youtube_url": "https://www.youtube.com/shorts/RKgIS4V2JHw",
+  "upload_date": "2026-12-28"
 }

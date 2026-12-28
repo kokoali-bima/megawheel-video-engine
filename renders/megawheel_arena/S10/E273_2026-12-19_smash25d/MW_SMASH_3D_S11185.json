@@ -1,6 +1,6 @@
 {
   "video_id": "MW_SMASH_3D_S11185",
-  "status": "APPROVED",
+  "status": "UPLOADED_SCHEDULED 2027-01-01T01:00:00Z",
   "series": "smash25d",
   "seed": 11185,
   "render3d": true,
@@ -40,5 +40,7 @@
   "format": "guest35",
   "episode": 273,
   "season": 10,
-  "approved_date": "2026-12-22"
+  "approved_date": "2026-12-22",
+  "youtube_url": "https://www.youtube.com/shorts/t_72lbe4jbk",
+  "upload_date": "2026-12-28"
 }
