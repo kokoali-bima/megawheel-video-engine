@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-28 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-29 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -291,11 +291,11 @@
 | 275 | `MW_STORY_3D_S3106` | story3d | UPLOADED_SCHEDULED 2027-01-01T17:00:00Z | Fri 2027-01-01 12:00 | https://www.youtube.com/shorts/1OmQWTplmWI |
 | 276 | `MW_STORY_3D_S3120` | story3d | UPLOADED_SCHEDULED 2027-01-01T21:00:00Z | Fri 2027-01-01 16:00 | https://www.youtube.com/shorts/pfJAgRL51hM |
 | 277 | `MW_STORY_3D_S3103` | story3d | UPLOADED_SCHEDULED 2027-01-02T01:00:00Z | Fri 2027-01-01 20:00 | https://www.youtube.com/shorts/RKgIS4V2JHw |
-| 278 | `MW_STORY_3D_S3102` | story3d | APPROVED | Sat 2027-01-02 12:00 |  |
-| 279 | `MW_STORY_3D_S3107` | story3d | APPROVED | Sat 2027-01-02 16:00 |  |
-| 280 | `MW_STORY_3D_S3112` | story3d | APPROVED | Sat 2027-01-02 20:00 |  |
-| 281 | `MW_STORY_3D_S3105` | story3d | APPROVED | Sun 2027-01-03 12:00 |  |
-| 282 | `MW_STORY_3D_S3104` | story3d | APPROVED | Sun 2027-01-03 16:00 |  |
+| 278 | `MW_STORY_3D_S3102` | story3d | UPLOADED_SCHEDULED 2027-01-02T17:00:00Z | Sat 2027-01-02 12:00 | https://www.youtube.com/shorts/YnEf6PIbZf8 |
+| 279 | `MW_STORY_3D_S3107` | story3d | UPLOADED_SCHEDULED 2027-01-02T21:00:00Z | Sat 2027-01-02 16:00 | https://www.youtube.com/shorts/LwtBWV_zCJg |
+| 280 | `MW_STORY_3D_S3112` | story3d | UPLOADED_SCHEDULED 2027-01-03T01:00:00Z | Sat 2027-01-02 20:00 | https://www.youtube.com/shorts/RS5fYLfC3LE |
+| 281 | `MW_STORY_3D_S3105` | story3d | UPLOADED_SCHEDULED 2027-01-03T17:00:00Z | Sun 2027-01-03 12:00 | https://www.youtube.com/shorts/NHTuEsP6dQQ |
+| 282 | `MW_STORY_3D_S3104` | story3d | UPLOADED_SCHEDULED 2027-01-03T21:00:00Z | Sun 2027-01-03 16:00 | https://www.youtube.com/shorts/pFBgGi85dKk |
 | 283 | `MW_STORY_3D_S3116` | story3d | APPROVED | Sun 2027-01-03 20:00 |  |
 | 284 | `MW_STORY_3D_S3115` | story3d | APPROVED | Mon 2027-01-04 12:00 |  |
 | 285 | `MW_STORY_3D_S3118` | story3d | APPROVED | Mon 2027-01-04 16:00 |  |
@@ -3925,9 +3925,9 @@
 - **Tema / narator:** noon-clear-city / 
 - **Durasi:** 21.0 s
 - **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Siren (police) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-02T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-02T17:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-02T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/YnEf6PIbZf8
 
 ## Ep. 279 — `MW_STORY_3D_S3107`
 
@@ -3938,9 +3938,9 @@
 - **Tema / narator:** morning-clear-mountains / 
 - **Durasi:** 23.7 s
 - **Tokoh dan hasil:** Level 1: Rocky (monster) → ; Level 2: Zippy (sports) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-02T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-02T21:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-02T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/LwtBWV_zCJg
 
 ## Ep. 280 — `MW_STORY_3D_S3112`
 
@@ -3951,9 +3951,9 @@
 - **Tema / narator:** noon-clear-countryside / 
 - **Durasi:** 22.83 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → ; Level 2: Sprinkles (icecream) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-03T01:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-03T01:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-03T01:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/RS5fYLfC3LE
 
 ## Ep. 281 — `MW_STORY_3D_S3105`
 
@@ -3964,9 +3964,9 @@
 - **Tema / narator:** noon-clear-beach / 
 - **Durasi:** 20.6 s
 - **Tokoh dan hasil:** Level 1: Buster (bus) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Rocky (monster) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-03T17:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-03T17:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-03T17:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/NHTuEsP6dQQ
 
 ## Ep. 282 — `MW_STORY_3D_S3104`
 
@@ -3977,9 +3977,9 @@
 - **Tema / narator:** noon-clear-desert / 
 - **Durasi:** 23.43 s
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-03T21:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-03T21:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-03T21:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/pFBgGi85dKk
 
 ## Ep. 283 — `MW_STORY_3D_S3116`
 

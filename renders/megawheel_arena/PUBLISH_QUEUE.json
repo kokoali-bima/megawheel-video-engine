@@ -2816,37 +2816,52 @@
   {
    "episode": 278,
    "video_id": "MW_STORY_3D_S3102",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-02T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "This Box Is Not A Box #Shorts",
+   "upload_started": "2026-12-29T05:00:09.681282+00:00",
+   "url": "https://www.youtube.com/shorts/YnEf6PIbZf8"
   },
   {
    "episode": 279,
    "video_id": "MW_STORY_3D_S3107",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-02T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Why Is This Monster Truck So Slow? #Shorts",
+   "upload_started": "2026-12-29T05:00:30.198417+00:00",
+   "url": "https://www.youtube.com/shorts/LwtBWV_zCJg"
   },
   {
    "episode": 280,
    "video_id": "MW_STORY_3D_S3112",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-03T01:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "How Did The Fastest Car Lose? #Shorts",
+   "upload_started": "2026-12-29T05:00:49.376442+00:00",
+   "url": "https://www.youtube.com/shorts/RS5fYLfC3LE"
   },
   {
    "episode": 281,
    "video_id": "MW_STORY_3D_S3105",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-03T17:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "Can A School Bus Outrun This Rock? #Shorts",
+   "upload_started": "2026-12-29T05:01:05.324714+00:00",
+   "url": "https://www.youtube.com/shorts/NHTuEsP6dQQ"
   },
   {
    "episode": 282,
    "video_id": "MW_STORY_3D_S3104",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-03T21:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "He's Stuck In The Same 5 Seconds #Shorts",
+   "upload_started": "2026-12-29T05:01:23.197867+00:00",
+   "url": "https://www.youtube.com/shorts/pFBgGi85dKk"
   },
   {
    "episode": 283,
