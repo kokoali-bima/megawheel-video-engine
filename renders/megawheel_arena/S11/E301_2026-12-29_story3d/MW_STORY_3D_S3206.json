@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3206",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3206,
+  "render3d": true,
+  "engine": "story_kit K06 + godot3d race (lab/godot3d_story)",
+  "duration": 21.8,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "countryside"
+  },
+  "theme_id": "morning-clear-countryside",
+  "title_base": "Don't Wake The Monster Truck",
+  "title": "Don't Wake The Monster Truck #Shorts",
+  "description": "The biggest monster truck in town is asleep. Everybody has to pass. Shhh! 🤫\n\n👀 Would you make it past him? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "monster truck",
+    "do not wake",
+    "quiet",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S11/E301_2026-12-29_story3d/MW_STORY_3D_S3206.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S11/E301_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 301,
+  "season": 11,
+  "approved_date": "2026-12-29"
+}

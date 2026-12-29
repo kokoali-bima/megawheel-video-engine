@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3209",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3209,
+  "render3d": true,
+  "engine": "story_kit K09 + godot3d race (lab/godot3d_story)",
+  "duration": 22.6,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "city"
+  },
+  "theme_id": "morning-clear-city",
+  "title_base": "He Has To Say Yes To Everything",
+  "title": "He Has To Say Yes To Everything #Shorts",
+  "description": "Buster lost a bet. Until the clock hits zero he has to say yes to everything. 🚌\n\n👀 What would you ask him? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "yes challenge",
+    "school bus",
+    "lost bet",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S11/E304_2026-12-29_story3d/MW_STORY_3D_S3209.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S11/E304_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 304,
+  "season": 11,
+  "approved_date": "2026-12-29"
+}

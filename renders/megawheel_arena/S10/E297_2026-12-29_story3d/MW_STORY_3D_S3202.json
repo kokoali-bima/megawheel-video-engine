@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3202",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3202,
+  "render3d": true,
+  "engine": "story_kit K02 + godot3d race (lab/godot3d_story)",
+  "duration": 20.9,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "mountains"
+  },
+  "theme_id": "morning-clear-mountains",
+  "title_base": "Why Won't This Duck Get Off His Roof?",
+  "title": "Why Won't This Duck Get Off His Roof? #Shorts",
+  "description": "Nitro tries full speed, hard brakes and a spin. The duck on his roof does not care. 🦆\n\n👀 Who is the real winner? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "race car",
+    "duck",
+    "formula car",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S10/E297_2026-12-29_story3d/MW_STORY_3D_S3202.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S10/E297_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 297,
+  "season": 10,
+  "approved_date": "2026-12-29"
+}

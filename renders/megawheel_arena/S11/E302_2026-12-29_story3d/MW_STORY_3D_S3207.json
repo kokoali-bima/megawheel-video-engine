@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3207",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3207,
+  "render3d": true,
+  "engine": "story_kit K07 + godot3d race (lab/godot3d_story)",
+  "duration": 20.8,
+  "theme": {
+    "time": "noon",
+    "weather": "clear",
+    "location": "beach"
+  },
+  "theme_id": "noon-clear-beach",
+  "title_base": "Two Monster Trucks. One Is Fake.",
+  "title": "Two Monster Trucks. One Is Fake. #Shorts",
+  "description": "Two monster trucks, and both say they are Rocky. One of them is lying. Or is it? 🤔\n\n👀 Did you pick blue or green? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "monster truck",
+    "guess who",
+    "fake",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S11/E302_2026-12-29_story3d/MW_STORY_3D_S3207.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S11/E302_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 302,
+  "season": 11,
+  "approved_date": "2026-12-29"
+}

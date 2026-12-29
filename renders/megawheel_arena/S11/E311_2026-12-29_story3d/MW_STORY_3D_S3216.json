@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3216",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3216,
+  "render3d": true,
+  "engine": "story_kit K16 + godot3d race (lab/godot3d_story)",
+  "duration": 21.8,
+  "theme": {
+    "time": "noon",
+    "weather": "clear",
+    "location": "countryside"
+  },
+  "theme_id": "noon-clear-countryside",
+  "title_base": "A Fire Truck That Is Afraid Of Water",
+  "title": "A Fire Truck That Is Afraid Of Water #Shorts",
+  "description": "Hydro is a fire truck who is afraid of water. Then a duckling needs help. 🚒💧\n\n👀 What are you afraid of? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "fire truck",
+    "brave",
+    "duckling",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S11/E311_2026-12-29_story3d/MW_STORY_3D_S3216.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S11/E311_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 311,
+  "season": 11,
+  "approved_date": "2026-12-29"
+}

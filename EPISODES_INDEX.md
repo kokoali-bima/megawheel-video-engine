@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-29 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-29 05:30) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -309,6 +309,27 @@
 | 293 | `MW_STORY_3D_S3121` | story3d | APPROVED | Thu 2027-01-07 12:00 |  |
 | 294 | `MW_STORY_3D_S3117` | story3d | APPROVED | Thu 2027-01-07 16:00 |  |
 | 295 | `MW_STORY_3D_S3114` | story3d | APPROVED | Thu 2027-01-07 20:00 |  |
+| 296 | `MW_STORY_3D_S3201` | story3d | APPROVED | Fri 2027-01-08 12:00 |  |
+| 297 | `MW_STORY_3D_S3202` | story3d | APPROVED | Fri 2027-01-08 16:00 |  |
+| 298 | `MW_STORY_3D_S3203` | story3d | APPROVED | Fri 2027-01-08 20:00 |  |
+| 299 | `MW_STORY_3D_S3204` | story3d | APPROVED | Sat 2027-01-09 12:00 |  |
+| 300 | `MW_STORY_3D_S3205` | story3d | APPROVED | Sat 2027-01-09 16:00 |  |
+| 301 | `MW_STORY_3D_S3206` | story3d | APPROVED | Sat 2027-01-09 20:00 |  |
+| 302 | `MW_STORY_3D_S3207` | story3d | APPROVED | Sun 2027-01-10 12:00 |  |
+| 303 | `MW_STORY_3D_S3208` | story3d | APPROVED | Sun 2027-01-10 16:00 |  |
+| 304 | `MW_STORY_3D_S3209` | story3d | APPROVED | Sun 2027-01-10 20:00 |  |
+| 305 | `MW_STORY_3D_S3210` | story3d | APPROVED | Mon 2027-01-11 12:00 |  |
+| 306 | `MW_STORY_3D_S3211` | story3d | APPROVED | Mon 2027-01-11 16:00 |  |
+| 307 | `MW_STORY_3D_S3212` | story3d | APPROVED | Mon 2027-01-11 20:00 |  |
+| 308 | `MW_STORY_3D_S3213` | story3d | APPROVED | Tue 2027-01-12 12:00 |  |
+| 309 | `MW_STORY_3D_S3214` | story3d | APPROVED | Tue 2027-01-12 16:00 |  |
+| 310 | `MW_STORY_3D_S3215` | story3d | APPROVED | Tue 2027-01-12 20:00 |  |
+| 311 | `MW_STORY_3D_S3216` | story3d | APPROVED | Wed 2027-01-13 12:00 |  |
+| 312 | `MW_STORY_3D_S3217` | story3d | APPROVED | Wed 2027-01-13 16:00 |  |
+| 313 | `MW_STORY_3D_S3218` | story3d | APPROVED | Wed 2027-01-13 20:00 |  |
+| 314 | `MW_STORY_3D_S3219` | story3d | APPROVED | Thu 2027-01-14 12:00 |  |
+| 315 | `MW_STORY_3D_S3220` | story3d | APPROVED | Thu 2027-01-14 16:00 |  |
+| 316 | `MW_STORY_3D_S3221` | story3d | APPROVED | Thu 2027-01-14 20:00 |  |
 | 1001 | `2026-10-02_story15_e01` | story15 | UPLOADED_SCHEDULED 2026-10-04T17:00:00Z | Sun 2026-10-04 13:00 | https://www.youtube.com/shorts/gAVCxOicZyM |
 | 1002 | `2026-10-07_story15_e02` | story15 | UPLOADED_SCHEDULED 2026-10-11T17:00:00Z | Sun 2026-10-11 13:00 | https://www.youtube.com/shorts/SdByNtxACP4 |
 | 1003 | `2026-10-23_story15_e03` | story15 | UPLOADED_SCHEDULED 2026-10-25T17:00:00Z | Sun 2026-10-25 13:00 | https://www.youtube.com/shorts/3wtRIEEN4WY |
@@ -4148,6 +4169,279 @@
 - **Tokoh dan hasil:** Level 1: Nitro (f1) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Buster (bus) → 
 - **Status:** APPROVED (approve 2026-12-27)
 - **Antrian:** QUEUED 2027-01-08T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 296 — `MW_STORY_3D_S3201`
+
+- **Judul YouTube:** Who Stole The Police Car's Siren? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E296_2026-12-29_story3d/MW_STORY_3D_S3201.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E296_2026-12-29_story3d/MW_STORY_3D_S3201.json` · audit: `renders/megawheel_arena/S10/E296_2026-12-29_story3d/MW_STORY_3D_S3201_audit.md`
+- **Season / seri / seed:** S10 / story3d / 3201
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 20.4 s
+- **Tokoh dan hasil:** Level 1: Siren (police) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Tilly (taxi) → ; Level 4: Buster (bus) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-08T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 297 — `MW_STORY_3D_S3202`
+
+- **Judul YouTube:** Why Won't This Duck Get Off His Roof? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E297_2026-12-29_story3d/MW_STORY_3D_S3202.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E297_2026-12-29_story3d/MW_STORY_3D_S3202.json` · audit: `renders/megawheel_arena/S10/E297_2026-12-29_story3d/MW_STORY_3D_S3202_audit.md`
+- **Season / seri / seed:** S10 / story3d / 3202
+- **Tema / narator:** morning-clear-mountains / 
+- **Durasi:** 20.9 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → ; Level 2: Zippy (sports) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-08T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 298 — `MW_STORY_3D_S3203`
+
+- **Judul YouTube:** She Has 10 Seconds To Cross #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E298_2026-12-29_story3d/MW_STORY_3D_S3203.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E298_2026-12-29_story3d/MW_STORY_3D_S3203.json` · audit: `renders/megawheel_arena/S10/E298_2026-12-29_story3d/MW_STORY_3D_S3203_audit.md`
+- **Season / seri / seed:** S10 / story3d / 3203
+- **Tema / narator:** noon-clear-desert / 
+- **Durasi:** 19.9 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Hydro (firetruck) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-09T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 299 — `MW_STORY_3D_S3204`
+
+- **Judul YouTube:** This Car Can Only Drive Backwards #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E299_2026-12-29_story3d/MW_STORY_3D_S3204.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E299_2026-12-29_story3d/MW_STORY_3D_S3204.json` · audit: `renders/megawheel_arena/S10/E299_2026-12-29_story3d/MW_STORY_3D_S3204_audit.md`
+- **Season / seri / seed:** S10 / story3d / 3204
+- **Tema / narator:** noon-clear-countryside / 
+- **Durasi:** 20.4 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Nitro (f1) → ; Level 3 (juara): Siren (police) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-09T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 300 — `MW_STORY_3D_S3205`
+
+- **Judul YouTube:** Who Keeps Stealing The Cones? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S10/E300_2026-12-29_story3d/MW_STORY_3D_S3205.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S10/E300_2026-12-29_story3d/MW_STORY_3D_S3205.json` · audit: `renders/megawheel_arena/S10/E300_2026-12-29_story3d/MW_STORY_3D_S3205_audit.md`
+- **Season / seri / seed:** S10 / story3d / 3205
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 21.2 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → ; Level 2: Tilly (taxi) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-09T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 301 — `MW_STORY_3D_S3206`
+
+- **Judul YouTube:** Don't Wake The Monster Truck #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E301_2026-12-29_story3d/MW_STORY_3D_S3206.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E301_2026-12-29_story3d/MW_STORY_3D_S3206.json` · audit: `renders/megawheel_arena/S11/E301_2026-12-29_story3d/MW_STORY_3D_S3206_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3206
+- **Tema / narator:** morning-clear-countryside / 
+- **Durasi:** 21.8 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Nitro (f1) → ; Level 4: Buster (bus) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-10T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 302 — `MW_STORY_3D_S3207`
+
+- **Judul YouTube:** Two Monster Trucks. One Is Fake. #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E302_2026-12-29_story3d/MW_STORY_3D_S3207.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E302_2026-12-29_story3d/MW_STORY_3D_S3207.json` · audit: `renders/megawheel_arena/S11/E302_2026-12-29_story3d/MW_STORY_3D_S3207_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3207
+- **Tema / narator:** noon-clear-beach / 
+- **Durasi:** 20.8 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → ; Level 2: Grizzly (monster2) → ; Level 3 (juara): Zippy (sports) → ; Level 4: Siren (police) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-10T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 303 — `MW_STORY_3D_S3208`
+
+- **Judul YouTube:** Nobody Comes Back From This Shortcut #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E303_2026-12-29_story3d/MW_STORY_3D_S3208.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E303_2026-12-29_story3d/MW_STORY_3D_S3208.json` · audit: `renders/megawheel_arena/S11/E303_2026-12-29_story3d/MW_STORY_3D_S3208_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3208
+- **Tema / narator:** night-clear-countryside / 
+- **Durasi:** 21.0 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Siren (police) → ; Level 3 (juara): Zippy (sports) → ; Level 4: Sprinkles (icecream) → ; Level 5: Nitro (f1) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-10T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 304 — `MW_STORY_3D_S3209`
+
+- **Judul YouTube:** He Has To Say Yes To Everything #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E304_2026-12-29_story3d/MW_STORY_3D_S3209.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E304_2026-12-29_story3d/MW_STORY_3D_S3209.json` · audit: `renders/megawheel_arena/S11/E304_2026-12-29_story3d/MW_STORY_3D_S3209_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3209
+- **Tema / narator:** morning-clear-city / 
+- **Durasi:** 22.6 s
+- **Tokoh dan hasil:** Level 1: Buster (bus) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Tilly (taxi) → ; Level 4: Nitro (f1) → ; Level 5: Hydro (firetruck) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-11T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 305 — `MW_STORY_3D_S3210`
+
+- **Judul YouTube:** Why Is Everyone Running From This Egg? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E305_2026-12-29_story3d/MW_STORY_3D_S3210.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E305_2026-12-29_story3d/MW_STORY_3D_S3210.json` · audit: `renders/megawheel_arena/S11/E305_2026-12-29_story3d/MW_STORY_3D_S3210_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3210
+- **Tema / narator:** noon-clear-mountains / 
+- **Durasi:** 20.6 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Tilly (taxi) → ; Level 3 (juara): Rocky (monster) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-11T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 306 — `MW_STORY_3D_S3211`
+
+- **Judul YouTube:** The Slowest Police Chase Ever #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E306_2026-12-29_story3d/MW_STORY_3D_S3211.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E306_2026-12-29_story3d/MW_STORY_3D_S3211.json` · audit: `renders/megawheel_arena/S11/E306_2026-12-29_story3d/MW_STORY_3D_S3211_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3211
+- **Tema / narator:** morning-clear-desert / 
+- **Durasi:** 20.8 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Siren (police) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-11T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 307 — `MW_STORY_3D_S3212`
+
+- **Judul YouTube:** Three Wishes. One Went Wrong. #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E307_2026-12-29_story3d/MW_STORY_3D_S3212.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E307_2026-12-29_story3d/MW_STORY_3D_S3212.json` · audit: `renders/megawheel_arena/S11/E307_2026-12-29_story3d/MW_STORY_3D_S3212_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3212
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 20.8 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Siren (police) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-12T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 308 — `MW_STORY_3D_S3213`
+
+- **Judul YouTube:** He Can't Move For 15 Seconds #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E308_2026-12-29_story3d/MW_STORY_3D_S3213.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E308_2026-12-29_story3d/MW_STORY_3D_S3213.json` · audit: `renders/megawheel_arena/S11/E308_2026-12-29_story3d/MW_STORY_3D_S3213_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3213
+- **Tema / narator:** noon-clear-beach / 
+- **Durasi:** 21.6 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Hydro (firetruck) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-12T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 309 — `MW_STORY_3D_S3214`
+
+- **Judul YouTube:** The Last Ice Cream In The World #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E309_2026-12-29_story3d/MW_STORY_3D_S3214.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E309_2026-12-29_story3d/MW_STORY_3D_S3214.json` · audit: `renders/megawheel_arena/S11/E309_2026-12-29_story3d/MW_STORY_3D_S3214_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3214
+- **Tema / narator:** noon-clear-desert / 
+- **Durasi:** 21.2 s
+- **Tokoh dan hasil:** Level 1: Rocky (monster) → ; Level 2: Buster (bus) → ; Level 3 (juara): Tilly (taxi) → ; Level 4: Sprinkles (icecream) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-12T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 310 — `MW_STORY_3D_S3215`
+
+- **Judul YouTube:** Why Does He Say The Opposite? #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E310_2026-12-29_story3d/MW_STORY_3D_S3215.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E310_2026-12-29_story3d/MW_STORY_3D_S3215.json` · audit: `renders/megawheel_arena/S11/E310_2026-12-29_story3d/MW_STORY_3D_S3215_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3215
+- **Tema / narator:** morning-clear-countryside / 
+- **Durasi:** 22.7 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Tilly (taxi) → ; Level 3 (juara): Nitro (f1) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-13T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 311 — `MW_STORY_3D_S3216`
+
+- **Judul YouTube:** A Fire Truck That Is Afraid Of Water #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E311_2026-12-29_story3d/MW_STORY_3D_S3216.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E311_2026-12-29_story3d/MW_STORY_3D_S3216.json` · audit: `renders/megawheel_arena/S11/E311_2026-12-29_story3d/MW_STORY_3D_S3216_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3216
+- **Tema / narator:** noon-clear-countryside / 
+- **Durasi:** 21.8 s
+- **Tokoh dan hasil:** Level 1: Hydro (firetruck) → ; Level 2: Tilly (taxi) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-13T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 312 — `MW_STORY_3D_S3217`
+
+- **Judul YouTube:** Small Car. Very Big Shadow. #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E312_2026-12-29_story3d/MW_STORY_3D_S3217.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E312_2026-12-29_story3d/MW_STORY_3D_S3217.json` · audit: `renders/megawheel_arena/S11/E312_2026-12-29_story3d/MW_STORY_3D_S3217_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3217
+- **Tema / narator:** morning-clear-city / 
+- **Durasi:** 21.6 s
+- **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Rocky (monster) → ; Level 3 (juara): Sprinkles (icecream) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-13T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 313 — `MW_STORY_3D_S3218`
+
+- **Judul YouTube:** This Button Rewinds Everything #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E313_2026-12-29_story3d/MW_STORY_3D_S3218.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E313_2026-12-29_story3d/MW_STORY_3D_S3218.json` · audit: `renders/megawheel_arena/S11/E313_2026-12-29_story3d/MW_STORY_3D_S3218_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3218
+- **Tema / narator:** noon-clear-city / 
+- **Durasi:** 21.8 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-14T01:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 314 — `MW_STORY_3D_S3219`
+
+- **Judul YouTube:** The Snowman Followed Him Home #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E314_2026-12-29_story3d/MW_STORY_3D_S3219.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E314_2026-12-29_story3d/MW_STORY_3D_S3219.json` · audit: `renders/megawheel_arena/S11/E314_2026-12-29_story3d/MW_STORY_3D_S3219_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3219
+- **Tema / narator:** night-snow-city / 
+- **Durasi:** 22.0 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Tilly (taxi) → ; Level 3 (juara): Sprinkles (icecream) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-14T17:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 315 — `MW_STORY_3D_S3220`
+
+- **Judul YouTube:** Guess Who Is Inside This Box #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E315_2026-12-29_story3d/MW_STORY_3D_S3220.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E315_2026-12-29_story3d/MW_STORY_3D_S3220.json` · audit: `renders/megawheel_arena/S11/E315_2026-12-29_story3d/MW_STORY_3D_S3220_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3220
+- **Tema / narator:** noon-clear-beach / 
+- **Durasi:** 21.8 s
+- **Tokoh dan hasil:** Level 1: Zippy (sports) → ; Level 2: Siren (police) → ; Level 3 (juara): Tilly (taxi) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-14T21:00:00Z
+- **YouTube:** belum diupload
+
+## Ep. 316 — `MW_STORY_3D_S3221`
+
+- **Judul YouTube:** In This Race, Last Place Wins #Shorts
+- **File MP4:** `/root/video-engine/renders/megawheel_arena/S11/E316_2026-12-29_story3d/MW_STORY_3D_S3221.mp4`
+- **Manifest:** `/root/video-engine/renders/megawheel_arena/S11/E316_2026-12-29_story3d/MW_STORY_3D_S3221.json` · audit: `renders/megawheel_arena/S11/E316_2026-12-29_story3d/MW_STORY_3D_S3221_audit.md`
+- **Season / seri / seed:** S11 / story3d / 3221
+- **Tema / narator:** noon-clear-mountains / 
+- **Durasi:** 20.8 s
+- **Tokoh dan hasil:** Level 1: Nitro (f1) → ; Level 2: Zippy (sports) → ; Level 3 (juara): Tilly (taxi) → ; Level 4: Buster (bus) → 
+- **Status:** APPROVED (approve 2026-12-29)
+- **Antrian:** QUEUED 2027-01-15T01:00:00Z
 - **YouTube:** belum diupload
 
 ## Ep. 1001 — `2026-10-02_story15_e01`

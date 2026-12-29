@@ -1,0 +1,39 @@
+{
+  "video_id": "MW_STORY_3D_S3211",
+  "status": "APPROVED",
+  "series": "story3d",
+  "seed": 3211,
+  "render3d": true,
+  "engine": "story_kit K11 + godot3d race (lab/godot3d_story)",
+  "duration": 20.8,
+  "theme": {
+    "time": "morning",
+    "weather": "clear",
+    "location": "desert"
+  },
+  "theme_id": "morning-clear-desert",
+  "title_base": "The Slowest Police Chase Ever",
+  "title": "The Slowest Police Chase Ever #Shorts",
+  "description": "A police chase where nobody has any gas left. Even the duck is faster. ⛽\n\n👀 Who won this chase? Tell us in the comments!\n\n🔔 Subscribe to MegaWheel Arena for new car stories and challenges every week.\n\n#Shorts #CartoonCars #FunnyCars #CarStory #3DAnimation #MegaWheelArena",
+  "tags": [
+    "police chase",
+    "slow chase",
+    "out of gas",
+    "cartoon cars",
+    "funny cars",
+    "animated cars",
+    "3D cars",
+    "car story",
+    "plot twist",
+    "3D animation",
+    "MegaWheel Arena",
+    "shorts"
+  ],
+  "assets": "100% procedurally generated (Godot 3D render + CC0/royalty-free and synthesized audio), voices Chatterbox TTS (open source) synthetic voices",
+  "video_path": "/root/video-engine/renders/megawheel_arena/S11/E306_2026-12-29_story3d/MW_STORY_3D_S3211.mp4",
+  "preview_dir": "/root/video-engine/renders/megawheel_arena/S11/E306_2026-12-29_story3d/preview",
+  "approval_instruction": "Owner approved in chat: Ya, jadwalkan (2026-12-29)",
+  "episode": 306,
+  "season": 11,
+  "approved_date": "2026-12-29"
+}
