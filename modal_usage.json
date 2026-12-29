@@ -6556,6 +6556,36 @@
    "gpu_seconds": 50.3,
    "wall_seconds": 79.8,
    "cost_usd": 0.0129
+  },
+  {
+   "date": "2026-12-28",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 40.1,
+   "wall_seconds": 69.4,
+   "cost_usd": 0.0102
+  },
+  {
+   "date": "2026-12-28",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 1,
+   "gpu_seconds": 53.2,
+   "wall_seconds": 82.3,
+   "cost_usd": 0.0136
+  },
+  {
+   "date": "2026-12-28",
+   "note": "story week 8-14 Jan 2027 r1",
+   "gpu": "L4",
+   "engine": "chatterbox-tts",
+   "lines": 3,
+   "gpu_seconds": 82.5,
+   "wall_seconds": 112.1,
+   "cost_usd": 0.0211
   }
  ]
 }
