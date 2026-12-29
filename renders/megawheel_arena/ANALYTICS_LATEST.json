@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-28T06:30:07.903696+00:00",
- "start": "2026-11-30",
- "end": "2026-12-27",
+ "generated": "2026-12-29T06:30:07.797495+00:00",
+ "start": "2026-12-01",
+ "end": "2026-12-28",
  "days": 28,
  "channel": {
-  "views": 37178,
-  "engaged_views": 11975,
-  "viewed_pct": 32.2,
-  "swiped_pct": 67.8,
-  "minutes": 5667,
-  "subs": 38
+  "views": 36327,
+  "engaged_views": 11648,
+  "viewed_pct": 32.1,
+  "swiped_pct": 67.9,
+  "minutes": 5447,
+  "subs": 36
  },
  "series": {
   "RACE": {
    "videos": 48,
-   "views": 10348,
-   "engaged_views": 3648,
-   "viewed_pct": 35.3,
-   "avg_view_pct": 36.9
+   "views": 9580,
+   "engaged_views": 3376,
+   "viewed_pct": 35.2,
+   "avg_view_pct": 38.4
+  },
+  "CHALLENGE": {
+   "videos": 78,
+   "views": 19674,
+   "engaged_views": 6565,
+   "viewed_pct": 33.4,
+   "avg_view_pct": 42.2
   },
   "SMASH": {
    "videos": 18,
-   "views": 7064,
+   "views": 7065,
    "engaged_views": 1702,
    "viewed_pct": 24.1,
    "avg_view_pct": 56.1
-  },
-  "CHALLENGE": {
-   "videos": 80,
-   "views": 19758,
-   "engaged_views": 6620,
-   "viewed_pct": 33.5,
-   "avg_view_pct": 40.4
   },
   "STORY": {
    "videos": 3,
@@ -54,6 +54,20 @@
    "avg_view_s": 19,
    "avg_view_pct": 58.599999999999994,
    "likes": 2,
+   "subs": 1
+  },
+  {
+   "id": "985stcV0PZc",
+   "title": "Why Won't This Police Car Stop Chasing Him? #Shorts",
+   "series": "CHALLENGE",
+   "views": 1116,
+   "engaged_views": 510,
+   "viewed_pct": 45.7,
+   "swiped_pct": 54.3,
+   "minutes": 178,
+   "avg_view_s": 19,
+   "avg_view_pct": 70.44,
+   "likes": 7,
    "subs": 1
   },
   {
@@ -144,13 +158,13 @@
    "id": "rpphgxIS0fk",
    "title": "Can Nitro Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 208 #Shorts",
    "series": "CHALLENGE",
-   "views": 1051,
-   "engaged_views": 418,
+   "views": 1052,
+   "engaged_views": 419,
    "viewed_pct": 39.8,
    "swiped_pct": 60.2,
    "minutes": 291,
    "avg_view_s": 31,
-   "avg_view_pct": 61.33,
+   "avg_view_pct": 61.27,
    "likes": 8,
    "subs": 3
   },
@@ -181,20 +195,6 @@
    "avg_view_pct": 43.31,
    "likes": 8,
    "subs": 1
-  },
-  {
-   "id": "P-Nphfrm9ug",
-   "title": "Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 179 #Shorts",
-   "series": "RACE",
-   "views": 1039,
-   "engaged_views": 389,
-   "viewed_pct": 37.4,
-   "swiped_pct": 62.6,
-   "minutes": 185,
-   "avg_view_s": 22,
-   "avg_view_pct": 61.68,
-   "likes": 10,
-   "subs": 3
   },
   {
    "id": "3SNAelVtxk8",
@@ -379,34 +379,6 @@
    "subs": 0
   },
   {
-   "id": "U3oGHMwFI0I",
-   "title": "Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Graphics | Ep. 102 #Shorts",
-   "series": "CHALLENGE",
-   "views": 998,
-   "engaged_views": 388,
-   "viewed_pct": 38.9,
-   "swiped_pct": 61.1,
-   "minutes": 218,
-   "avg_view_s": 30,
-   "avg_view_pct": 57.03,
-   "likes": 10,
-   "subs": 2
-  },
-  {
-   "id": "ZKE023C4M4U",
-   "title": "Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics | Ep. 180 #Shorts",
-   "series": "CHALLENGE",
-   "views": 995,
-   "engaged_views": 414,
-   "viewed_pct": 41.6,
-   "swiped_pct": 58.4,
-   "minutes": 133,
-   "avg_view_s": 16,
-   "avg_view_pct": 28.559999999999995,
-   "likes": 7,
-   "subs": 1
-  },
-  {
    "id": "t_s1_Qj7QtM",
    "title": "Will Siren Make It Past the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 205 #Shorts",
    "series": "CHALLENGE",
@@ -421,17 +393,17 @@
    "subs": 0
   },
   {
-   "id": "1g5gBfPPbMc",
-   "title": "Buster, Rocky, Nitro or Zippy? Last Car Standing! 💥 NEW 3D Graphics | Ep. 178 #Shorts",
+   "id": "0VlegO2XcIM",
+   "title": "🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewYear #Shorts",
    "series": "CHALLENGE",
-   "views": 888,
-   "engaged_views": 269,
-   "viewed_pct": 30.3,
-   "swiped_pct": 69.7,
-   "minutes": 128,
-   "avg_view_s": 24,
-   "avg_view_pct": 45.27,
-   "likes": 1,
+   "views": 876,
+   "engaged_views": 208,
+   "viewed_pct": 23.7,
+   "swiped_pct": 76.3,
+   "minutes": 100,
+   "avg_view_s": 23,
+   "avg_view_pct": 41.99,
+   "likes": 4,
    "subs": 0
   },
   {
@@ -466,10 +438,10 @@
    "id": "ZFkSdJIxzeA",
    "title": "Will Siren Make It Past Falling Containers? 🏁 #Shorts",
    "series": "CHALLENGE",
-   "views": 628,
+   "views": 629,
    "engaged_views": 265,
-   "viewed_pct": 42.2,
-   "swiped_pct": 57.8,
+   "viewed_pct": 42.1,
+   "swiped_pct": 57.9,
    "minutes": 106,
    "avg_view_s": 21,
    "avg_view_pct": 61.419999999999995,
@@ -533,6 +505,34 @@
    "subs": 0
   },
   {
+   "id": "ZKE023C4M4U",
+   "title": "Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics | Ep. 180 #Shorts",
+   "series": "CHALLENGE",
+   "views": 455,
+   "engaged_views": 194,
+   "viewed_pct": 42.6,
+   "swiped_pct": 57.4,
+   "minutes": 55,
+   "avg_view_s": 14,
+   "avg_view_pct": 24.51,
+   "likes": 6,
+   "subs": 1
+  },
+  {
+   "id": "4vkEl10mEOw",
+   "title": "🎆 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Survives? 💥 #NewYear #Shorts",
+   "series": "CHALLENGE",
+   "views": 390,
+   "engaged_views": 122,
+   "viewed_pct": 31.3,
+   "swiped_pct": 68.7,
+   "minutes": 39,
+   "avg_view_s": 16,
+   "avg_view_pct": 47.53,
+   "likes": 1,
+   "subs": 0
+  },
+  {
    "id": "uUcN0Dic-IQ",
    "title": "Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 185 #Shorts",
    "series": "RACE",
@@ -589,18 +589,18 @@
    "subs": 0
   },
   {
-   "id": "0VlegO2XcIM",
-   "title": "🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewYear #Shorts",
-   "series": "CHALLENGE",
-   "views": 261,
-   "engaged_views": 67,
-   "viewed_pct": 25.7,
-   "swiped_pct": 74.3,
-   "minutes": 29,
-   "avg_view_s": 19,
-   "avg_view_pct": 35.21,
-   "likes": 0,
-   "subs": 0
+   "id": "P-Nphfrm9ug",
+   "title": "Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 179 #Shorts",
+   "series": "RACE",
+   "views": 248,
+   "engaged_views": 111,
+   "viewed_pct": 44.8,
+   "swiped_pct": 55.2,
+   "minutes": 72,
+   "avg_view_s": 27,
+   "avg_view_pct": 73.62,
+   "likes": 3,
+   "subs": 1
   },
   {
    "id": "5NSGHZq_v9k",
@@ -648,15 +648,29 @@
    "id": "o8DdlsUwZyg",
    "title": "🎆 New Year: Can Buster Survive the Laser? 🏁 #NewYear #Shorts",
    "series": "RACE",
-   "views": 183,
+   "views": 181,
    "engaged_views": 54,
-   "viewed_pct": 29.5,
-   "swiped_pct": 70.5,
+   "viewed_pct": 29.8,
+   "swiped_pct": 70.2,
    "minutes": 27,
    "avg_view_s": 27,
    "avg_view_pct": 81.59,
    "likes": 1,
    "subs": 0
+  },
+  {
+   "id": "DsjG0DnXdis",
+   "title": "🎆 New Year: Can Siren the Police Car Survive A Giant Swinging Wrecking Ball? 💥 #NewYear #Shorts",
+   "series": "CHALLENGE",
+   "views": 174,
+   "engaged_views": 42,
+   "viewed_pct": 24.1,
+   "swiped_pct": 75.9,
+   "minutes": 13,
+   "avg_view_s": 14,
+   "avg_view_pct": 28.52,
+   "likes": 0,
+   "subs": 1
   },
   {
    "id": "_P8cFYt39PY",
@@ -715,6 +729,20 @@
    "subs": 0
   },
   {
+   "id": "U3oGHMwFI0I",
+   "title": "Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Graphics | Ep. 102 #Shorts",
+   "series": "CHALLENGE",
+   "views": 125,
+   "engaged_views": 47,
+   "viewed_pct": 37.6,
+   "swiped_pct": 62.4,
+   "minutes": 31,
+   "avg_view_s": 34,
+   "avg_view_pct": 63.35999999999999,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "mHq0GW2OUQs",
    "title": "School Bus vs Monster Truck vs Police Car vs Taxi! Who Survives? 💥 #Shorts",
    "series": "CHALLENGE",
@@ -740,20 +768,6 @@
    "avg_view_s": 13,
    "avg_view_pct": 24.88,
    "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "yfq9VtiDAE4",
-   "title": "Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 176 #Shorts",
-   "series": "CHALLENGE",
-   "views": 97,
-   "engaged_views": 47,
-   "viewed_pct": 48.5,
-   "swiped_pct": 51.5,
-   "minutes": 18,
-   "avg_view_s": 21,
-   "avg_view_pct": 39.14,
-   "likes": 2,
    "subs": 0
   },
   {
@@ -799,17 +813,17 @@
    "subs": 0
   },
   {
-   "id": "ZAnH4Hsi_5s",
-   "title": "Will Siren Make It Past the Oil Slick? 🏁 NEW 3D Graphics | Ep. 174 #Shorts",
+   "id": "1g5gBfPPbMc",
+   "title": "Buster, Rocky, Nitro or Zippy? Last Car Standing! 💥 NEW 3D Graphics | Ep. 178 #Shorts",
    "series": "CHALLENGE",
-   "views": 54,
-   "engaged_views": 19,
-   "viewed_pct": 35.2,
-   "swiped_pct": 64.8,
+   "views": 63,
+   "engaged_views": 23,
+   "viewed_pct": 36.5,
+   "swiped_pct": 63.5,
    "minutes": 7,
-   "avg_view_s": 19,
-   "avg_view_pct": 57.67,
-   "likes": 1,
+   "avg_view_s": 16,
+   "avg_view_pct": 29.95,
+   "likes": 0,
    "subs": 0
   },
   {
@@ -837,6 +851,20 @@
    "minutes": 1,
    "avg_view_s": 12,
    "avg_view_pct": 35.73,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "yPuj1mOY8ZQ",
+   "title": "🎆 New Year: Tilly vs the Ice Dragon! Who Wins the Race? 🏁 #NewYear #Shorts",
+   "series": "RACE",
+   "views": 25,
+   "engaged_views": 6,
+   "viewed_pct": 24.0,
+   "swiped_pct": 76.0,
+   "minutes": 1,
+   "avg_view_s": 12,
+   "avg_view_pct": 33.43,
    "likes": 0,
    "subs": 0
   },
@@ -925,16 +953,30 @@
    "subs": 0
   },
   {
-   "id": "yPuj1mOY8ZQ",
-   "title": "🎆 New Year: Tilly vs the Ice Dragon! Who Wins the Race? 🏁 #NewYear #Shorts",
-   "series": "RACE",
+   "id": "yfq9VtiDAE4",
+   "title": "Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 176 #Shorts",
+   "series": "CHALLENGE",
    "views": 10,
-   "engaged_views": 4,
-   "viewed_pct": 40.0,
-   "swiped_pct": 60.0,
+   "engaged_views": 5,
+   "viewed_pct": 50.0,
+   "swiped_pct": 50.0,
+   "minutes": 1,
+   "avg_view_s": 13,
+   "avg_view_pct": 23.46,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "BAiYXiT6c3g",
+   "title": "🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Shorts",
+   "series": "RACE",
+   "views": 9,
+   "engaged_views": 3,
+   "viewed_pct": 33.3,
+   "swiped_pct": 66.7,
    "minutes": 0,
-   "avg_view_s": 5,
-   "avg_view_pct": 16.6,
+   "avg_view_s": 6,
+   "avg_view_pct": 19.81,
    "likes": 0,
    "subs": 0
   },
@@ -1009,20 +1051,6 @@
    "subs": 0
   },
   {
-   "id": "nZtJx56cDKI",
-   "title": "Titan, Rocky, Zippy or Nitro? Last Car Standing! 💥 NEW 3D Graphics | Ep. 175 #Shorts",
-   "series": "CHALLENGE",
-   "views": 7,
-   "engaged_views": 3,
-   "viewed_pct": 42.9,
-   "swiped_pct": 57.1,
-   "minutes": 1,
-   "avg_view_s": 31,
-   "avg_view_pct": 54.99000000000001,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "-EHoxMmih90",
    "title": "Guest Star Nitro Joins the Smash Arena! Who Survives? 💥 #Shorts",
    "series": "SMASH",
@@ -1065,16 +1093,30 @@
    "subs": 0
   },
   {
-   "id": "V4x235mecdQ",
-   "title": "Will Rocky Make It Past Falling Containers? 🏁 NEW 3D Graphics | Ep. 177 #Shorts",
+   "id": "ZAnH4Hsi_5s",
+   "title": "Will Siren Make It Past the Oil Slick? 🏁 NEW 3D Graphics | Ep. 174 #Shorts",
    "series": "CHALLENGE",
    "views": 6,
-   "engaged_views": 4,
-   "viewed_pct": 66.7,
-   "swiped_pct": 33.3,
+   "engaged_views": 0,
+   "viewed_pct": 0.0,
+   "swiped_pct": 100.0,
    "minutes": 0,
-   "avg_view_s": 11,
-   "avg_view_pct": 31.739999999999995,
+   "avg_view_s": 0,
+   "avg_view_pct": 0,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "f_3Ttn4Ir_M",
+   "title": "🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts",
+   "series": "SMASH",
+   "views": 6,
+   "engaged_views": 2,
+   "viewed_pct": 33.3,
+   "swiped_pct": 66.7,
+   "minutes": 0,
+   "avg_view_s": 13,
+   "avg_view_pct": 35.54,
    "likes": 0,
    "subs": 0
   },
@@ -1163,30 +1205,30 @@
    "subs": 0
   },
   {
-   "id": "WV0WqGxQHb4",
-   "title": "Siren vs the Oil Slick! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 165 #Shorts",
+   "id": "V4x235mecdQ",
+   "title": "Will Rocky Make It Past Falling Containers? 🏁 NEW 3D Graphics | Ep. 177 #Shorts",
+   "series": "CHALLENGE",
+   "views": 5,
+   "engaged_views": 3,
+   "viewed_pct": 60.0,
+   "swiped_pct": 40.0,
+   "minutes": 0,
+   "avg_view_s": 11,
+   "avg_view_pct": 33.08,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "Zs3y4MjVQ50",
+   "title": "🎆 New Year: Fire Truck vs Monster Truck vs Sports Car vs Race Car! Who Survives? 💥 #NewYear #Shorts",
    "series": "RACE",
    "views": 5,
    "engaged_views": 1,
    "viewed_pct": 20.0,
    "swiped_pct": 80.0,
    "minutes": 0,
-   "avg_view_s": 4,
-   "avg_view_pct": 13.819999999999999,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "f_3Ttn4Ir_M",
-   "title": "🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts",
-   "series": "SMASH",
-   "views": 5,
-   "engaged_views": 2,
-   "viewed_pct": 40.0,
-   "swiped_pct": 60.0,
-   "minutes": 0,
-   "avg_view_s": 13,
-   "avg_view_pct": 35.54,
+   "avg_view_s": 7,
+   "avg_view_pct": 21.08,
    "likes": 0,
    "subs": 0
   },
@@ -1201,7 +1243,7 @@
    "minutes": 10,
    "avg_view_s": 115,
    "avg_view_pct": 16.91,
-   "likes": 0,
+   "likes": -1,
    "subs": 0
   },
   {
@@ -1215,6 +1257,20 @@
    "minutes": 0,
    "avg_view_s": 4,
    "avg_view_pct": 12.86,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "nZtJx56cDKI",
+   "title": "Titan, Rocky, Zippy or Nitro? Last Car Standing! 💥 NEW 3D Graphics | Ep. 175 #Shorts",
+   "series": "CHALLENGE",
+   "views": 5,
+   "engaged_views": 2,
+   "viewed_pct": 40.0,
+   "swiped_pct": 60.0,
+   "minutes": 0,
+   "avg_view_s": 13,
+   "avg_view_pct": 23.56,
    "likes": 0,
    "subs": 0
   },
@@ -1286,6 +1342,20 @@
    "avg_view_s": 54,
    "avg_view_pct": 101.44,
    "likes": 1,
+   "subs": 0
+  },
+  {
+   "id": "WV0WqGxQHb4",
+   "title": "Siren vs the Oil Slick! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 165 #Shorts",
+   "series": "RACE",
+   "views": 4,
+   "engaged_views": 1,
+   "viewed_pct": 25.0,
+   "swiped_pct": 75.0,
+   "minutes": 0,
+   "avg_view_s": 4,
+   "avg_view_pct": 13.819999999999999,
+   "likes": 0,
    "subs": 0
   },
   {
@@ -1383,34 +1453,6 @@
    "minutes": 0,
    "avg_view_s": 0,
    "avg_view_pct": 1.01,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "XTuIEMNarGE",
-   "title": "Race Car vs A Giant Swinging Wrecking Ball! Can Nitro Make It? 💥 | Ep. 83 #Shorts",
-   "series": "RACE",
-   "views": 3,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "lHByBBaLVXo",
-   "title": "Taxi vs Giant Lava Potholes! Can Tilly Make It? 🌋🔥 | Ep. 75 #Shorts",
-   "series": "CHALLENGE",
-   "views": 3,
-   "engaged_views": 2,
-   "viewed_pct": 66.7,
-   "swiped_pct": 33.3,
-   "minutes": 1,
-   "avg_view_s": 27,
-   "avg_view_pct": 58.21000000000001,
    "likes": 0,
    "subs": 0
   },
@@ -1513,20 +1555,6 @@
    "subs": 1
   },
   {
-   "id": "74uYD8gkB-0",
-   "title": "Hydro, Grizzly, Siren or Tilly? Last Car Standing! 💥 NEW 3D Graphics | Ep. 154 #Shorts",
-   "series": "CHALLENGE",
-   "views": 2,
-   "engaged_views": 1,
-   "viewed_pct": 50.0,
-   "swiped_pct": 50.0,
-   "minutes": 0,
-   "avg_view_s": 15,
-   "avg_view_pct": 26.839999999999996,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "AbvICeQ1lPE",
    "title": "Crash Battle! Only One Can Win! 💥 | Ep. 29 #Shorts",
    "series": "CHALLENGE",
@@ -1597,6 +1625,20 @@
    "subs": 0
   },
   {
+   "id": "XTuIEMNarGE",
+   "title": "Race Car vs A Giant Swinging Wrecking Ball! Can Nitro Make It? 💥 | Ep. 83 #Shorts",
+   "series": "RACE",
+   "views": 2,
+   "engaged_views": 0,
+   "viewed_pct": 0.0,
+   "swiped_pct": 100.0,
+   "minutes": 0,
+   "avg_view_s": 0,
+   "avg_view_pct": 0,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "YDpVqiqW5ug",
    "title": "Sprinkles, Rocky, Nitro or Siren? Last Car Standing! 💥 NEW 3D Graphics | Ep. 157 #Shorts",
    "series": "CHALLENGE",
@@ -1635,20 +1677,6 @@
    "minutes": 1,
    "avg_view_s": 30,
    "avg_view_pct": 63.85999999999999,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "Zs3y4MjVQ50",
-   "title": "🎆 New Year: Fire Truck vs Monster Truck vs Sports Car vs Race Car! Who Survives? 💥 #NewYear #Shorts",
-   "series": "RACE",
-   "views": 2,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
    "likes": 0,
    "subs": 0
   },
@@ -1793,6 +1821,20 @@
    "subs": 0
   },
   {
+   "id": "74uYD8gkB-0",
+   "title": "Hydro, Grizzly, Siren or Tilly? Last Car Standing! 💥 NEW 3D Graphics | Ep. 154 #Shorts",
+   "series": "CHALLENGE",
+   "views": 1,
+   "engaged_views": 1,
+   "viewed_pct": 100.0,
+   "swiped_pct": 0.0,
+   "minutes": 0,
+   "avg_view_s": 15,
+   "avg_view_pct": 26.839999999999996,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "8_uVESE2cr4",
    "title": "Race Car vs Giant Potholes! Can Nitro Make It? 🚗💥 | Ep. 50 #Shorts",
    "series": "RACE",
@@ -1849,20 +1891,6 @@
    "subs": 0
   },
   {
-   "id": "HrtpeinSfxY",
-   "title": "Will Siren Make It Past the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 119 #Shorts",
-   "series": "CHALLENGE",
-   "views": 1,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "IemgtFt_1Ts",
    "title": "Will Zippy Make It Past the Oil Slick? 🏁 NEW 3D Graphics | Ep. 120 #Shorts",
    "series": "CHALLENGE",
@@ -1873,20 +1901,6 @@
    "minutes": 0,
    "avg_view_s": 1,
    "avg_view_pct": 2.78,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "KIZF_hjOXJY",
-   "title": "Can Grizzly Survive Falling Containers? 🏁 | Ep. 69 #Shorts",
-   "series": "CHALLENGE",
-   "views": 1,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
    "likes": 0,
    "subs": 0
   },
@@ -2003,6 +2017,20 @@
    "subs": 0
   },
   {
+   "id": "lHByBBaLVXo",
+   "title": "Taxi vs Giant Lava Potholes! Can Tilly Make It? 🌋🔥 | Ep. 75 #Shorts",
+   "series": "CHALLENGE",
+   "views": 1,
+   "engaged_views": 1,
+   "viewed_pct": 100.0,
+   "swiped_pct": 0.0,
+   "minutes": 0,
+   "avg_view_s": 39,
+   "avg_view_pct": 81.25,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "oKO-fIaFP3k",
    "title": "Titan, Grizzly, Zippy or Nitro? Last Car Standing! 💥 NEW 3D Graphics | Ep. 151 #Shorts",
    "series": "CHALLENGE",
@@ -2059,34 +2087,6 @@
    "subs": 0
   },
   {
-   "id": "8XC7Jkb0aZA",
-   "title": "Race Car vs Giant Lava Potholes! Can Nitro Make It? 🌋🔥 | Ep. 36 #Shorts",
-   "series": "RACE",
-   "views": 0,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "JCOH6N2Jv_o",
-   "title": "Sports Car vs Giant Lava Potholes! Can Zippy Make It? 🌋🔥 NEW 3D Graphics | Ep. 127 #Shorts",
-   "series": "CHALLENGE",
-   "views": 0,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "WinoMp1Dmzw",
    "title": "Wildest Race Ever! Who Crosses First? 🏁 | Ep. 11 #Shorts",
    "series": "RACE",
@@ -2099,40 +2099,12 @@
    "avg_view_pct": 0,
    "likes": 0,
    "subs": 0
-  },
-  {
-   "id": "ivasm__dTxM",
-   "title": "Will Siren the Police Car Survive Giant Lava Potholes? 🌋🔥 | Ep. 42 #Shorts",
-   "series": "CHALLENGE",
-   "views": 0,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "mzSJunAcKWU",
-   "title": "Will Zippy the Sports Car Survive Giant Potholes? 🚗💥 NEW 3D Graphics | Ep. 114 #Shorts",
-   "series": "CHALLENGE",
-   "views": 0,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
   }
  ],
  "upcoming": [
-  "Tue 29/12 00:00 WIB - Ep 262 - SCHEDULED",
-  "Tue 29/12 04:00 WIB - Ep 263 - SCHEDULED",
-  "Tue 29/12 08:00 WIB - Ep 264 - SCHEDULED",
-  "Wed 30/12 00:00 WIB - Ep 265 - SCHEDULED"
+  "Wed 30/12 00:00 WIB - Ep 265 - SCHEDULED",
+  "Wed 30/12 04:00 WIB - Ep 266 - SCHEDULED",
+  "Wed 30/12 08:00 WIB - Ep 267 - SCHEDULED",
+  "Thu 31/12 00:00 WIB - Ep 268 - SCHEDULED"
  ]
 }
