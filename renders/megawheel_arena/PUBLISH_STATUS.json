@@ -4,7 +4,7 @@
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-29T05:30:33Z",
+ "updated_utc": "2026-12-30T00:47:43Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -31,57 +31,58 @@
   }
  },
  "queue": {
-  "SCHEDULED": 286,
+  "SCHEDULED": 279,
   "DELETED": 1,
+  "HELD": 7,
   "QUEUED": 34
  },
  "next_uploads": [
   {
-   "episode": 265,
+   "episode": 275,
    "role": "short",
-   "publish_at_utc": "2026-12-29T17:00:00Z",
+   "publish_at_utc": "2026-12-30T19:00:00Z",
    "status": "SCHEDULED"
   },
   {
-   "episode": 266,
-   "role": "race",
-   "publish_at_utc": "2026-12-29T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 267,
-   "role": "smash",
-   "publish_at_utc": "2026-12-30T01:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 268,
+   "episode": 276,
    "role": "short",
-   "publish_at_utc": "2026-12-30T17:00:00Z",
+   "publish_at_utc": "2026-12-31T19:00:00Z",
    "status": "SCHEDULED"
   },
   {
-   "episode": 269,
-   "role": "race",
-   "publish_at_utc": "2026-12-30T21:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 270,
-   "role": "smash",
-   "publish_at_utc": "2026-12-31T01:00:00Z",
-   "status": "SCHEDULED"
-  },
-  {
-   "episode": 271,
+   "episode": 277,
    "role": "short",
-   "publish_at_utc": "2026-12-31T17:00:00Z",
+   "publish_at_utc": "2027-01-01T19:00:00Z",
    "status": "SCHEDULED"
   },
   {
-   "episode": 272,
-   "role": "race",
-   "publish_at_utc": "2026-12-31T21:00:00Z",
+   "episode": 278,
+   "role": "short",
+   "publish_at_utc": "2027-01-02T19:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 279,
+   "role": "short",
+   "publish_at_utc": "2027-01-03T19:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 280,
+   "role": "short",
+   "publish_at_utc": "2027-01-04T19:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 281,
+   "role": "short",
+   "publish_at_utc": "2027-01-05T19:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 282,
+   "role": "short",
+   "publish_at_utc": "2027-01-06T19:00:00Z",
    "status": "SCHEDULED"
   }
  ]

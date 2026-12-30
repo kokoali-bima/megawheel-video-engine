@@ -2716,98 +2716,105 @@
   {
    "episode": 267,
    "video_id": "MW_SMASH_3D_S10153",
-   "status": "SCHEDULED",
+   "status": "HELD",
    "publish_at_utc": "2026-12-30T01:00:00Z",
    "role": "smash",
    "title": "\ud83c\udf86 New Year: Guest Star Rocky Joins the Smash Arena! Who Survives? \ud83d\udca5 #NewYear #Shorts",
    "upload_started": "2026-12-27T05:00:08.323552+00:00",
-   "url": "https://www.youtube.com/shorts/0c5hM4kt6Wo"
+   "url": "https://www.youtube.com/shorts/0c5hM4kt6Wo",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
   },
   {
    "episode": 268,
    "video_id": "MW_PENDULUM_3D_S813",
-   "status": "SCHEDULED",
+   "status": "HELD",
    "publish_at_utc": "2026-12-30T17:00:00Z",
    "role": "short",
    "title": "\ud83c\udf86 New Year: Can Tilly the Taxi Survive A Giant Swinging Wrecking Ball? \ud83d\udca5 #NewYear #Shorts",
    "upload_started": "2026-12-27T05:00:28.234682+00:00",
-   "url": "https://www.youtube.com/shorts/dIcaHiFk-Ak"
-  },
-  {
-   "episode": 269,
-   "video_id": "MW_RACE_3D_S3768",
-   "status": "SCHEDULED",
-   "publish_at_utc": "2026-12-30T21:00:00Z",
-   "role": "race",
-   "title": "\ud83c\udf86 New Year: Rocky Meets Falling Containers! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
-   "upload_started": "2026-12-27T05:00:46.812860+00:00",
-   "url": "https://www.youtube.com/shorts/b2c5aeRqJ_k"
-  },
-  {
-   "episode": 270,
-   "video_id": "MW_SMASH_3D_S10047",
-   "status": "SCHEDULED",
-   "publish_at_utc": "2026-12-31T01:00:00Z",
-   "role": "smash",
-   "title": "\ud83c\udf86 New Year: Fire Truck vs Monster Truck vs Race Car vs Police Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
-   "upload_started": "2026-12-27T05:01:01.433651+00:00",
-   "url": "https://www.youtube.com/shorts/AakzAI_aW5o"
-  },
-  {
-   "episode": 271,
-   "video_id": "MW_DOMINO_3D_S748",
-   "status": "SCHEDULED",
-   "publish_at_utc": "2026-12-31T17:00:00Z",
-   "role": "short",
-   "title": "\ud83c\udf86 New Year: Will Siren Make It Past Giant Falling Dominoes? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
-   "upload_started": "2026-12-27T05:01:17.964893+00:00",
-   "url": "https://www.youtube.com/shorts/tmKwd8OikfY"
-  },
-  {
-   "episode": 272,
-   "video_id": "MW_RACE_3D_S3831",
-   "status": "SCHEDULED",
-   "publish_at_utc": "2026-12-31T21:00:00Z",
-   "role": "race",
-   "title": "\ud83c\udf86 New Year: Can Siren Survive the Ice Dragon? \ud83c\udfc1 #NewYear #Shorts",
-   "upload_started": "2026-12-28T05:00:09.557821+00:00",
-   "url": "https://www.youtube.com/shorts/6Ny_-AuAhIs"
-  },
-  {
-   "episode": 273,
-   "video_id": "MW_SMASH_3D_S11185",
-   "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-01T01:00:00Z",
-   "role": "smash",
-   "title": "\ud83c\udf86 New Year: School Bus vs Monster Truck vs Taxi vs Sports Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
-   "upload_started": "2026-12-28T05:00:23.780113+00:00",
-   "url": "https://www.youtube.com/shorts/t_72lbe4jbk"
+   "url": "https://www.youtube.com/shorts/dIcaHiFk-Ak",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
   },
   {
    "episode": 275,
    "video_id": "MW_STORY_3D_S3106",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-01T17:00:00Z",
+   "publish_at_utc": "2026-12-30T19:00:00Z",
    "role": "short",
    "title": "What's Ticking Inside This Gift? #Shorts",
    "upload_started": "2026-12-28T05:00:37.718162+00:00",
    "url": "https://www.youtube.com/shorts/1OmQWTplmWI"
   },
   {
+   "episode": 269,
+   "video_id": "MW_RACE_3D_S3768",
+   "status": "HELD",
+   "publish_at_utc": "2026-12-30T21:00:00Z",
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Rocky Meets Falling Containers! Who Wins the Race? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:00:46.812860+00:00",
+   "url": "https://www.youtube.com/shorts/b2c5aeRqJ_k",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
+  },
+  {
+   "episode": 270,
+   "video_id": "MW_SMASH_3D_S10047",
+   "status": "HELD",
+   "publish_at_utc": "2026-12-31T01:00:00Z",
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: Fire Truck vs Monster Truck vs Race Car vs Police Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:01:01.433651+00:00",
+   "url": "https://www.youtube.com/shorts/AakzAI_aW5o",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
+  },
+  {
+   "episode": 271,
+   "video_id": "MW_DOMINO_3D_S748",
+   "status": "HELD",
+   "publish_at_utc": "2026-12-31T17:00:00Z",
+   "role": "short",
+   "title": "\ud83c\udf86 New Year: Will Siren Make It Past Giant Falling Dominoes? \ud83d\ude97\ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-27T05:01:17.964893+00:00",
+   "url": "https://www.youtube.com/shorts/tmKwd8OikfY",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
+  },
+  {
    "episode": 276,
    "video_id": "MW_STORY_3D_S3120",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-01T21:00:00Z",
+   "publish_at_utc": "2026-12-31T19:00:00Z",
    "role": "short",
    "title": "Wait... Who Is Driving This Car? #Shorts",
    "upload_started": "2026-12-28T05:00:52.477107+00:00",
    "url": "https://www.youtube.com/shorts/pfJAgRL51hM"
   },
   {
+   "episode": 272,
+   "video_id": "MW_RACE_3D_S3831",
+   "status": "HELD",
+   "publish_at_utc": "2026-12-31T21:00:00Z",
+   "role": "race",
+   "title": "\ud83c\udf86 New Year: Can Siren Survive the Ice Dragon? \ud83c\udfc1 #NewYear #Shorts",
+   "upload_started": "2026-12-28T05:00:09.557821+00:00",
+   "url": "https://www.youtube.com/shorts/6Ny_-AuAhIs",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
+  },
+  {
+   "episode": 273,
+   "video_id": "MW_SMASH_3D_S11185",
+   "status": "HELD",
+   "publish_at_utc": "2027-01-01T01:00:00Z",
+   "role": "smash",
+   "title": "\ud83c\udf86 New Year: School Bus vs Monster Truck vs Taxi vs Sports Car! Who Survives? \ud83d\udca5 #NewYear #Shorts",
+   "upload_started": "2026-12-28T05:00:23.780113+00:00",
+   "url": "https://www.youtube.com/shorts/t_72lbe4jbk",
+   "held_note": "owner 2026-12-30: old types stopped; private on YouTube, no publish time"
+  },
+  {
    "episode": 277,
    "video_id": "MW_STORY_3D_S3103",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-02T01:00:00Z",
+   "publish_at_utc": "2027-01-01T19:00:00Z",
    "role": "short",
    "title": "Something Is Following The Taxi #Shorts",
    "upload_started": "2026-12-28T05:01:06.694706+00:00",
@@ -2817,7 +2824,7 @@
    "episode": 278,
    "video_id": "MW_STORY_3D_S3102",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-02T17:00:00Z",
+   "publish_at_utc": "2027-01-02T19:00:00Z",
    "role": "short",
    "title": "This Box Is Not A Box #Shorts",
    "upload_started": "2026-12-29T05:00:09.681282+00:00",
@@ -2827,7 +2834,7 @@
    "episode": 279,
    "video_id": "MW_STORY_3D_S3107",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-02T21:00:00Z",
+   "publish_at_utc": "2027-01-03T19:00:00Z",
    "role": "short",
    "title": "Why Is This Monster Truck So Slow? #Shorts",
    "upload_started": "2026-12-29T05:00:30.198417+00:00",
@@ -2837,7 +2844,7 @@
    "episode": 280,
    "video_id": "MW_STORY_3D_S3112",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-03T01:00:00Z",
+   "publish_at_utc": "2027-01-04T19:00:00Z",
    "role": "short",
    "title": "How Did The Fastest Car Lose? #Shorts",
    "upload_started": "2026-12-29T05:00:49.376442+00:00",
@@ -2847,7 +2854,7 @@
    "episode": 281,
    "video_id": "MW_STORY_3D_S3105",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-03T17:00:00Z",
+   "publish_at_utc": "2027-01-05T19:00:00Z",
    "role": "short",
    "title": "Can A School Bus Outrun This Rock? #Shorts",
    "upload_started": "2026-12-29T05:01:05.324714+00:00",
@@ -2857,7 +2864,7 @@
    "episode": 282,
    "video_id": "MW_STORY_3D_S3104",
    "status": "SCHEDULED",
-   "publish_at_utc": "2027-01-03T21:00:00Z",
+   "publish_at_utc": "2027-01-06T19:00:00Z",
    "role": "short",
    "title": "He's Stuck In The Same 5 Seconds #Shorts",
    "upload_started": "2026-12-29T05:01:23.197867+00:00",
@@ -2867,238 +2874,238 @@
    "episode": 283,
    "video_id": "MW_STORY_3D_S3116",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-04T01:00:00Z",
+   "publish_at_utc": "2027-01-07T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 284,
    "video_id": "MW_STORY_3D_S3115",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-04T17:00:00Z",
+   "publish_at_utc": "2027-01-08T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 285,
    "video_id": "MW_STORY_3D_S3118",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-04T21:00:00Z",
+   "publish_at_utc": "2027-01-09T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 286,
    "video_id": "MW_STORY_3D_S3111",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-05T01:00:00Z",
+   "publish_at_utc": "2027-01-10T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 287,
    "video_id": "MW_STORY_3D_S3119",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-05T17:00:00Z",
+   "publish_at_utc": "2027-01-11T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 288,
    "video_id": "MW_STORY_3D_S3113",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-05T21:00:00Z",
+   "publish_at_utc": "2027-01-12T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 289,
    "video_id": "MW_STORY_3D_S3110",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-06T01:00:00Z",
+   "publish_at_utc": "2027-01-13T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 290,
    "video_id": "MW_STORY_3D_S3101",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-06T17:00:00Z",
+   "publish_at_utc": "2027-01-14T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 291,
    "video_id": "MW_STORY_3D_S3108",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-06T21:00:00Z",
+   "publish_at_utc": "2027-01-15T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 292,
    "video_id": "MW_STORY_3D_S3109",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-07T01:00:00Z",
+   "publish_at_utc": "2027-01-16T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 293,
    "video_id": "MW_STORY_3D_S3121",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-07T17:00:00Z",
+   "publish_at_utc": "2027-01-17T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 294,
    "video_id": "MW_STORY_3D_S3117",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-07T21:00:00Z",
+   "publish_at_utc": "2027-01-18T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 295,
    "video_id": "MW_STORY_3D_S3114",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-08T01:00:00Z",
+   "publish_at_utc": "2027-01-19T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 296,
    "video_id": "MW_STORY_3D_S3201",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-08T17:00:00Z",
+   "publish_at_utc": "2027-01-20T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 297,
    "video_id": "MW_STORY_3D_S3202",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-08T21:00:00Z",
+   "publish_at_utc": "2027-01-21T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 298,
    "video_id": "MW_STORY_3D_S3203",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-09T01:00:00Z",
+   "publish_at_utc": "2027-01-22T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 299,
    "video_id": "MW_STORY_3D_S3204",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-09T17:00:00Z",
+   "publish_at_utc": "2027-01-23T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 300,
    "video_id": "MW_STORY_3D_S3205",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-09T21:00:00Z",
+   "publish_at_utc": "2027-01-24T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 301,
    "video_id": "MW_STORY_3D_S3206",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-10T01:00:00Z",
+   "publish_at_utc": "2027-01-25T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 302,
    "video_id": "MW_STORY_3D_S3207",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-10T17:00:00Z",
+   "publish_at_utc": "2027-01-26T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 303,
    "video_id": "MW_STORY_3D_S3208",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-10T21:00:00Z",
+   "publish_at_utc": "2027-01-27T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 304,
    "video_id": "MW_STORY_3D_S3209",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-11T01:00:00Z",
+   "publish_at_utc": "2027-01-28T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 305,
    "video_id": "MW_STORY_3D_S3210",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-11T17:00:00Z",
+   "publish_at_utc": "2027-01-29T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 306,
    "video_id": "MW_STORY_3D_S3211",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-11T21:00:00Z",
+   "publish_at_utc": "2027-01-30T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 307,
    "video_id": "MW_STORY_3D_S3212",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-12T01:00:00Z",
+   "publish_at_utc": "2027-01-31T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 308,
    "video_id": "MW_STORY_3D_S3213",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-12T17:00:00Z",
+   "publish_at_utc": "2027-02-01T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 309,
    "video_id": "MW_STORY_3D_S3214",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-12T21:00:00Z",
+   "publish_at_utc": "2027-02-02T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 310,
    "video_id": "MW_STORY_3D_S3215",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-13T01:00:00Z",
+   "publish_at_utc": "2027-02-03T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 311,
    "video_id": "MW_STORY_3D_S3216",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-13T17:00:00Z",
+   "publish_at_utc": "2027-02-04T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 312,
    "video_id": "MW_STORY_3D_S3217",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-13T21:00:00Z",
+   "publish_at_utc": "2027-02-05T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 313,
    "video_id": "MW_STORY_3D_S3218",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-14T01:00:00Z",
+   "publish_at_utc": "2027-02-06T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 314,
    "video_id": "MW_STORY_3D_S3219",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-14T17:00:00Z",
+   "publish_at_utc": "2027-02-07T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 315,
    "video_id": "MW_STORY_3D_S3220",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-14T21:00:00Z",
+   "publish_at_utc": "2027-02-08T19:00:00Z",
    "role": "short"
   },
   {
    "episode": 316,
    "video_id": "MW_STORY_3D_S3221",
    "status": "QUEUED",
-   "publish_at_utc": "2027-01-15T01:00:00Z",
+   "publish_at_utc": "2027-02-09T19:00:00Z",
    "role": "short"
   }
  ]

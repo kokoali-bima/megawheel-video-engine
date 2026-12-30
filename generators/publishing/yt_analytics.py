@@ -77,7 +77,7 @@ def upcoming(hours=36):
     out = []
     for it in items:
         t = dt.datetime.fromisoformat(it["publish_at_utc"].replace("Z", "+00:00"))
-        if now <= t <= now + dt.timedelta(hours=hours):
+        if it["status"] != "HELD" and now <= t <= now + dt.timedelta(hours=hours):
             wib = t + dt.timedelta(hours=7)
             out.append(f"{wib:%a %d/%m %H:%M} WIB - Ep {it['episode']} - {it['status']}")
     return out
