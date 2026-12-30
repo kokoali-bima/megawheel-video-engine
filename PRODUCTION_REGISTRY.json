@@ -18384,7 +18384,7 @@
       ],
       "theme": "noon-clear-mountains",
       "track_id": "story3d_j16@noon-clear-mountains",
-      "status": "APPROVED",
+      "status": "UPLOADED_SCHEDULED 2027-01-07T19:00:00Z",
       "duration": 20.4,
       "outcomes": [],
       "created": "2026-12-27",
@@ -18395,13 +18395,13 @@
       "title_base": "One Bite And She Couldn't Stop Growing",
       "episode": 283,
       "season": 10,
-      "upload_date": null,
-      "youtube_url": null,
+      "upload_date": "2026-12-30",
+      "youtube_url": "https://www.youtube.com/shorts/-IcXYaiWz0w",
       "staged_at": 1798336966.1,
       "approved_date": "2026-12-27",
       "title": "One Bite And She Couldn't Stop Growing #Shorts",
       "drive_id": "1mWgM_-mFU4GNwX2zMMbD9F9aCuM5eLuA",
-      "drive_path": "me/ai-develop/ipandu-video/review/approved/E283_MW_STORY_3D_S3116.mp4"
+      "drive_path": "me/ai-develop/ipandu-video/archive/S10/E283_MW_STORY_3D_S3116.mp4"
     },
     {
       "video_id": "MW_STORY_3D_S3115",

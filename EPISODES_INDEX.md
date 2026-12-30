@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-30 00:47) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-30 05:02) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -296,7 +296,7 @@
 | 280 | `MW_STORY_3D_S3112` | story3d | UPLOADED_SCHEDULED 2027-01-04T19:00:00Z | Mon 2027-01-04 14:00 | https://www.youtube.com/shorts/RS5fYLfC3LE |
 | 281 | `MW_STORY_3D_S3105` | story3d | UPLOADED_SCHEDULED 2027-01-05T19:00:00Z | Tue 2027-01-05 14:00 | https://www.youtube.com/shorts/NHTuEsP6dQQ |
 | 282 | `MW_STORY_3D_S3104` | story3d | UPLOADED_SCHEDULED 2027-01-06T19:00:00Z | Wed 2027-01-06 14:00 | https://www.youtube.com/shorts/pFBgGi85dKk |
-| 283 | `MW_STORY_3D_S3116` | story3d | APPROVED | Thu 2027-01-07 14:00 |  |
+| 283 | `MW_STORY_3D_S3116` | story3d | UPLOADED_SCHEDULED 2027-01-07T19:00:00Z | Thu 2027-01-07 14:00 | https://www.youtube.com/shorts/-IcXYaiWz0w |
 | 284 | `MW_STORY_3D_S3115` | story3d | APPROVED | Fri 2027-01-08 14:00 |  |
 | 285 | `MW_STORY_3D_S3118` | story3d | APPROVED | Sat 2027-01-09 14:00 |  |
 | 286 | `MW_STORY_3D_S3111` | story3d | APPROVED | Sun 2027-01-10 14:00 |  |
@@ -4011,9 +4011,9 @@
 - **Tema / narator:** noon-clear-mountains / 
 - **Durasi:** 20.4 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Siren (police) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-07T19:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-07T19:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-07T19:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/-IcXYaiWz0w
 
 ## Ep. 284 — `MW_STORY_3D_S3115`
 
