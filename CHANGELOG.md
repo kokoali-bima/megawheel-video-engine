@@ -3,12 +3,22 @@
 Dibuat otomatis oleh `tools/make_changelog.py` dari riwayat git (terbaru di atas). Setelan terbaik yang
 berlaku: **CONFIG_BEST.md**. Kesalahan & pelajaran: **ERROR_LOG.md**.
 
+## 2026-12-30
+**📤 Upload / antrean / Drive**
+- `ac5e18e` publish: daily run 2026-12-30 [cron daily_publish.sh]
+- `57c429f` publish: old types stopped, one story Short a day at 14:00 ET from 30 Dec (owner 2026-12-30); Ep. 267-273 private
+
 ## 2026-12-29
 **📤 Upload / antrean / Drive**
 - `8a1e609` publish: 21 story Shorts (Ep. 296-316) approved and scheduled 8-14 Jan 2027, 3 a day (owner OK 2026-12-29)
 - `1b20622` publish: daily run 2026-12-29 [cron daily_publish.sh]
 **🔧 Lain-lain**
 - `cf98a09` auto: records left uncommitted before daily run
+<details><summary>otomatis VM (1)</summary>
+
+- `3463e32` analytics: daily report 2026-12-29
+
+</details>
 
 ## 2026-12-28
 **📤 Upload / antrean / Drive**
