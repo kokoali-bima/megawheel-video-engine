@@ -1,28 +1,28 @@
 # ANALYTICS_REPORT — MegaWheel Arena
 
-Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_analytics.py.
+Periode 2026-12-03 s/d 2026-12-30 (28 hari). Dibuat 2026-12-31 06:30 oleh yt_analytics.py.
 
-**Channel:** 36,212 views · 11,679 engaged (32.3% viewed / 67.7% swiped) · 5,411 menit tontonan · +34 subscriber
+**Channel:** 35,849 views · 11,533 engaged (32.2% viewed / 67.8% swiped) · 5,312 menit tontonan · +34 subscriber
 
 ## Per seri
 
 | Seri | Video | Views | Engaged | Viewed % | Rata-rata views | Rata-rata % ditonton | Subs |
 |---|---|---|---|---|---|---|---|
-| CHALLENGE | 75 | 20,580 | 6,835 | 33.2% | 274 | 43% | 17 |
-| RACE | 47 | 8,760 | 3,170 | 36.2% | 186 | 40% | 10 |
-| SMASH | 19 | 6,864 | 1,669 | 24.3% | 361 | 57% | 2 |
+| CHALLENGE | 75 | 20,809 | 6,916 | 33.2% | 277 | 44% | 17 |
+| RACE | 49 | 8,148 | 2,940 | 36.1% | 166 | 41% | 10 |
+| SMASH | 19 | 6,884 | 1,672 | 24.3% | 362 | 66% | 2 |
 | STORY | 3 | 8 | 5 | 62.5% | 2 | 44% | 0 |
 
 ## Per video (urut views)
 
 | Video | Seri | Views | Viewed % | Menit | Durasi rata2 (dtk) | % ditonton | Likes | Subs |
 |---|---|---|---|---|---|---|---|---|
-| [Why Won't This Police Car Stop Chasing Him? #Shorts](https://youtu.be/985stcV0PZc) | CHALLENGE | 1,382 | 46.4% | 233 | 19 | 73% | 9 | 1 |
+| [Why Won't This Police Car Stop Chasing Him? #Shorts](https://youtu.be/985stcV0PZc) | CHALLENGE | 1,546 | 46.2% | 259 | 19 | 73% | 13 | 1 |
 | [Nitro vs the UFO! Who Wins the Race? 🏁 NEW 3D Graphics / Ep. 189 #Shor](https://youtu.be/gsXmrJZItng) | RACE | 1,135 | 31.1% | 134 | 19 | 59% | 2 | 1 |
 | [Guest Star Zippy Joins the Smash Arena! Who Survives? 💥 #Shorts](https://youtu.be/p-wefyNUEuY) | SMASH | 1,110 | 34.9% | 163 | 21 | 61% | 6 | 1 |
 | [Titan vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics / Ep](https://youtu.be/CJtcIS1c8oQ) | RACE | 1,089 | 39.8% | 179 | 20 | 65% | 7 | 1 |
+| [Can Zippy the Sports Car Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graph](https://youtu.be/zgUurddCSrw) | CHALLENGE | 1,063 | 38.7% | 191 | 25 | 49% | 9 | 0 |
 | [Sports Car vs Slippery Splash Zone! Can Zippy Make It? 💦🚗 NEW 3D Graph](https://youtu.be/o-S44w0Psh4) | CHALLENGE | 1,062 | 36.0% | 156 | 21 | 44% | 5 | 1 |
-| [Can Zippy the Sports Car Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graph](https://youtu.be/zgUurddCSrw) | CHALLENGE | 1,062 | 38.7% | 191 | 25 | 49% | 9 | 0 |
 | [Race Car vs Deadly Dungeon Traps! Can Nitro Make It? 🪓🌋 NEW 3D Graphic](https://youtu.be/zNs8OccJSRM) | RACE | 1,061 | 46.0% | 200 | 22 | 47% | 12 | 0 |
 | [Will Zippy the Sports Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphic](https://youtu.be/qA0sndEy-O4) | CHALLENGE | 1,059 | 39.3% | 197 | 25 | 51% | 6 | 2 |
 | [Can Nitro Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics / Ep. 208 #Sho](https://youtu.be/rpphgxIS0fk) | CHALLENGE | 1,052 | 39.8% | 291 | 31 | 61% | 8 | 3 |
@@ -41,9 +41,9 @@ Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_ana
 | [Can Titan Survive the Crusher? 🏁 #Shorts](https://youtu.be/MLKRCxfzyFE) | RACE | 1,003 | 42.3% | 159 | 19 | 56% | 5 | 0 |
 | [Guest Star Hydro Joins the Smash Arena! Who Survives? 💥 #Shorts](https://youtu.be/vCE7FJ8W0mU) | SMASH | 1,000 | 23.2% | 91 | 18 | 51% | 1 | 0 |
 | [Will Siren Make It Past the Splash Zone? 🚗💥 NEW 3D Graphics / Ep. 205 ](https://youtu.be/t_s1_Qj7QtM) | CHALLENGE | 942 | 34.2% | 157 | 26 | 52% | 3 | 0 |
-| [🎆 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Surviv](https://youtu.be/4vkEl10mEOw) | CHALLENGE | 916 | 34.4% | 99 | 15 | 47% | 3 | 0 |
+| [🎆 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Surviv](https://youtu.be/4vkEl10mEOw) | CHALLENGE | 913 | 34.5% | 99 | 15 | 47% | 3 | 0 |
 | [🎆 New Year: Can Siren the Police Car Survive A Giant Swinging Wrecking](https://youtu.be/DsjG0DnXdis) | CHALLENGE | 889 | 27.2% | 89 | 18 | 35% | 7 | 1 |
-| [🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewY](https://youtu.be/0VlegO2XcIM) | CHALLENGE | 878 | 23.9% | 101 | 23 | 42% | 5 | 0 |
+| [🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewY](https://youtu.be/0VlegO2XcIM) | CHALLENGE | 877 | 23.8% | 100 | 23 | 42% | 5 | 0 |
 | [Who Survives the Lava Smash Arena? 💥 #Shorts](https://youtu.be/akgsBZZVw4s) | SMASH | 785 | 32.9% | 93 | 18 | 50% | 3 | 1 |
 | [Will Nitro the Race Car Survive Slippery Splash Zone? 💦🚗 #Shorts](https://youtu.be/L7J27RWSZjM) | RACE | 732 | 22.8% | 69 | 19 | 36% | 3 | 1 |
 | [Will Siren Make It Past Falling Containers? 🏁 #Shorts](https://youtu.be/ZFkSdJIxzeA) | CHALLENGE | 630 | 42.1% | 107 | 21 | 61% | 6 | 1 |
@@ -51,48 +51,50 @@ Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_ana
 | [Race Champion Zippy Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep. 1](https://youtu.be/dqCkAt67xA0) | SMASH | 545 | 19.4% | 45 | 20 | 62% | 0 | 0 |
 | [Race Champion Buster Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep. ](https://youtu.be/UZg1D3A_YF4) | SMASH | 515 | 21.2% | 46 | 20 | 56% | 3 | 0 |
 | [Race Champion Rocky Crashes the Smash Arena! 💥 #Shorts](https://youtu.be/AZc6zcAnIq4) | SMASH | 500 | 16.8% | 37 | 19 | 54% | 2 | 0 |
-| [Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics / Ep. 185 #Short](https://youtu.be/uUcN0Dic-IQ) | RACE | 372 | 36.8% | 66 | 25 | 43% | 6 | 0 |
 | [Guest Star Tilly Joins the Smash Arena! Who Survives? 💥 #Shorts](https://youtu.be/SeYXy2Axosw) | SMASH | 351 | 17.9% | 19 | 10 | 31% | 3 | 0 |
 | [Siren vs Giant Falling Dominoes! Who Makes It? 🚗💥 #Shorts](https://youtu.be/303cq1aJKPI) | CHALLENGE | 334 | 18.9% | 80 | 70 | 144% | 1 | 0 |
 | [🎆 New Year: Will Siren Make It Past Giant Speed Bumps? 🚗💥 #NewYear #Sh](https://youtu.be/L9jQD3by7x8) | CHALLENGE | 307 | 20.5% | 48 | 27 | 54% | 0 | 0 |
-| [Will Nitro the Race Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics ](https://youtu.be/l_HIJFBogkg) | RACE | 298 | 38.3% | 64 | 29 | 61% | 3 | 1 |
-| [Rocky vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics / Ep](https://youtu.be/5NSGHZq_v9k) | RACE | 235 | 26.8% | 21 | 16 | 49% | 2 | 0 |
+| [🎆 New Year: Monster Truck vs Race Car vs Police Car vs Fire Truck! Who](https://youtu.be/Ye4HkeJPd_Y) | RACE | 201 | 25.9% | 18 | 16 | 44% | 0 | 0 |
 | [🎆 New Year: School Bus vs Monster Truck vs Taxi vs Police Car! Who Sur](https://youtu.be/EvVBbyde_sc) | CHALLENGE | 194 | 27.8% | 32 | 31 | 82% | 0 | 0 |
 | [🎆 New Year: Can Buster Survive the Laser? 🏁 #NewYear #Shorts](https://youtu.be/o8DdlsUwZyg) | RACE | 181 | 29.8% | 27 | 27 | 82% | 1 | 0 |
+| [Will Nitro the Race Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics ](https://youtu.be/l_HIJFBogkg) | RACE | 175 | 47.4% | 50 | 31 | 66% | 3 | 1 |
 | [Guest Star Grizzly Joins the Smash Arena! Who Survives? 💥 #Shorts](https://youtu.be/_P8cFYt39PY) | SMASH | 174 | 14.4% | 9 | 16 | 48% | 0 | 0 |
 | [Race Champion Sprinkles Crashes the Smash Arena! 💥 #Shorts](https://youtu.be/eECmKduAkkw) | SMASH | 168 | 19.0% | 14 | 18 | 51% | 2 | 0 |
 | [Can Buster Survive the Fire Dragon? 🏁 #Shorts](https://youtu.be/HQ1kk1FF7Ag) | RACE | 164 | 17.1% | 8 | 12 | 37% | 1 | 0 |
-| [Can Zippy Survive a Giant Wrecking Ball? 🚗💥 #Shorts](https://youtu.be/FIJZMwPljvI) | CHALLENGE | 159 | 13.2% | 14 | 33 | 66% | 0 | 0 |
-| [Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics / Ep. 179 #Short](https://youtu.be/P-Nphfrm9ug) | RACE | 147 | 49.7% | 62 | 34 | 93% | 2 | 0 |
+| [Can Zippy Survive a Giant Wrecking Ball? 🚗💥 #Shorts](https://youtu.be/FIJZMwPljvI) | CHALLENGE | 160 | 13.1% | 14 | 33 | 66% | 0 | 0 |
 | [School Bus vs Monster Truck vs Police Car vs Taxi! Who Survives? 💥 #Sh](https://youtu.be/mHq0GW2OUQs) | CHALLENGE | 122 | 12.3% | 6 | 17 | 49% | 0 | 0 |
+| [🎆 New Year: Zippy vs Giant Speed Bumps! Who Makes It? 🚗💥 #NewYear #Sho](https://youtu.be/uSby8d6bqMk) | CHALLENGE | 105 | 18.1% | 9 | 24 | 50% | 1 | 0 |
 | [Sports Car vs A Giant Swinging Wrecking Ball! Can Zippy Make It? 💥 #Sh](https://youtu.be/ykhT1vjSpuc) | CHALLENGE | 100 | 16.0% | 5 | 13 | 25% | 0 | 0 |
 | [Will Nitro Make It Past the Splash Zone? 🚗💥 #Shorts](https://youtu.be/WnwOU7AOgm4) | CHALLENGE | 81 | 11.1% | 4 | 18 | 38% | 1 | 0 |
 | [Can Nitro Survive the Fire Dragon? 🏁 #Shorts](https://youtu.be/926gCtnl0Qg) | RACE | 74 | 25.7% | 11 | 33 | 101% | 1 | 0 |
 | [🎆 New Year: Giant Falling Dominoes: Can Tilly Make It? 🚗💥 #NewYear #Sh](https://youtu.be/zGY3oOPkAQU) | CHALLENGE | 72 | 23.6% | 7 | 16 | 34% | 0 | 0 |
-| [Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Gra](https://youtu.be/U3oGHMwFI0I) | CHALLENGE | 43 | 32.6% | 11 | 44 | 82% | 0 | 0 |
 | [Can Nitro Survive the Laser? 🏁 #Shorts](https://youtu.be/1fIlzEOcLAs) | RACE | 40 | 40.0% | 5 | 20 | 61% | 0 | 0 |
+| [🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Sho](https://youtu.be/BAiYXiT6c3g) | RACE | 40 | 37.5% | 4 | 14 | 42% | 2 | 0 |
+| [🎆 New Year: Race Champion Titan Crashes the Smash Arena! 💥 #NewYear #S](https://youtu.be/kIdDaUg2taw) | SMASH | 38 | 21.1% | 12 | 86 | 248% | 1 | 0 |
 | [Race Champion Tilly Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep. 1](https://youtu.be/9_PLzqxD2TU) | SMASH | 37 | 10.8% | 1 | 12 | 36% | 0 | 0 |
-| [🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Sho](https://youtu.be/BAiYXiT6c3g) | RACE | 33 | 39.4% | 3 | 12 | 35% | 2 | 0 |
 | [🎆 New Year: Tilly vs the Ice Dragon! Who Wins the Race? 🏁 #NewYear #Sh](https://youtu.be/yPuj1mOY8ZQ) | RACE | 27 | 25.9% | 1 | 12 | 36% | 0 | 0 |
-| [Race Champion Grizzly Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep.](https://youtu.be/NuxmaKrgJGs) | SMASH | 22 | 36.4% | 5 | 41 | 114% | 0 | 0 |
+| [Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics / Ep. 185 #Short](https://youtu.be/uUcN0Dic-IQ) | RACE | 23 | 47.8% | 6 | 35 | 60% | 0 | 0 |
+| [Race Champion Grizzly Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep.](https://youtu.be/NuxmaKrgJGs) | SMASH | 21 | 38.1% | 5 | 41 | 114% | 0 | 0 |
 | [Titan vs the Ice Dragon! Who Wins the Race? 🏁 #Shorts](https://youtu.be/DGSpBOgrq0o) | RACE | 16 | 18.8% | 0 | 4 | 12% | 1 | 0 |
-| [Guest Star Siren Joins the Smash Arena! Who Survives? 💥 NEW 3D Graphic](https://youtu.be/B3PvTz1H3Jc) | SMASH | 15 | 40.0% | 3 | 29 | 85% | 1 | 0 |
 | [Can Grizzly Survive the Meteors? 🏁 NEW 3D Graphics / Ep. 218 #Shorts](https://youtu.be/PO_XBH_BqDc) | RACE | 15 | 33.3% | 2 | 25 | 74% | 0 | 0 |
-| [Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics / E](https://youtu.be/ZKE023C4M4U) | CHALLENGE | 14 | 35.7% | 1 | 11 | 19% | 1 | 0 |
-| [🎆 New Year: Race Champion Titan Crashes the Smash Arena! 💥 #NewYear #S](https://youtu.be/kIdDaUg2taw) | SMASH | 13 | 30.8% | 1 | 17 | 49% | 0 | 0 |
+| [🎆 New Year: Can Buster Survive the Meteors? 🏁 #NewYear #Shorts](https://youtu.be/i1NURCPY-NI) | RACE | 14 | 35.7% | 1 | 14 | 42% | 0 | 0 |
+| [Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics / E](https://youtu.be/ZKE023C4M4U) | CHALLENGE | 13 | 30.8% | 1 | 13 | 22% | 1 | 0 |
+| [Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Gra](https://youtu.be/U3oGHMwFI0I) | CHALLENGE | 11 | 36.4% | 2 | 30 | 56% | 0 | 0 |
+| [Rocky vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics / Ep](https://youtu.be/5NSGHZq_v9k) | RACE | 10 | 20.0% | 0 | 25 | 75% | 0 | 0 |
+| [Guest Star Siren Joins the Smash Arena! Who Survives? 💥 NEW 3D Graphic](https://youtu.be/B3PvTz1H3Jc) | SMASH | 10 | 50.0% | 1 | 18 | 53% | 0 | 0 |
 | [Sprinkles vs the Oil Slick! Who Wins the Race? 🏁 #Shorts](https://youtu.be/NfuHpllhzuM) | RACE | 9 | 44.4% | 1 | 12 | 34% | 0 | 0 |
-| [Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics / Ep. 176 #](https://youtu.be/yfq9VtiDAE4) | CHALLENGE | 9 | 44.4% | 1 | 15 | 28% | 0 | 0 |
 | [Can Tilly Survive the Splash Zone? 🚗💥 NEW 3D Graphics / Ep. 170 #Short](https://youtu.be/7R0UVh3TPOU) | RACE | 8 | 25.0% | 1 | 32 | 68% | 0 | 0 |
+| [Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics / Ep. 179 #Short](https://youtu.be/P-Nphfrm9ug) | RACE | 8 | 12.5% | 0 | 36 | 100% | 1 | 0 |
 | [Can Siren Survive the Fire Dragon? 🏁 NEW 3D Graphics / Ep. 184 #Shorts](https://youtu.be/RY6EndVfIFY) | RACE | 8 | 25.0% | 1 | 43 | 128% | 0 | 0 |
-| [Nitro Meets Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics /](https://youtu.be/lY9yL_99G4Q) | RACE | 8 | 12.5% | 0 | 5 | 16% | 0 | 0 |
 | [Mystery Guest Dozer Crashes the Smash Arena! 💥 NEW 3D Graphics / Ep. 2](https://youtu.be/mTzpxogFRmo) | SMASH | 8 | 50.0% | 1 | 19 | 55% | 0 | 0 |
 | [Hydro, Rocky, Nitro or Tilly? Last Car Standing! 💥 NEW 3D Graphics / E](https://youtu.be/qLs84UbfVqs) | CHALLENGE | 8 | 12.5% | 0 | 4 | 9% | 0 | 0 |
 | [Can Sprinkles Survive the Fire Dragon? 🏁 NEW 3D Graphics / Ep. 192 #Sh](https://youtu.be/8vp943JOMTs) | RACE | 7 | 28.6% | 0 | 22 | 64% | 1 | 0 |
+| [🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #](https://youtu.be/f_3Ttn4Ir_M) | SMASH | 7 | 28.6% | 0 | 13 | 36% | 0 | 0 |
 | [Guest Star Nitro Joins the Smash Arena! Who Survives? 💥 #Shorts](https://youtu.be/-EHoxMmih90) | SMASH | 6 | 33.3% | 1 | 14 | 51% | 0 | 0 |
 | [Can Tilly Survive the Ice Dragon? 🏁 #Shorts](https://youtu.be/AcyvNwjPNC0) | RACE | 6 | 66.7% | 1 | 17 | 48% | 0 | 0 |
 | [Last Car Standing in the Mud Arena! 💥 NEW 3D Graphics / Ep. 172 #Short](https://youtu.be/Ae0gYVD1FqE) | CHALLENGE | 6 | 16.7% | 0 | 4 | 8% | 0 | 0 |
 | [Will Rocky Make It Past Falling Containers? 🏁 NEW 3D Graphics / Ep. 17](https://youtu.be/V4x235mecdQ) | CHALLENGE | 6 | 50.0% | 0 | 11 | 33% | 0 | 0 |
-| [🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #](https://youtu.be/f_3Ttn4Ir_M) | SMASH | 6 | 33.3% | 0 | 13 | 36% | 0 | 0 |
+| [Nitro Meets Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics /](https://youtu.be/lY9yL_99G4Q) | RACE | 6 | 16.7% | 0 | 5 | 16% | 0 | 0 |
 | [Rocky vs the UFO! Who Wins the Race? 🏁 NEW 3D Graphics / Ep. 200 #Shor](https://youtu.be/oxhIwhV0rGY) | RACE | 6 | 50.0% | 1 | 28 | 82% | 1 | 0 |
 | [Zippy vs Deadly Dungeon Traps! Who Makes It? 🚗💥 #Shorts](https://youtu.be/wGHpQLkqOxY) | CHALLENGE | 6 | 33.3% | 11 | 337 | 661% | 0 | 0 |
 | [Buster, Rocky, Nitro or Zippy? Last Car Standing! 💥 NEW 3D Graphics / ](https://youtu.be/1g5gBfPPbMc) | CHALLENGE | 5 | 60.0% | 0 | 7 | 13% | 0 | 0 |
@@ -105,7 +107,9 @@ Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_ana
 | [Can Siren Survive the Splash Zone? 🚗💥 NEW 3D Graphics / Ep. 164 #Short](https://youtu.be/jNA3NCNx5GI) | RACE | 5 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Can Grizzly Survive the Lava? 🏁 NEW 3D Graphics / Ep. 147 #Shorts](https://youtu.be/puwbkwcIFxY) | RACE | 5 | 100.0% | 2 | 26 | 80% | 0 | 0 |
 | [Taxi vs Giant Speed Bumps! Can Tilly Make It? 🚗💥 / Ep. 91 #Shorts](https://youtu.be/yFWEjAOlIB4) | CHALLENGE | 5 | 40.0% | 0 | 21 | 42% | 0 | 0 |
+| [Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics / Ep. 176 #](https://youtu.be/yfq9VtiDAE4) | CHALLENGE | 5 | 60.0% | 0 | 19 | 34% | 0 | 0 |
 | [Last Car Standing in the Sea Arena! 💥 NEW 3D Graphics / Ep. 166 #Short](https://youtu.be/CU68r0HGT3U) | CHALLENGE | 4 | 25.0% | 0 | 6 | 11% | 0 | 0 |
+| [🎆 New Year: Tilly Meets Falling Containers! Who Wins the Race? 🏁 #NewY](https://youtu.be/HD4hqG2hKg8) | RACE | 4 | 25.0% | 0 | 4 | 12% | 1 | 0 |
 | [Nitro vs Deadly Dungeon Traps! Who Makes It? 🚗💥 #Shorts](https://youtu.be/QCK_OjKlWYo) | CHALLENGE | 4 | 25.0% | 0 | 22 | 43% | 1 | 0 |
 | [Will Nitro Make It Past a Giant Wrecking Ball? 🚗💥 #Shorts](https://youtu.be/T65Qnw6ruyk) | CHALLENGE | 4 | 50.0% | 1 | 54 | 101% | 1 | 0 |
 | [Tilly vs the Meteors! Who Wins the Race? 🏁 NEW 3D Graphics / Ep. 198 #](https://youtu.be/fUnYS3-a0WA) | RACE | 4 | 50.0% | 1 | 34 | 88% | 0 | 0 |
@@ -128,13 +132,13 @@ Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_ana
 | [Fire Truck vs Monster Truck vs Taxi vs Race Car! Who Survives? 💥 / Ep.](https://youtu.be/1g38LQv-7k8) | RACE | 2 | 50.0% | 0 | 1 | 3% | 0 | 1 |
 | [Crash Battle! Only One Can Win! 💥 / Ep. 29 #Shorts](https://youtu.be/AbvICeQ1lPE) | CHALLENGE | 2 | 50.0% | 0 | 14 | 29% | 0 | 0 |
 | [Sprinkles' First Race 🍦 Full Episode This Sunday! #Shorts](https://youtu.be/BB8Lr9LwL9g) | STORY | 2 | 50.0% | 0 | 27 | 93% | 0 | 0 |
+| [Will Grizzly Make It Past the Giant Hammer? 🏁 NEW 3D Graphics / Ep. 15](https://youtu.be/Uj5eDxXamQc) | CHALLENGE | 2 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Race Car vs A Giant Swinging Wrecking Ball! Can Nitro Make It? 💥 / Ep.](https://youtu.be/XTuIEMNarGE) | RACE | 2 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Ice Cream Truck vs Monster Truck vs Police Car vs Sports Car! Who Surv](https://youtu.be/YOg4cwmPHdw) | CHALLENGE | 2 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Crash Battle! Only One Can Win! 💥 / Ep. 23 #Shorts](https://youtu.be/ZjUnuZvelKY) | CHALLENGE | 2 | 50.0% | 1 | 30 | 64% | 0 | 0 |
 | [Can Grizzly Survive the Giant Hammer? 🏁 / Ep. 68 #Shorts](https://youtu.be/_BkZRCpEhPg) | RACE | 2 | 50.0% | 0 | 5 | 14% | 0 | 0 |
 | [Zippy vs Falling Containers! Who Wins the Race? 🏁 / Ep. 92 #Shorts](https://youtu.be/dfyq1sts3ZI) | RACE | 2 | 100.0% | 0 | 24 | 64% | 0 | 0 |
 | [Slippery Race Showdown! Who Wins? 🏁💦 / Ep. 9 #Shorts](https://youtu.be/lA92He_9FeQ) | RACE | 2 | 0.0% | 0 | 0 | 0% | 0 | 0 |
-| [Sprinkles, Grizzly, Nitro or Zippy? Last Car Standing! 💥 / Ep. 62 #Sho](https://youtu.be/lym-XWogLPk) | CHALLENGE | 2 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Can Zippy Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics / Ep. 173 #Sho](https://youtu.be/r70Ueo7SYq0) | CHALLENGE | 2 | 50.0% | 0 | 27 | 53% | 0 | 0 |
 | [Can Tilly Survive the Giant Hammer? 🏁 / Ep. 77 #Shorts](https://youtu.be/wJRlHjwcgWg) | RACE | 2 | 50.0% | 0 | 14 | 37% | 0 | 0 |
 | [🎆 New Year: Can Buster Survive Falling Containers? 🏁 #NewYear #Shorts](https://youtu.be/0r1CgDwe4nw) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
@@ -148,19 +152,17 @@ Periode 2026-12-02 s/d 2026-12-29 (28 hari). Dibuat 2026-12-30 06:30 oleh yt_ana
 | [Will Zippy Make It Past the Oil Slick? 🏁 NEW 3D Graphics / Ep. 120 #Sh](https://youtu.be/IemgtFt_1Ts) | CHALLENGE | 1 | 100.0% | 0 | 1 | 3% | 0 | 0 |
 | [Cars VS Giant Potholes! Who Survives? 🚗💥 / Ep. 1 #Shorts](https://youtu.be/PwlO0ptmi-c) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Who Is Kraggor? 🦖🍦 / MegaWheel Arena Story Ep. 2](https://youtu.be/SdByNtxACP4) | STORY | 1 | 100.0% | 2 | 161 | 22% | 0 | 0 |
-| [Can Zippy the Sports Car Survive Giant Speed Bumps? 🚗💥 / Ep. 45 #Short](https://youtu.be/Sh2WfMcLj-M) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
-| [Will Grizzly Make It Past the Giant Hammer? 🏁 NEW 3D Graphics / Ep. 15](https://youtu.be/Uj5eDxXamQc) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Will Zippy Make It Past Falling Containers? 🏁 #Shorts](https://youtu.be/VTffgBE_3P8) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Sprinkles, Rocky, Nitro or Siren? Last Car Standing! 💥 NEW 3D Graphics](https://youtu.be/YDpVqiqW5ug) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Will Tilly the Taxi Survive A Giant Swinging Wrecking Ball? 💥 / Ep. 64](https://youtu.be/YTTl_1sokjE) | CHALLENGE | 1 | 100.0% | 0 | 4 | 8% | 0 | 0 |
 | [Can Nitro the Race Car Survive Giant Potholes? 🚗💥 / Ep. 39 #Shorts](https://youtu.be/_ep2xhmCcMg) | RACE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Taxi vs Giant Lava Potholes! Can Tilly Make It? 🌋🔥 / Ep. 75 #Shorts](https://youtu.be/lHByBBaLVXo) | CHALLENGE | 1 | 100.0% | 0 | 39 | 81% | 0 | 0 |
+| [Last Car Standing in the Lava Arena! 💥 NEW 3D Graphics / Ep. 142 #Shor](https://youtu.be/rQjKDfHSOkk) | CHALLENGE | 1 | 100.0% | 0 | 58 | 99% | 1 | 0 |
 | [Will Tilly the Taxi Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graphics /](https://youtu.be/zxPurjmlF6w) | CHALLENGE | 1 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Can Rocky Survive the UFO? 🏁 NEW 3D Graphics / Ep. 156 #Shorts](https://youtu.be/0kW8KxLWHxs) | RACE | 0 | 0.0% | 0 | 0 | 0% | -1 | 0 |
 | [Can Zippy the Sports Car Survive Slippery Splash Zone? 💦🚗 NEW 3D Graph](https://youtu.be/8-MnXZGhuWY) | CHALLENGE | 0 | 0.0% | 0 | 0 | 0% | 0 | 0 |
-| [🎆 New Year: Tilly Meets Falling Containers! Who Wins the Race? 🏁 #NewY](https://youtu.be/HD4hqG2hKg8) | RACE | 0 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Wildest Race Ever! Who Crosses First? 🏁 / Ep. 11 #Shorts](https://youtu.be/WinoMp1Dmzw) | RACE | 0 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 | [Will Zippy the Sports Car Survive Giant Potholes? 🚗💥 NEW 3D Graphics /](https://youtu.be/mzSJunAcKWU) | CHALLENGE | 0 | 0.0% | 0 | 0 | 0% | 0 | 0 |
 
-**Terbaik:** Why Won't This Police Car Stop Chasing Him? #Shorts (1,382 views, 46.4% viewed, 73% ditonton)
+**Terbaik:** Why Won't This Police Car Stop Chasing Him? #Shorts (1,546 views, 46.2% viewed, 73% ditonton)
 **Terlemah:** Will Zippy the Sports Car Survive Giant Potholes? 🚗💥 NEW 3D Graphics | Ep. 114 #Shorts (0 views, 0.0% viewed, 0% ditonton)

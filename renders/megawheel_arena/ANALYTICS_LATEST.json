@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-30T06:30:07.869353+00:00",
- "start": "2026-12-02",
- "end": "2026-12-29",
+ "generated": "2026-12-31T06:30:07.286573+00:00",
+ "start": "2026-12-03",
+ "end": "2026-12-30",
  "days": 28,
  "channel": {
-  "views": 36212,
-  "engaged_views": 11679,
-  "viewed_pct": 32.3,
-  "swiped_pct": 67.7,
-  "minutes": 5411,
+  "views": 35849,
+  "engaged_views": 11533,
+  "viewed_pct": 32.2,
+  "swiped_pct": 67.8,
+  "minutes": 5312,
   "subs": 34
  },
  "series": {
   "CHALLENGE": {
    "videos": 75,
-   "views": 20580,
-   "engaged_views": 6835,
+   "views": 20809,
+   "engaged_views": 6916,
    "viewed_pct": 33.2,
-   "avg_view_pct": 42.6
+   "avg_view_pct": 44.3
   },
   "RACE": {
-   "videos": 47,
-   "views": 8760,
-   "engaged_views": 3170,
-   "viewed_pct": 36.2,
-   "avg_view_pct": 39.7
+   "videos": 49,
+   "views": 8148,
+   "engaged_views": 2940,
+   "viewed_pct": 36.1,
+   "avg_view_pct": 41.4
   },
   "SMASH": {
    "videos": 19,
-   "views": 6864,
-   "engaged_views": 1669,
+   "views": 6884,
+   "engaged_views": 1672,
    "viewed_pct": 24.3,
-   "avg_view_pct": 57.4
+   "avg_view_pct": 66.2
   },
   "STORY": {
    "videos": 3,
@@ -46,14 +46,14 @@
    "id": "985stcV0PZc",
    "title": "Why Won't This Police Car Stop Chasing Him? #Shorts",
    "series": "CHALLENGE",
-   "views": 1382,
-   "engaged_views": 641,
-   "viewed_pct": 46.4,
-   "swiped_pct": 53.6,
-   "minutes": 233,
+   "views": 1546,
+   "engaged_views": 715,
+   "viewed_pct": 46.2,
+   "swiped_pct": 53.8,
+   "minutes": 259,
    "avg_view_s": 19,
-   "avg_view_pct": 73.31,
-   "likes": 9,
+   "avg_view_pct": 73.12,
+   "likes": 13,
    "subs": 1
   },
   {
@@ -99,6 +99,20 @@
    "subs": 1
   },
   {
+   "id": "zgUurddCSrw",
+   "title": "Can Zippy the Sports Car Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graphics | Ep. 181 #Shorts",
+   "series": "CHALLENGE",
+   "views": 1063,
+   "engaged_views": 411,
+   "viewed_pct": 38.7,
+   "swiped_pct": 61.3,
+   "minutes": 191,
+   "avg_view_s": 25,
+   "avg_view_pct": 49.37,
+   "likes": 9,
+   "subs": 0
+  },
+  {
    "id": "o-S44w0Psh4",
    "title": "Sports Car vs Slippery Splash Zone! Can Zippy Make It? 💦🚗 NEW 3D Graphics | Ep. 188 #Shorts",
    "series": "CHALLENGE",
@@ -111,20 +125,6 @@
    "avg_view_pct": 44.5,
    "likes": 5,
    "subs": 1
-  },
-  {
-   "id": "zgUurddCSrw",
-   "title": "Can Zippy the Sports Car Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graphics | Ep. 181 #Shorts",
-   "series": "CHALLENGE",
-   "views": 1062,
-   "engaged_views": 411,
-   "viewed_pct": 38.7,
-   "swiped_pct": 61.3,
-   "minutes": 191,
-   "avg_view_s": 25,
-   "avg_view_pct": 49.37,
-   "likes": 9,
-   "subs": 0
   },
   {
    "id": "zNs8OccJSRM",
@@ -382,10 +382,10 @@
    "id": "4vkEl10mEOw",
    "title": "🎆 New Year: Big Rig vs Monster Truck vs Taxi vs Sports Car! Who Survives? 💥 #NewYear #Shorts",
    "series": "CHALLENGE",
-   "views": 916,
+   "views": 913,
    "engaged_views": 315,
-   "viewed_pct": 34.4,
-   "swiped_pct": 65.6,
+   "viewed_pct": 34.5,
+   "swiped_pct": 65.5,
    "minutes": 99,
    "avg_view_s": 15,
    "avg_view_pct": 46.53,
@@ -410,11 +410,11 @@
    "id": "0VlegO2XcIM",
    "title": "🎆 New Year: Will Tilly the Taxi Survive Slippery Splash Zone? 💦🚗 #NewYear #Shorts",
    "series": "CHALLENGE",
-   "views": 878,
-   "engaged_views": 210,
-   "viewed_pct": 23.9,
-   "swiped_pct": 76.1,
-   "minutes": 101,
+   "views": 877,
+   "engaged_views": 209,
+   "viewed_pct": 23.8,
+   "swiped_pct": 76.2,
+   "minutes": 100,
    "avg_view_s": 23,
    "avg_view_pct": 41.97,
    "likes": 5,
@@ -519,20 +519,6 @@
    "subs": 0
   },
   {
-   "id": "uUcN0Dic-IQ",
-   "title": "Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 185 #Shorts",
-   "series": "RACE",
-   "views": 372,
-   "engaged_views": 137,
-   "viewed_pct": 36.8,
-   "swiped_pct": 63.2,
-   "minutes": 66,
-   "avg_view_s": 25,
-   "avg_view_pct": 43.4,
-   "likes": 6,
-   "subs": 0
-  },
-  {
    "id": "SeYXy2Axosw",
    "title": "Guest Star Tilly Joins the Smash Arena! Who Survives? 💥 #Shorts",
    "series": "SMASH",
@@ -575,31 +561,17 @@
    "subs": 0
   },
   {
-   "id": "l_HIJFBogkg",
-   "title": "Will Nitro the Race Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 183 #Shorts",
+   "id": "Ye4HkeJPd_Y",
+   "title": "🎆 New Year: Monster Truck vs Race Car vs Police Car vs Fire Truck! Who Survives? 💥 #NewYear #Shorts",
    "series": "RACE",
-   "views": 298,
-   "engaged_views": 114,
-   "viewed_pct": 38.3,
-   "swiped_pct": 61.7,
-   "minutes": 64,
-   "avg_view_s": 29,
-   "avg_view_pct": 60.69,
-   "likes": 3,
-   "subs": 1
-  },
-  {
-   "id": "5NSGHZq_v9k",
-   "title": "Rocky vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 186 #Shorts",
-   "series": "RACE",
-   "views": 235,
-   "engaged_views": 63,
-   "viewed_pct": 26.8,
-   "swiped_pct": 73.2,
-   "minutes": 21,
+   "views": 201,
+   "engaged_views": 52,
+   "viewed_pct": 25.9,
+   "swiped_pct": 74.1,
+   "minutes": 18,
    "avg_view_s": 16,
-   "avg_view_pct": 48.9,
-   "likes": 2,
+   "avg_view_pct": 43.67,
+   "likes": 0,
    "subs": 0
   },
   {
@@ -629,6 +601,20 @@
    "avg_view_pct": 81.59,
    "likes": 1,
    "subs": 0
+  },
+  {
+   "id": "l_HIJFBogkg",
+   "title": "Will Nitro the Race Car Survive Giant Speed Bumps? 🚗💥 NEW 3D Graphics | Ep. 183 #Shorts",
+   "series": "RACE",
+   "views": 175,
+   "engaged_views": 83,
+   "viewed_pct": 47.4,
+   "swiped_pct": 52.6,
+   "minutes": 50,
+   "avg_view_s": 31,
+   "avg_view_pct": 65.52,
+   "likes": 3,
+   "subs": 1
   },
   {
    "id": "_P8cFYt39PY",
@@ -676,28 +662,14 @@
    "id": "FIJZMwPljvI",
    "title": "Can Zippy Survive a Giant Wrecking Ball? 🚗💥 #Shorts",
    "series": "CHALLENGE",
-   "views": 159,
+   "views": 160,
    "engaged_views": 21,
-   "viewed_pct": 13.2,
-   "swiped_pct": 86.8,
+   "viewed_pct": 13.1,
+   "swiped_pct": 86.9,
    "minutes": 14,
    "avg_view_s": 33,
    "avg_view_pct": 66.37,
    "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "P-Nphfrm9ug",
-   "title": "Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 179 #Shorts",
-   "series": "RACE",
-   "views": 147,
-   "engaged_views": 73,
-   "viewed_pct": 49.7,
-   "swiped_pct": 50.3,
-   "minutes": 62,
-   "avg_view_s": 34,
-   "avg_view_pct": 93.11,
-   "likes": 2,
    "subs": 0
   },
   {
@@ -712,6 +684,20 @@
    "avg_view_s": 17,
    "avg_view_pct": 49.21,
    "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "uSby8d6bqMk",
+   "title": "🎆 New Year: Zippy vs Giant Speed Bumps! Who Makes It? 🚗💥 #NewYear #Shorts",
+   "series": "CHALLENGE",
+   "views": 105,
+   "engaged_views": 19,
+   "viewed_pct": 18.1,
+   "swiped_pct": 81.9,
+   "minutes": 9,
+   "avg_view_s": 24,
+   "avg_view_pct": 50.11,
+   "likes": 1,
    "subs": 0
   },
   {
@@ -771,20 +757,6 @@
    "subs": 0
   },
   {
-   "id": "U3oGHMwFI0I",
-   "title": "Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Graphics | Ep. 102 #Shorts",
-   "series": "CHALLENGE",
-   "views": 43,
-   "engaged_views": 14,
-   "viewed_pct": 32.6,
-   "swiped_pct": 67.4,
-   "minutes": 11,
-   "avg_view_s": 44,
-   "avg_view_pct": 81.59,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "1fIlzEOcLAs",
    "title": "Can Nitro Survive the Laser? 🏁 #Shorts",
    "series": "RACE",
@@ -796,6 +768,34 @@
    "avg_view_s": 20,
    "avg_view_pct": 60.84,
    "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "BAiYXiT6c3g",
+   "title": "🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Shorts",
+   "series": "RACE",
+   "views": 40,
+   "engaged_views": 15,
+   "viewed_pct": 37.5,
+   "swiped_pct": 62.5,
+   "minutes": 4,
+   "avg_view_s": 14,
+   "avg_view_pct": 42.09,
+   "likes": 2,
+   "subs": 0
+  },
+  {
+   "id": "kIdDaUg2taw",
+   "title": "🎆 New Year: Race Champion Titan Crashes the Smash Arena! 💥 #NewYear #Shorts",
+   "series": "SMASH",
+   "views": 38,
+   "engaged_views": 8,
+   "viewed_pct": 21.1,
+   "swiped_pct": 78.9,
+   "minutes": 12,
+   "avg_view_s": 86,
+   "avg_view_pct": 247.66,
+   "likes": 1,
    "subs": 0
   },
   {
@@ -813,20 +813,6 @@
    "subs": 0
   },
   {
-   "id": "BAiYXiT6c3g",
-   "title": "🎆 New Year: Tilly vs the Oil Slick! Who Wins the Race? 🏁 #NewYear #Shorts",
-   "series": "RACE",
-   "views": 33,
-   "engaged_views": 13,
-   "viewed_pct": 39.4,
-   "swiped_pct": 60.6,
-   "minutes": 3,
-   "avg_view_s": 12,
-   "avg_view_pct": 35.07,
-   "likes": 2,
-   "subs": 0
-  },
-  {
    "id": "yPuj1mOY8ZQ",
    "title": "🎆 New Year: Tilly vs the Ice Dragon! Who Wins the Race? 🏁 #NewYear #Shorts",
    "series": "RACE",
@@ -841,13 +827,27 @@
    "subs": 0
   },
   {
+   "id": "uUcN0Dic-IQ",
+   "title": "Can Nitro Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 185 #Shorts",
+   "series": "RACE",
+   "views": 23,
+   "engaged_views": 11,
+   "viewed_pct": 47.8,
+   "swiped_pct": 52.2,
+   "minutes": 6,
+   "avg_view_s": 35,
+   "avg_view_pct": 60.07,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "NuxmaKrgJGs",
    "title": "Race Champion Grizzly Crashes the Smash Arena! 💥 NEW 3D Graphics | Ep. 187 #Shorts",
    "series": "SMASH",
-   "views": 22,
+   "views": 21,
    "engaged_views": 8,
-   "viewed_pct": 36.4,
-   "swiped_pct": 63.6,
+   "viewed_pct": 38.1,
+   "swiped_pct": 61.9,
    "minutes": 5,
    "avg_view_s": 41,
    "avg_view_pct": 114.34,
@@ -869,20 +869,6 @@
    "subs": 0
   },
   {
-   "id": "B3PvTz1H3Jc",
-   "title": "Guest Star Siren Joins the Smash Arena! Who Survives? 💥 NEW 3D Graphics | Ep. 182 #Shorts",
-   "series": "SMASH",
-   "views": 15,
-   "engaged_views": 6,
-   "viewed_pct": 40.0,
-   "swiped_pct": 60.0,
-   "minutes": 3,
-   "avg_view_s": 29,
-   "avg_view_pct": 85.11,
-   "likes": 1,
-   "subs": 0
-  },
-  {
    "id": "PO_XBH_BqDc",
    "title": "Can Grizzly Survive the Meteors? 🏁 NEW 3D Graphics | Ep. 218 #Shorts",
    "series": "RACE",
@@ -897,30 +883,72 @@
    "subs": 0
   },
   {
-   "id": "ZKE023C4M4U",
-   "title": "Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics | Ep. 180 #Shorts",
-   "series": "CHALLENGE",
+   "id": "i1NURCPY-NI",
+   "title": "🎆 New Year: Can Buster Survive the Meteors? 🏁 #NewYear #Shorts",
+   "series": "RACE",
    "views": 14,
    "engaged_views": 5,
    "viewed_pct": 35.7,
    "swiped_pct": 64.3,
    "minutes": 1,
-   "avg_view_s": 11,
-   "avg_view_pct": 19.29,
-   "likes": 1,
+   "avg_view_s": 14,
+   "avg_view_pct": 41.5,
+   "likes": 0,
    "subs": 0
   },
   {
-   "id": "kIdDaUg2taw",
-   "title": "🎆 New Year: Race Champion Titan Crashes the Smash Arena! 💥 #NewYear #Shorts",
-   "series": "SMASH",
+   "id": "ZKE023C4M4U",
+   "title": "Hydro, Rocky, Tilly or Siren? Last Car Standing! 💥 NEW 3D Graphics | Ep. 180 #Shorts",
+   "series": "CHALLENGE",
    "views": 13,
    "engaged_views": 4,
    "viewed_pct": 30.8,
    "swiped_pct": 69.2,
    "minutes": 1,
-   "avg_view_s": 17,
-   "avg_view_pct": 48.68,
+   "avg_view_s": 13,
+   "avg_view_pct": 22.34,
+   "likes": 1,
+   "subs": 0
+  },
+  {
+   "id": "U3oGHMwFI0I",
+   "title": "Can Zippy the Sports Car Survive 5 Deadly Dungeon Traps? 🌋🪓 NEW 3D Graphics | Ep. 102 #Shorts",
+   "series": "CHALLENGE",
+   "views": 11,
+   "engaged_views": 4,
+   "viewed_pct": 36.4,
+   "swiped_pct": 63.6,
+   "minutes": 2,
+   "avg_view_s": 30,
+   "avg_view_pct": 55.57,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "5NSGHZq_v9k",
+   "title": "Rocky vs Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 186 #Shorts",
+   "series": "RACE",
+   "views": 10,
+   "engaged_views": 2,
+   "viewed_pct": 20.0,
+   "swiped_pct": 80.0,
+   "minutes": 0,
+   "avg_view_s": 25,
+   "avg_view_pct": 75.16,
+   "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "B3PvTz1H3Jc",
+   "title": "Guest Star Siren Joins the Smash Arena! Who Survives? 💥 NEW 3D Graphics | Ep. 182 #Shorts",
+   "series": "SMASH",
+   "views": 10,
+   "engaged_views": 5,
+   "viewed_pct": 50.0,
+   "swiped_pct": 50.0,
+   "minutes": 1,
+   "avg_view_s": 18,
+   "avg_view_pct": 53.05,
    "likes": 0,
    "subs": 0
   },
@@ -939,20 +967,6 @@
    "subs": 0
   },
   {
-   "id": "yfq9VtiDAE4",
-   "title": "Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 176 #Shorts",
-   "series": "CHALLENGE",
-   "views": 9,
-   "engaged_views": 4,
-   "viewed_pct": 44.4,
-   "swiped_pct": 55.6,
-   "minutes": 1,
-   "avg_view_s": 15,
-   "avg_view_pct": 27.500000000000004,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "7R0UVh3TPOU",
    "title": "Can Tilly Survive the Splash Zone? 🚗💥 NEW 3D Graphics | Ep. 170 #Shorts",
    "series": "RACE",
@@ -967,6 +981,20 @@
    "subs": 0
   },
   {
+   "id": "P-Nphfrm9ug",
+   "title": "Can Zippy Survive the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 179 #Shorts",
+   "series": "RACE",
+   "views": 8,
+   "engaged_views": 1,
+   "viewed_pct": 12.5,
+   "swiped_pct": 87.5,
+   "minutes": 0,
+   "avg_view_s": 36,
+   "avg_view_pct": 99.54,
+   "likes": 1,
+   "subs": 0
+  },
+  {
    "id": "RY6EndVfIFY",
    "title": "Can Siren Survive the Fire Dragon? 🏁 NEW 3D Graphics | Ep. 184 #Shorts",
    "series": "RACE",
@@ -977,20 +1005,6 @@
    "minutes": 1,
    "avg_view_s": 43,
    "avg_view_pct": 128.5,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "lY9yL_99G4Q",
-   "title": "Nitro Meets Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 162 #Shorts",
-   "series": "RACE",
-   "views": 8,
-   "engaged_views": 1,
-   "viewed_pct": 12.5,
-   "swiped_pct": 87.5,
-   "minutes": 0,
-   "avg_view_s": 5,
-   "avg_view_pct": 15.879999999999999,
    "likes": 0,
    "subs": 0
   },
@@ -1034,6 +1048,20 @@
    "avg_view_s": 22,
    "avg_view_pct": 63.74999999999999,
    "likes": 1,
+   "subs": 0
+  },
+  {
+   "id": "f_3Ttn4Ir_M",
+   "title": "🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts",
+   "series": "SMASH",
+   "views": 7,
+   "engaged_views": 2,
+   "viewed_pct": 28.6,
+   "swiped_pct": 71.4,
+   "minutes": 0,
+   "avg_view_s": 13,
+   "avg_view_pct": 35.54,
+   "likes": 0,
    "subs": 0
   },
   {
@@ -1093,16 +1121,16 @@
    "subs": 0
   },
   {
-   "id": "f_3Ttn4Ir_M",
-   "title": "🎆 New Year: Guest Star Buster Joins the Smash Arena! Who Survives? 💥 #NewYear #Shorts",
-   "series": "SMASH",
+   "id": "lY9yL_99G4Q",
+   "title": "Nitro Meets Falling Containers! Who Wins the Race? 🏁 NEW 3D Graphics | Ep. 162 #Shorts",
+   "series": "RACE",
    "views": 6,
-   "engaged_views": 2,
-   "viewed_pct": 33.3,
-   "swiped_pct": 66.7,
+   "engaged_views": 1,
+   "viewed_pct": 16.7,
+   "swiped_pct": 83.3,
    "minutes": 0,
-   "avg_view_s": 13,
-   "avg_view_pct": 35.54,
+   "avg_view_s": 5,
+   "avg_view_pct": 15.879999999999999,
    "likes": 0,
    "subs": 0
   },
@@ -1275,6 +1303,20 @@
    "subs": 0
   },
   {
+   "id": "yfq9VtiDAE4",
+   "title": "Siren vs the Splash Zone! Who Makes It? 🚗💥 NEW 3D Graphics | Ep. 176 #Shorts",
+   "series": "CHALLENGE",
+   "views": 5,
+   "engaged_views": 3,
+   "viewed_pct": 60.0,
+   "swiped_pct": 40.0,
+   "minutes": 0,
+   "avg_view_s": 19,
+   "avg_view_pct": 34.05,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "CU68r0HGT3U",
    "title": "Last Car Standing in the Sea Arena! 💥 NEW 3D Graphics | Ep. 166 #Shorts",
    "series": "CHALLENGE",
@@ -1286,6 +1328,20 @@
    "avg_view_s": 6,
    "avg_view_pct": 11.25,
    "likes": 0,
+   "subs": 0
+  },
+  {
+   "id": "HD4hqG2hKg8",
+   "title": "🎆 New Year: Tilly Meets Falling Containers! Who Wins the Race? 🏁 #NewYear #Shorts",
+   "series": "RACE",
+   "views": 4,
+   "engaged_views": 1,
+   "viewed_pct": 25.0,
+   "swiped_pct": 75.0,
+   "minutes": 0,
+   "avg_view_s": 4,
+   "avg_view_pct": 12.29,
+   "likes": 1,
    "subs": 0
   },
   {
@@ -1597,6 +1653,20 @@
    "subs": 0
   },
   {
+   "id": "Uj5eDxXamQc",
+   "title": "Will Grizzly Make It Past the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 159 #Shorts",
+   "series": "CHALLENGE",
+   "views": 2,
+   "engaged_views": 0,
+   "viewed_pct": 0.0,
+   "swiped_pct": 100.0,
+   "minutes": 0,
+   "avg_view_s": 0,
+   "avg_view_pct": 0,
+   "likes": 0,
+   "subs": 0
+  },
+  {
    "id": "XTuIEMNarGE",
    "title": "Race Car vs A Giant Swinging Wrecking Ball! Can Nitro Make It? 💥 | Ep. 83 #Shorts",
    "series": "RACE",
@@ -1670,20 +1740,6 @@
    "id": "lA92He_9FeQ",
    "title": "Slippery Race Showdown! Who Wins? 🏁💦 | Ep. 9 #Shorts",
    "series": "RACE",
-   "views": 2,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "lym-XWogLPk",
-   "title": "Sprinkles, Grizzly, Nitro or Zippy? Last Car Standing! 💥 | Ep. 62 #Shorts",
-   "series": "CHALLENGE",
    "views": 2,
    "engaged_views": 0,
    "viewed_pct": 0.0,
@@ -1877,34 +1933,6 @@
    "subs": 0
   },
   {
-   "id": "Sh2WfMcLj-M",
-   "title": "Can Zippy the Sports Car Survive Giant Speed Bumps? 🚗💥 | Ep. 45 #Shorts",
-   "series": "CHALLENGE",
-   "views": 1,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
-   "id": "Uj5eDxXamQc",
-   "title": "Will Grizzly Make It Past the Giant Hammer? 🏁 NEW 3D Graphics | Ep. 159 #Shorts",
-   "series": "CHALLENGE",
-   "views": 1,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "VTffgBE_3P8",
    "title": "Will Zippy Make It Past Falling Containers? 🏁 #Shorts",
    "series": "CHALLENGE",
@@ -1975,6 +2003,20 @@
    "subs": 0
   },
   {
+   "id": "rQjKDfHSOkk",
+   "title": "Last Car Standing in the Lava Arena! 💥 NEW 3D Graphics | Ep. 142 #Shorts",
+   "series": "CHALLENGE",
+   "views": 1,
+   "engaged_views": 1,
+   "viewed_pct": 100.0,
+   "swiped_pct": 0.0,
+   "minutes": 0,
+   "avg_view_s": 58,
+   "avg_view_pct": 98.81,
+   "likes": 1,
+   "subs": 0
+  },
+  {
    "id": "zxPurjmlF6w",
    "title": "Will Tilly the Taxi Survive Deadly Dungeon Traps? 🪓🌋 NEW 3D Graphics | Ep. 101 #Shorts",
    "series": "CHALLENGE",
@@ -2017,20 +2059,6 @@
    "subs": 0
   },
   {
-   "id": "HD4hqG2hKg8",
-   "title": "🎆 New Year: Tilly Meets Falling Containers! Who Wins the Race? 🏁 #NewYear #Shorts",
-   "series": "RACE",
-   "views": 0,
-   "engaged_views": 0,
-   "viewed_pct": 0.0,
-   "swiped_pct": 100.0,
-   "minutes": 0,
-   "avg_view_s": 0,
-   "avg_view_pct": 0,
-   "likes": 0,
-   "subs": 0
-  },
-  {
    "id": "WinoMp1Dmzw",
    "title": "Wildest Race Ever! Who Crosses First? 🏁 | Ep. 11 #Shorts",
    "series": "RACE",
@@ -2060,6 +2088,6 @@
   }
  ],
  "upcoming": [
-  "Thu 31/12 02:00 WIB - Ep 275 - SCHEDULED"
+  "Fri 01/01 02:00 WIB - Ep 276 - SCHEDULED"
  ]
 }
