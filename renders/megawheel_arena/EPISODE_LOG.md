@@ -1,6 +1,6 @@
 # EPISODE LOG — MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-30 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-31 05:00). Jangan diedit manual; isi metrik dengan `episodes.py set`.
 > Status: APPROVED = siap upload · UPLOADED_* = sudah di YouTube.
 
 ## Episode
@@ -290,7 +290,7 @@
 | 281 | S10 | story3d | Buster, Zippy, Rocky | 2026-12-27 | 2026-12-27 | 2026-12-29 | UPLOADED_SCHEDULED 2027-01-05T19:00:00Z | https://www.youtube.com/shorts/NHTuEsP6dQQ |  |  |  |  |
 | 282 | S10 | story3d | Nitro | 2026-12-27 | 2026-12-27 | 2026-12-29 | UPLOADED_SCHEDULED 2027-01-06T19:00:00Z | https://www.youtube.com/shorts/pFBgGi85dKk |  |  |  |  |
 | 283 | S10 | story3d | Tilly, Siren | 2026-12-27 | 2026-12-27 | 2026-12-30 | UPLOADED_SCHEDULED 2027-01-07T19:00:00Z | https://www.youtube.com/shorts/-IcXYaiWz0w |  |  |  |  |
-| 284 | S10 | story3d | Zippy, Buster, Nitro | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
+| 284 | S10 | story3d | Zippy, Buster, Nitro | 2026-12-27 | 2026-12-27 | 2026-12-31 | UPLOADED_SCHEDULED 2027-01-08T19:00:00Z | https://www.youtube.com/shorts/ZGTVc6luaUs |  |  |  |  |
 | 285 | S10 | story3d | Tilly, Rocky | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
 | 286 | S10 | story3d | Sprinkles | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |
 | 287 | S10 | story3d | Siren, Zippy, Nitro, Buster | 2026-12-27 | 2026-12-27 |  | APPROVED |  |  |  |  |  |

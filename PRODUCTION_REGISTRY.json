@@ -18415,7 +18415,7 @@
       ],
       "theme": "noon-clear-city",
       "track_id": "story3d_j15@noon-clear-city",
-      "status": "APPROVED",
+      "status": "UPLOADED_SCHEDULED 2027-01-08T19:00:00Z",
       "duration": 20.6,
       "outcomes": [],
       "created": "2026-12-27",
@@ -18426,13 +18426,13 @@
       "title_base": "How Long Has This Light Been Red?",
       "episode": 284,
       "season": 10,
-      "upload_date": null,
-      "youtube_url": null,
+      "upload_date": "2026-12-31",
+      "youtube_url": "https://www.youtube.com/shorts/ZGTVc6luaUs",
       "staged_at": 1798336967.2,
       "approved_date": "2026-12-27",
       "title": "How Long Has This Light Been Red? #Shorts",
       "drive_id": "14UxSR-5v8faVDS1tgEpRyUR05IZEqeSh",
-      "drive_path": "me/ai-develop/ipandu-video/review/approved/E284_MW_STORY_3D_S3115.mp4"
+      "drive_path": "me/ai-develop/ipandu-video/archive/S10/E284_MW_STORY_3D_S3115.mp4"
     },
     {
       "video_id": "MW_STORY_3D_S3118",

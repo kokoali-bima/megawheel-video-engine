@@ -2883,9 +2883,12 @@
   {
    "episode": 284,
    "video_id": "MW_STORY_3D_S3115",
-   "status": "QUEUED",
+   "status": "SCHEDULED",
    "publish_at_utc": "2027-01-08T19:00:00Z",
-   "role": "short"
+   "role": "short",
+   "title": "How Long Has This Light Been Red? #Shorts",
+   "upload_started": "2026-12-31T05:00:08.356383+00:00",
+   "url": "https://www.youtube.com/shorts/ZGTVc6luaUs"
   },
   {
    "episode": 285,
