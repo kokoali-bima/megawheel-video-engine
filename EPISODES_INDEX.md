@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2026-12-31 05:03) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2027-01-01 05:02) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -298,7 +298,7 @@
 | 282 | `MW_STORY_3D_S3104` | story3d | UPLOADED_SCHEDULED 2027-01-06T19:00:00Z | Wed 2027-01-06 14:00 | https://www.youtube.com/shorts/pFBgGi85dKk |
 | 283 | `MW_STORY_3D_S3116` | story3d | UPLOADED_SCHEDULED 2027-01-07T19:00:00Z | Thu 2027-01-07 14:00 | https://www.youtube.com/shorts/-IcXYaiWz0w |
 | 284 | `MW_STORY_3D_S3115` | story3d | UPLOADED_SCHEDULED 2027-01-08T19:00:00Z | Fri 2027-01-08 14:00 | https://www.youtube.com/shorts/ZGTVc6luaUs |
-| 285 | `MW_STORY_3D_S3118` | story3d | APPROVED | Sat 2027-01-09 14:00 |  |
+| 285 | `MW_STORY_3D_S3118` | story3d | UPLOADED_SCHEDULED 2027-01-09T19:00:00Z | Sat 2027-01-09 14:00 | https://www.youtube.com/shorts/MsIMPQTbQiw |
 | 286 | `MW_STORY_3D_S3111` | story3d | APPROVED | Sun 2027-01-10 14:00 |  |
 | 287 | `MW_STORY_3D_S3119` | story3d | APPROVED | Mon 2027-01-11 14:00 |  |
 | 288 | `MW_STORY_3D_S3113` | story3d | APPROVED | Tue 2027-01-12 14:00 |  |
@@ -4037,9 +4037,9 @@
 - **Tema / narator:** sunset-clear-city / 
 - **Durasi:** 19.6 s
 - **Tokoh dan hasil:** Level 1: Tilly (taxi) → ; Level 2: Rocky (monster) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-09T19:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-09T19:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-09T19:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/MsIMPQTbQiw
 
 ## Ep. 286 — `MW_STORY_3D_S3111`
 

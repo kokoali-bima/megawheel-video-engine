@@ -1,10 +1,10 @@
 {
  "last_run": {
-  "finished_utc": "2026-12-31T05:03:05Z",
+  "finished_utc": "2027-01-01T05:02:57Z",
   "upload_rc": 0,
   "result": "ok"
  },
- "updated_utc": "2026-12-31T05:03:05Z",
+ "updated_utc": "2027-01-01T05:02:57Z",
  "open_issues": [],
  "stock": {
   "standard_days": 7,
@@ -31,18 +31,12 @@
   }
  },
  "queue": {
-  "SCHEDULED": 281,
+  "SCHEDULED": 282,
   "DELETED": 1,
   "HELD": 7,
-  "QUEUED": 32
+  "QUEUED": 31
  },
  "next_uploads": [
-  {
-   "episode": 276,
-   "role": "short",
-   "publish_at_utc": "2026-12-31T19:00:00Z",
-   "status": "SCHEDULED"
-  },
   {
    "episode": 277,
    "role": "short",
@@ -83,6 +77,12 @@
    "episode": 283,
    "role": "short",
    "publish_at_utc": "2027-01-07T19:00:00Z",
+   "status": "SCHEDULED"
+  },
+  {
+   "episode": 284,
+   "role": "short",
+   "publish_at_utc": "2027-01-08T19:00:00Z",
    "status": "SCHEDULED"
   }
  ]

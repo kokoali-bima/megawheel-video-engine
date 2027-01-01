@@ -18445,7 +18445,7 @@
       ],
       "theme": "sunset-clear-city",
       "track_id": "story3d_j18@sunset-clear-city",
-      "status": "APPROVED",
+      "status": "UPLOADED_SCHEDULED 2027-01-09T19:00:00Z",
       "duration": 19.6,
       "outcomes": [],
       "created": "2026-12-27",
@@ -18456,13 +18456,13 @@
       "title_base": "Can She Deliver This Pizza In 15 Seconds?",
       "episode": 285,
       "season": 10,
-      "upload_date": null,
-      "youtube_url": null,
+      "upload_date": "2027-01-01",
+      "youtube_url": "https://www.youtube.com/shorts/MsIMPQTbQiw",
       "staged_at": 1798336968.2,
       "approved_date": "2026-12-27",
       "title": "Can She Deliver This Pizza In 15 Seconds? #Shorts",
       "drive_id": "1iPUBwsLSjjfDOz9wl8yqBZTxPQ4KrOMs",
-      "drive_path": "me/ai-develop/ipandu-video/review/approved/E285_MW_STORY_3D_S3118.mp4"
+      "drive_path": "me/ai-develop/ipandu-video/archive/S10/E285_MW_STORY_3D_S3118.mp4"
     },
     {
       "video_id": "MW_STORY_3D_S3111",
