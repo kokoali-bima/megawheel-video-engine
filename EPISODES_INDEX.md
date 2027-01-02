@@ -1,6 +1,6 @@
 # EPISODES_INDEX — identitas pasti setiap episode MegaWheel Arena
 
-> Dibuat otomatis oleh `generators/publishing/episodes.py` (2027-01-01 05:02) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
+> Dibuat otomatis oleh `generators/publishing/episodes.py` (2027-01-02 05:02) setiap approve/reject/upload. **Jangan diedit manual.** Sumber data: `PRODUCTION_REGISTRY.json`.
 
 ## Cara mengenali episode (wajib untuk semua agent)
 
@@ -299,7 +299,7 @@
 | 283 | `MW_STORY_3D_S3116` | story3d | UPLOADED_SCHEDULED 2027-01-07T19:00:00Z | Thu 2027-01-07 14:00 | https://www.youtube.com/shorts/-IcXYaiWz0w |
 | 284 | `MW_STORY_3D_S3115` | story3d | UPLOADED_SCHEDULED 2027-01-08T19:00:00Z | Fri 2027-01-08 14:00 | https://www.youtube.com/shorts/ZGTVc6luaUs |
 | 285 | `MW_STORY_3D_S3118` | story3d | UPLOADED_SCHEDULED 2027-01-09T19:00:00Z | Sat 2027-01-09 14:00 | https://www.youtube.com/shorts/MsIMPQTbQiw |
-| 286 | `MW_STORY_3D_S3111` | story3d | APPROVED | Sun 2027-01-10 14:00 |  |
+| 286 | `MW_STORY_3D_S3111` | story3d | UPLOADED_SCHEDULED 2027-01-10T19:00:00Z | Sun 2027-01-10 14:00 | https://www.youtube.com/shorts/_cRDQ9odjRA |
 | 287 | `MW_STORY_3D_S3119` | story3d | APPROVED | Mon 2027-01-11 14:00 |  |
 | 288 | `MW_STORY_3D_S3113` | story3d | APPROVED | Tue 2027-01-12 14:00 |  |
 | 289 | `MW_STORY_3D_S3110` | story3d | APPROVED | Wed 2027-01-13 14:00 |  |
@@ -4050,9 +4050,9 @@
 - **Tema / narator:** sunset-snow-countryside / 
 - **Durasi:** 21.4 s
 - **Tokoh dan hasil:** Level 1: Sprinkles (icecream) → 
-- **Status:** APPROVED (approve 2026-12-27)
-- **Antrian:** QUEUED 2027-01-10T19:00:00Z
-- **YouTube:** belum diupload
+- **Status:** UPLOADED_SCHEDULED 2027-01-10T19:00:00Z (approve 2026-12-27)
+- **Antrian:** SCHEDULED 2027-01-10T19:00:00Z
+- **YouTube:** https://www.youtube.com/shorts/_cRDQ9odjRA
 
 ## Ep. 287 — `MW_STORY_3D_S3119`
 

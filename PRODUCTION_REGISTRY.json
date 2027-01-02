@@ -18474,7 +18474,7 @@
       ],
       "theme": "sunset-snow-countryside",
       "track_id": "story3d_j11@sunset-snow-countryside",
-      "status": "APPROVED",
+      "status": "UPLOADED_SCHEDULED 2027-01-10T19:00:00Z",
       "duration": 21.4,
       "outcomes": [],
       "created": "2026-12-27",
@@ -18485,13 +18485,13 @@
       "title_base": "This Snowman Moves When You Look Away",
       "episode": 286,
       "season": 10,
-      "upload_date": null,
-      "youtube_url": null,
+      "upload_date": "2027-01-02",
+      "youtube_url": "https://www.youtube.com/shorts/_cRDQ9odjRA",
       "staged_at": 1798336969.4,
       "approved_date": "2026-12-27",
       "title": "This Snowman Moves When You Look Away #Shorts",
       "drive_id": "1FZKrM6ELzet1WODr4IIAloZFMJ5eJ3Yy",
-      "drive_path": "me/ai-develop/ipandu-video/review/approved/E286_MW_STORY_3D_S3111.mp4"
+      "drive_path": "me/ai-develop/ipandu-video/archive/S10/E286_MW_STORY_3D_S3111.mp4"
     },
     {
       "video_id": "MW_STORY_3D_S3119",
